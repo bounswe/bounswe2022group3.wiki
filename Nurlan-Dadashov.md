@@ -4,12 +4,12 @@ Hello, world! I'm Nurlan Dadashov. I'm a Junior Computer Engineering student in 
 ## Skills
 
 * JavaScript
-* * React, Redux, Next.js, jQuery, Node.js
-* HTML, CSS (SCSS)
+   * React, Redux, Next.js, jQuery, Node.js
 * Python
-* * Pytorch, numpy, pandas, matplotlib 
+   * Pytorch, numpy, pandas, matplotlib 
 * Databases
-* * SQL, PostgreSQL, Firebase
+   * SQL, PostgreSQL, Firebase
+* HTML, CSS (SCSS)
 * Java, C++, C
 
 ## Interests
@@ -20,7 +20,10 @@ Hello, world! I'm Nurlan Dadashov. I'm a Junior Computer Engineering student in 
 
 ## Contact
 
-![gmail badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white) e-mail:   [nurlandadashov02@gmail.com](mailto:nurlandadashov02@gmail.com)
-![website badge](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white) website:  [nurlan.tech](https://nurlan.tech/)
-![github badge](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)github:   [nurlandadashov02](https://github.com/nurlandadashov02)
-![linkedin badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white) linkedin: [nurlan-dadashov](https://www.linkedin.com/in/nurlan-dadashov)
+e-mail:   [nurlandadashov02@gmail.com](mailto:nurlandadashov02@gmail.com)
+
+website:  [nurlan.tech](https://nurlan.tech/)
+
+github:   [nurlandadashov02](https://github.com/nurlandadashov02)
+
+linkedin: [nurlan-dadashov](https://www.linkedin.com/in/nurlan-dadashov)
