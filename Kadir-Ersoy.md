@@ -15,6 +15,5 @@ Github:   [ersoykadir](https://github.com/ersoykadir)
 
 * Python
 * Java
-* C
-* C++
+* C/C++
 * Html, CSS
