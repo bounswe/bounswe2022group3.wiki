@@ -5,7 +5,7 @@
 * [Bilal Aytekin]()
 * [Nurlan Dadashov](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov)
 * [Hatice Şule Erkul](https://github.com/bounswe/bounswe2022group3/wiki/Hatice-%C5%9Eule-Erkul)
-* [Kadir Ersoy]()
+* [Kadir Ersoy](https://github.com/bounswe/bounswe2022group3/wiki/Kadir-Ersoy)
 * [Ahmet Kudu]()
 * [Salim Kemal Tirit]()
 * [Mertcan Özkan]()
