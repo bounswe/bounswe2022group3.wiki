@@ -2,7 +2,7 @@
 
 Hi. My name is Bengisu. I am a third year Computer Engineering student at Boğaziçi University and I am the current head of the Student Council in Computer Engineering Department. 
 
-<img src="https://drive.google.com/file/d/1p-ezXrnOH_EdfjEeHKB878Ky7KYZ9sql/view?usp=sharing" width="250">
+![](https://drive.google.com/file/d/1p-ezXrnOH_EdfjEeHKB878Ky7KYZ9sql/view?usp=sharing)
 
 ## Contact
 
