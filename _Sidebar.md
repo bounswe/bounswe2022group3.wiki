@@ -13,7 +13,7 @@
 * [Bengisu Takkin]()
 
 ## Meeting Notes
-* [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Weekly-Meeting-%231--04-03-2022)
+* [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022)
 
 ## Research
 
