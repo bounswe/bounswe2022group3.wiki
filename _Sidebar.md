@@ -4,7 +4,7 @@
 * [Mehmet Gökberk Arslan]()
 * [Bilal Aytekin]()
 * [Nurlan Dadashov](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov)
-* [Hatice Şule Erkul]()
+* [Hatice Şule Erkul](https://github.com/bounswe/bounswe2022group3/wiki/Hatice-%C5%9Eule-Erkul)
 * [Kadir Ersoy]()
 * [Ahmet Kudu]()
 * [Salim Kemal Tirit]()
