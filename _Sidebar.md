@@ -1,0 +1,24 @@
+## Team Members
+* [Burak Yılmaz - Communicator]()
+* [Arif Akbaba]()
+* [Mehmet Gökberk Arslan]()
+* [Bilal Aytekin]()
+* [Nurlan Dadashov](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov)
+* [Hatice Şule Erkul]()
+* [Kadir Ersoy]()
+* [Ahmet Kudu]()
+* [Salim Kemal Tirit]()
+* [Mertcan Özkan]()
+* [Muhammet Şen]()
+* [Bengisu Takkin]()
+
+## Meeting Notes
+* [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Weekly-Meeting-%231--04-03-2022)
+
+## Research
+
+
+## Templates
+* [Meeting Notes Template]()
+
+## Personal Effort
