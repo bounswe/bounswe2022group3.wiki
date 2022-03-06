@@ -9,7 +9,7 @@
 * [Ahmet Kudu]()
 * [Salim Kemal Tirit]()
 * [Mertcan Özkan]()
-* [Muhammet Şen]()
+* [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
 * [Bengisu Takkin]()
 
 ## Meeting Notes
