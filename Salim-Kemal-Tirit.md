@@ -1,6 +1,6 @@
 ##  About
 
-Hello, my name is Salim. I am a junior Computer Engineering student at Boğaziçi University. I am currently working in a part-time job in [H3M.IO](https://h3m.io/) located in ITÜ ARI-4. I work in the data science department. I am an active member of BÜDAK (Boğaziçi University Mounteneering Club).
+Hello, my name is Salim. I am a junior Computer Engineering student at Boğaziçi University. I am currently working in a part-time job in [H3M.IO](https://h3m.io/) located in ITÜ ARI-4. I work in the data science department. I am an active member of [BÜDAK](http://www.budak.boun.edu.tr/) (Boğaziçi University Mountaineering Club).
 
 ## Contact
 
@@ -16,7 +16,7 @@ Hello, my name is Salim. I am a junior Computer Engineering student at Boğaziç
 
 ## Interests and Hobbies
 
-* Climbing and Mounteneering 
+* Climbing and Mountaineering 
 * Camping 
 * Drawing
 * Space and science-related stuff.
