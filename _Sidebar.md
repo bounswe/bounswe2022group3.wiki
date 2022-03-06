@@ -1,6 +1,6 @@
 ## Team Members
 * [Burak Yılmaz - Communicator]()
-* [Arif Akbaba]()
+* [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
 * [Mehmet Gökberk Arslan](https://github.com/bounswe/bounswe2022group3/wiki/Mehmet-G%C3%B6kberk-Arslan)
 * [Bilal Aytekin]()
 * [Nurlan Dadashov](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov)
