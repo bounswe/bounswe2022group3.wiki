@@ -48,6 +48,7 @@
 # Action Items
 |Action|Assignee|Deadline|
 | --- | --- | --- |
+| Prepare wiki page for Meeting Notes | Muhammet Şen | 07.03.2022 @23.59 |
 | Creating Slack workspace | Burak Yılmaz | 07.03.2022 @23.59 |
 | Creating a persistent zoom link for weekly meetings | Burak Yılmaz | 07.03.2022 @23.59 |
 | [Creating issue labels](https://github.com/bounswe/bounswe2022group3/issues/7) | Mertcan Özkan | 07.03.2022 @23.59 |
