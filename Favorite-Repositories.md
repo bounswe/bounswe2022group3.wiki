@@ -52,3 +52,9 @@ I chose this repository since it's a huge project that uses Github tools very ni
 
 [Bengisu Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
 
+
+## [obs-studio](https://github.com/obsproject/obs-studio)
+
+OBS is an open source software to record and brodcast video streams easily. It has many great futures like virtual web cameras, having more than one compositions, capturing video over internet etc. I have been using OBS for several years now and it made me realize that open source community can do a lot, as of today it has more than 450 contributors. Having a proper wiki system and beginner's guide is necessary while working with hundreds of other developers.
+
+[Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
