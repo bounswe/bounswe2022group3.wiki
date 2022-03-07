@@ -11,7 +11,8 @@
 * [Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
 * [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
 * [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-K%C3%BCbra-Takkin)
-
+## Communication
+* [Communication Plan](https://github.com/bounswe/bounswe2022group3/wiki/Communication-Plan)
 ## Meeting Notes
 * [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022)
 
