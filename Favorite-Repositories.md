@@ -58,3 +58,9 @@ I chose this repository since it's a huge project that uses Github tools very ni
 OBS is an open source software to record and brodcast video streams easily. It has many great futures like virtual web cameras, having more than one compositions, capturing video over internet etc. I have been using OBS for several years now and it made me realize that open source community can do a lot, as of today it has more than 450 contributors. Having a proper wiki system and beginner's guide is necessary while working with hundreds of other developers.
 
 [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
+
+## [vscode-lean4](https://github.com/leanprover/vscode-lean4)
+
+The Lean theorem prover project offers an interactive proof system for all kinds of logical (mostly mathematical) problems. The vscode-lean4 repository is a Visual Studio Code extension for this interactive environment. I have come across the project about one month ago, and maybe because the Microsoft is behind it, but the structure is excellent. In general, theorem proving languages have various approaches to some questions on the intersection of Computer Science and Logic regarding decidability, provability, etc. and the main developer Leonardo de Moura from Microsoft has done a great work in combining the current favorite options. Similarly, this extension builds on to that tradition by offering its users a detailed explanation of all the concepts related to the program such as installation of the program, usage of the interactive panel, and various keys that go on top of the numerous VSCode hotkeys.
+
+[Bilal Aytekin](https://github.com/bounswe/bounswe2022group3/wiki/Bilal-Aytekin)
