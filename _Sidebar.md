@@ -19,6 +19,6 @@
 
 
 ## Templates
-* [Meeting Notes Template]()
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-Template)
 
 ## Personal Effort
