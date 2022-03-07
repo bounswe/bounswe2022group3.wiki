@@ -49,7 +49,7 @@
 
 
 
-## Bengisu Takkin
+## Mertcan Özkan
 |Task|Duration|Type of work|
 |---|---|---|
 |Attended the weekly meeting and met with the team|~ 40 minutes|communication|
