@@ -16,5 +16,5 @@
 |Researched web for git, what it is used for etc.|~2 hours|research|
 |Explored Github to find some repositories that I liked and reported.|~30 mins|research, documentation|
 |Met with the team to figure out the plan of the week and the routine for the upcoming weeks. |~1 hour|communication|
-|Got assigned to track the creation of personal wiki pages. Created the issue and checked each member's page.|~1 hour|documentation|
+|Got assigned to track the creation of personal wiki pages. Created the issue and checked each member's page.|~30 mins|documentation|
 |Played around with the git markdown language since we will use it a lot, also looked up the wiki's of previous years' groups to have some understanding.|~1 hour|research|
