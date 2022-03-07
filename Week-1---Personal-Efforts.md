@@ -25,7 +25,7 @@
 |Attended the weekly meeting and met with the team|~1 hour|communication|
 |Created a personal wiki page|~15 mins|documentation|
 |Studied Git by watching "Git for ages 4 and up"|~2 hours|research|
-|Created a wiki page for Git research|~1 hour|research, documentation|
+|Created a wiki page for what is Git|~1 hour|research, documentation|
 |Created a personal efforts page for this week|~10 mins|documentation| 
 
 ## Arif Akbaba
