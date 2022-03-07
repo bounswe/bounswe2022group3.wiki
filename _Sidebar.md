@@ -22,3 +22,4 @@
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-Template)
 
 ## Personal Effort
+* [Week 1](https://github.com/bounswe/bounswe2022group3/wiki/Week-1)
