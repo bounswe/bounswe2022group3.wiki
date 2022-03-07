@@ -27,3 +27,12 @@
 |Studied Git by watching "Git for ages 4 and up"|~2 hours|research|
 |Created a wiki page for Git research|~1 hour|research, documentation|
 |Created a personal efforts page for this week|~10 mins|documentation| 
+
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended the weekly meeting with the group|~1 hour|communication|
+|Created my personal wiki page|~10 mins|documentation|
+|Explored Github repositories and documented favorite one|~1 hour|research, documentation|
+|Revised my group member's favorite reposiories|~30 mins|communication|
+|Studied markdown language and watched "Git for ages 4 and up"|~2 hours|research|
