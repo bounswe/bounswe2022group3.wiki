@@ -5,6 +5,6 @@ Hi! I am Bilal. I am a third year undergraduate in Computer Engineering & Mathem
 I have interned twice. The first was at Arçelik regarding some web project, and the second was in RiskOptima, an algorithmic trading startup.
 
 # Contact
-E-mail: bilal.aytekin@boun.edu.tr
-GitHub: bilalcim
+E-mail: bilal.aytekin@boun.edu.tr  
+GitHub: bilalcim  
 LinkedIn: bilalaytekin
