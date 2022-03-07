@@ -61,6 +61,6 @@
 | Updating repository's root README.md file | Ahmet Kudu | 07.03.2022 @23.59 |
 | [Preparing Communication Plan Page](https://github.com/bounswe/bounswe2022group3/issues/6) | Salim Kemal Tirit | 07.03.2022 @23.59 |
 | Researching Git | Everyone | 07.03.2022 @23.59 |
-| Creating a wiki page for Git research | Bengisu Takkin, Mehmet Gökberk Arslan | 07.03.2022 @23.59 |
+| [Creating a wiki page for Git research](https://github.com/bounswe/bounswe2022group3/issues/9) | Bengisu Takkin, Mehmet Gökberk Arslan | 07.03.2022 @23.59 |
 | Researching Git repositories | Everyone | 07.03.2022 @23.59 |
 | [Collecting and revising favorite git repos](https://github.com/bounswe/bounswe2022group3/issues/5) | Arif Akbaba | 07.03.2022 @23.59 |
