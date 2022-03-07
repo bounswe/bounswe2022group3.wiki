@@ -80,3 +80,14 @@
 |Searched for some original GitHub repos, reported vscode-lean4|1 hour|research<br>documentation|
 |Watched the "Git for Ages 4 and Up"|1 hour 40 minutes|research|
 |Completed the "Infrastructure Setup" task on Moodle|30 minutes|documentation|
+
+## Burak Yılmaz
+|Task|Duration|Type of work|
+|---|---|---|
+|Searching for different communication tools and platforms|~1 hour|research, communication|
+|Creating Slack Workspace and persistent zoom link|~10 mins|communication|
+|Attending the weekly meeting|~1 hour|communication|
+|Creating personal wiki page|~10 mins|documentation|
+|Researching Git|~2 hours|research|
+|Exploring some repositories and documenting favorite one|~2 hour|research, documentation|
+|Preparing personal efforts page this week|~10 mins|documentation|
