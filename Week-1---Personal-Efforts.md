@@ -6,7 +6,7 @@
 |Studied Git by watching "Git for ages 4 and up"|~2 hours|research|
 |Explored Github repositories and documented favorite one|~1 hour|research, documentation|
 |Revised meeting notes of this week and added template|~10 mins|documentation|
-|Tracked statuses of personal effort pages of other team members|~30 mins|tracking, communication|
+|Tracked statuses of personal effort pages of other team members|~30 mins|communication|
 |Prepared my own personal efforts page for this week|~10 mins|documentation|
 
 ## Kadir Ersoy
