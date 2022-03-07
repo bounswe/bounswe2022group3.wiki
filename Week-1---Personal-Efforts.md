@@ -60,3 +60,14 @@
 |Studied Git by watching "Git for ages 4 and up"|~2 hours|research|
 |Created the labels for issues|~20 minutes| documentation|
 |Created a personal efforts page for this week|~10 mins|documentation| 
+
+
+## Muhammet Şen
+|Task|Duration|Type of work|
+|---|---|---|
+|Weekly Meeting| 1 hour | communication|
+|Documenting meeting notes | 40 mins | documentation|
+|Personal wiki page | 15 mins | documentation|
+|Researching and learning git | 2 hours | research|
+|Explored different git repositories| 1 hour | research|
+|Created a personal efforts page for this week|~10 mins|documentation|
