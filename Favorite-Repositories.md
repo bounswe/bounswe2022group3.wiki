@@ -1,6 +1,6 @@
 We have explored the GitHub to discover some useful repositories about any subject with a proper software engineering practice.
 
-Here are some favorite repos of our members.:smile:
+Here are some favorite repos of our members.
 ## [ComfortableSwipe](https://github.com/Hikari9/comfortable-swipe)
 ComfortableSwipe enables Ubuntu 14.04 TLS and above users to map swipe motions to keyboard shortcuts. This way; users can create workspaces, switch between them and so on. The best part is that, all the swipe motions can be configured as to what their corresponding shortcuts are. As a user of Ubuntu, I really like this repo since it helped me migrate my Windows and MacOS usage habits to Ubuntu environment.
 
