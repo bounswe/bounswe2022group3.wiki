@@ -18,3 +18,12 @@
 |Met with the team to figure out the plan of the week and the routine for the upcoming weeks. |~1 hour|communication|
 |Got assigned to track the creation of personal wiki pages. Created the issue and checked each member's page.|~30 mins|documentation|
 |Played around with the git markdown language since we will use it a lot, also looked up the wiki's of previous years' groups to have some understanding.|~1 hour|research|
+
+## Bengisu Takkin
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended the weekly meeting and met with the team|~1 hour|communication|
+|Created a personal wiki page|~15 mins|documentation|
+|Studied Git by watching "Git for ages 4 and up"|~2 hours|research|
+|Created a wiki page for Git research|~1 hour|research, documentation|
+|Created a personal efforts page for this week|~10 mins|documentation| 
