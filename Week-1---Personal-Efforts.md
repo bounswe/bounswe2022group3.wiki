@@ -71,3 +71,12 @@
 |Researching and learning git | 2 hours | research|
 |Explored different git repositories| 1 hour | research|
 |Created a personal efforts page for this week|~10 mins|documentation|
+
+## Bilal Aytekin
+|Task|Duration|Type of work|
+|---|---|---|
+|Weekly meeting|1 hour|communication|
+|Created a personal effort page draft|30 minutes|documentation|
+|Searched for some original GitHub repos, reported vscode-lean4|1 hour|research<br>documentation|
+|Watched the "Git for Ages 4 and Up"|1 hour 40 minutes|research|
+|Completed the "Infrastructure Setup" task on Moodle|30 minutes|documentation|
