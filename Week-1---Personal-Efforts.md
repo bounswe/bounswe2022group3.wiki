@@ -46,3 +46,15 @@
 |Learning about Git & watching "Git for ages 4 and up"|~2 hours|research|
 |Editing Wiki home page and sidebar|~30 mins|design|
 |Doing homework report|~20 mins|documentation|
+
+
+
+## Bengisu Takkin
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended the weekly meeting and met with the team|~ 40 minutes|communication|
+|Created a personal wiki page|~15 mins|documentation|
+|Doing research about GitHub repos & choosing favorite one to document|~2.5 hour|research, documentation|
+|Studied Git by watching "Git for ages 4 and up"|~2 hours|research|
+|Created the labels for issues|~20 minutes| documentation|
+|Created a personal efforts page for this week|~10 mins|documentation| 
