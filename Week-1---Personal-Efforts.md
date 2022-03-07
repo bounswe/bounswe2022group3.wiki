@@ -36,3 +36,13 @@
 |Explored Github repositories and documented favorite one|~1 hour|research, documentation|
 |Revised my group member's favorite reposiories|~30 mins|communication|
 |Studied markdown language and watched "Git for ages 4 and up"|~2 hours|research|
+
+## Hatice Şule Erkul
+|Task|Duration|Type of work|
+|---|---|---|
+|Weekly team meeting|~1 hour|communication|
+|Doing research about GitHub repos & choosing favorites to document|~2.5 hour|research, documentation|
+|Creating my profile page|15 mins|documentation|
+|Learning about Git & watching "Git for ages 4 and up"|~2 hours|research|
+|Editing Wiki home page and sidebar|~30 mins|design|
+|Doing homework report|~20 mins|documentation|
