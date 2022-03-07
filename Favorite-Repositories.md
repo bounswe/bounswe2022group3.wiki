@@ -18,3 +18,10 @@ Storybook is a useful tool for Frontend Developers. It's especially beneficial f
 Flutter is a mobile app Software Development Kit of Google, for easily creating interfaces on Android, iOS, desktop and web in a short amount of time. The application is free and open source. The repository has a comprehensive labeling system.`README.md` file is clearly explains the project and how to use it. The wiki page is also detailed. There are more than 5000 issues and this shows us that there are always new developments. The fact that this repo is open source is an opportunity for developers and very useful.
 
 [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
+
+## [OutlookGoogleCalendarSync](https://github.com/phw198/OutlookGoogleCalendarSync/)
+
+OutlookGoogleCalendarSync provides a synchronization between your Google and Outlook calendars as its name suggests.As an active user of Google calendar, when I started work I started using Outlook. Keeping track of everything in different calendars is not my jam. This project is for people like me. I liked its repo because it has a clean Wiki page with sufficient examples.I especially enjoyed its [“Reporting Problems” guide](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Reporting-Problems)
+In its issues tab, there is a pinned [issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1341) about upgrading problems from the previous version. I think this is a good use of pinning an issue for common user questions. It has sufficient labels for reporting bugs and the updates about those reports; however, the labels do not specify what type of work contributors do on some issues.
+
+[Hatice Şule Erkul](https://github.com/bounswe/bounswe2022group3/wiki/Hatice-%C5%9Eule-Erkul)
