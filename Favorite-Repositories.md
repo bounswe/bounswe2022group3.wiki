@@ -25,3 +25,10 @@ OutlookGoogleCalendarSync provides a synchronization between your Google and Out
 In its issues tab, there is a pinned [issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1341) about upgrading problems from the previous version. I think this is a good use of pinning an issue for common user questions. It has sufficient labels for reporting bugs and the updates about those reports; however, the labels do not specify what type of work contributors do on some issues.
 
 [Hatice Şule Erkul](https://github.com/bounswe/bounswe2022group3/wiki/Hatice-%C5%9Eule-Erkul)
+
+
+## [hydrogen](https://github.com/nteract/hydrogen)
+
+Hydrogen is an interactive coding environment that supports Python, R, JavaScript and other Jupyter kernels, running code inline and in real time. By bringing the interactive style of Light Table to the rock-solid usability of Atom, Hydrogen makes it easy to write code. The project has a very detailed read me and wiki pages that explains how project works. Also, it has more than one thousand issues showing the progress of the project. Moreover it has 29 comprehensive labels that are used for tagging issues.
+
+[Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
