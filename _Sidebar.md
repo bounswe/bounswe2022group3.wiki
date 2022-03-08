@@ -18,7 +18,7 @@
 
 ## Research
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories)
-* [About Git](https://github.com/bounswe/bounswe2022group3/wiki/Tutorial-for-Git)
+* [About Git](https://github.com/bounswe/bounswe2022group3/wiki/About-Git)
 
 ## Templates
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-Template)
