@@ -122,6 +122,7 @@
 | Learned to use Markdown to create my personal wiki page | ~30 mins | research |
 | Researched about GitHub repositories and documented favorite one | ~30 min | research, documentation |
 | Created a personal efforts page for this week | ~10 mins | documentation | 
+| Created the issue myself about updating the Read.Me file | ~1 hour | documentation |
 | Finished the homework report assigned on Moodle | ~20 mins | documentation |
 
 
