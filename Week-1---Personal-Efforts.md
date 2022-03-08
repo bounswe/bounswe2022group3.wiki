@@ -113,3 +113,15 @@
 | Assigned creating communication plan issue to myself. Then created the communication plan page. | ~30 minutes | documentation| 
 | Created a personal efforts page for this week. | ~10 minutes | documentation | 
 | Searched for Github repositories and documented my favorite.| ~1 hour | research, documentation|
+
+## Ahmet Kudu
+| Task | Duration | Type of work |
+|---|---|---|
+| Attend the weekly meeting with the group via zoom to discuss the week's plans and the routine for the coming weeks. | ~1 hour | communication |
+| Studied Git by watching "Git for ages 4 and up" | ~2 hours | research |
+| Learned to use Markdown to create my personal wiki page | ~30 mins | research |
+| Researched about GitHub repositories and documented favorite one | ~30 min | research, documentation |
+| Created a personal efforts page for this week | ~10 mins | documentation | 
+| Finished the homework report assigned on Moodle | ~20 mins | documentation |
+
+
