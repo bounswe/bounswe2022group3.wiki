@@ -58,7 +58,7 @@
 | [Creating a Template for Personal Effort Pages](https://github.com/bounswe/bounswe2022group3/issues/3) | Bilal Aytekin | 07.03.2022 @23.59 |
 | Creating Personal Effort Pages | Everyone | 07.03.2022 @23.59 |
 | [Tracking statuses of Personal Effort Pages](https://github.com/bounswe/bounswe2022group3/issues/4) | Nurlan Dadashov | 07.03.2022 @23.59 |
-| Updating repository's root README.md file | Ahmet Kudu | 07.03.2022 @23.59 |
+| [Updating repository's root README.md file](https://github.com/bounswe/bounswe2022group3/issues/11) | Ahmet Kudu | 08.03.2022 @23.59 |
 | [Preparing Communication Plan Page](https://github.com/bounswe/bounswe2022group3/issues/6) | Salim Kemal Tirit | 07.03.2022 @23.59 |
 | Researching Git | Everyone | 07.03.2022 @23.59 |
 | [Creating a wiki page for Git research](https://github.com/bounswe/bounswe2022group3/issues/9) | Bengisu Takkin, Mehmet Gökberk Arslan | 07.03.2022 @23.59 |
