@@ -70,3 +70,9 @@ The Lean theorem prover project offers an interactive proof system for all kinds
 Godot Engine is an interface for creating 2D and 3D cross-platform games. The engine helps the developers produce a game without starting from scratch. It is an open source engine and the games produced with the engine could run in various platforms without any problems. The best feature of Godot is that it is made for beginners and it is easy to learn. The UI is simple which also helps the new users get used to the engine fairly quickly and accelerate the development for the experienced users.
 
 [Mehmet Gökberk Arslan](https://github.com/bounswe/bounswe2022group3/wiki/Mehmet-G%C3%B6kberk-Arslan)
+
+## [Developer RoadMap](https://github.com/kamranahmedse/developer-roadmap)
+
+The developer roadmap is a guide for different sides of developments. It helps developers in improving themselves and creating a solid foundation in their careers. It is open source and also has a youtube channel where the contributers talk about various aspects of computer engineering like data structures and system design. It is supported with charts and other sources.
+
+[Salim Kemal Tirit](https://github.com/bounswe/bounswe2022group3/wiki/Salim-Kemal-Tirit)
