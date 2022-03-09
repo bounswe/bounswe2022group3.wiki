@@ -100,7 +100,7 @@
 |Learned to use Markdown in order to create a wiki page for Git| ~30 mins| research|
 |Studied Git by watching "Git for ages 4 and up"| ~2 hours| research|
 |Research about general properties of Git and Git commands| ~1 hour| research|
-|Creating a wiki page about Git| ~1 hour| research, documentation|
+|Creating a [wiki page about Git](https://github.com/bounswe/bounswe2022group3/wiki/About-Git)| ~1 hour| research, documentation|
 |Exploring Git repositories and adding one repo to the favourites wiki page| ~30 mins| research, documentation|
 |Preparing the personal efforts wiki page for myself| ~15 mins| documentation|
 
