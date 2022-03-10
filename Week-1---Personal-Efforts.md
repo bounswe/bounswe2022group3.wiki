@@ -13,7 +13,7 @@
 
 |Task|Duration|Type of work|
 |---|---|---|
-|Researched web for git, what it is used for etc.|~2 hours|research|
+|[Researched](https://www.youtube.com/watch?v=1ffBJ4sVUb4) web for git, what it is used for etc.|~2 hours|research|
 |Explored Github to find some [repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories) that I liked and reported.|~30 mins|research, documentation|
 |[Met](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022) with the team to figure out the plan of the week and the routine for the upcoming weeks. |~1 hour|communication|
 |Got assigned to track the creation of personal wiki pages. Created the [issue](https://github.com/bounswe/bounswe2022group3/issues/2) and checked each member's page.|~30 mins|documentation|
