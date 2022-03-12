@@ -15,6 +15,27 @@
 * 2.1.1. ----
 ### 2.2. ----
 * 2.2.1. ----
+### 2.3. ----
+* 2.3.1. ----
+### 2.4. ----
+* 2.4.1. ----
+### 2.5. Search Engine
+* 2.5.1. Users shall be able to search for courses by entering keywords.
+* 2.5.2. Users shall be able to search the communication channel for questions or discussions by entering keywords.
+* 2.5.3. The search results for courses should be ranked according to the user's prescriptions.
+	* 2.5.3.1. The user should be able to rank the results according to the teacher's reputation.
+	* 2.5.3.2. The user should be able to rank the results according to the user's interest and knowledge.
+	* 2.5.3.3. The user should be able to rank the results according to the availability of in-person meetings.
+	* 2.5.3.4. The user should be able to rank the results according to the availability and the kind of polls (anonymous, multiple answer, quiz).
+* 2.5.4. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
+	* 2.5.4.1. The courses that are similar to the user's previous courses should be ranked higher than normal.
+	* 2.5.4.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
+	* 2.5.4.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
+* 2.5.5. The search results for questions and discussions should be ranked according to the user's prescriptions.
+	* 2.5.5.1. The user should be able to rank the results according to date.
+	* 2.5.5.2. The user should be able to rank the results according to the number of views.
+	* 2.5.5.3. The user should be able to rank the results according to the number of maximum upvotes of an answer on each result item's page.
+* 2.5.6. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
 
 # Non-Functional Requirements
 ### 3.1. Accessibility and Availability
