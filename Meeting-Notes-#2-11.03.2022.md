@@ -44,6 +44,7 @@
 | Adding requirements for Profile Page |Mertcan Özkan | 13.03.2022 @23.59 |
 | Adding requirements for Note Taking |Arif Akbaba | 13.03.2022 @23.59 |
 | Adding requirements for Non-Functional |Nurlan Dadashov | 13.03.2022 @23.59 |
+| Adding requirements for Event organization |Kadir Ersoy| 13.03.2022 @23.59 |
 | Researching Git repositories for requirements |Everyone | 13.03.2022 @23.59 |
 | Writing the Glossary |Şule Erkul | 15.03.2022 @23.59 |
 | [Tracking statuses of Personal Effort Pages](https://github.com/bounswe/bounswe2022group3/wiki/Week-2--Personal-Efforts) | Burak Yılmaz | 15.03.2022 @23.59 |
