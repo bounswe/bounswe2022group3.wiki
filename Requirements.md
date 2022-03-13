@@ -19,8 +19,9 @@
 * 1.5.3. The search results for courses should be ranked according to the user's prescriptions.
 	* 1.5.3.1. The user should be able to rank the results according to the teacher's reputation.
 	* 1.5.3.2. The user should be able to rank the results according to the user's interest and knowledge.
-	* 1.5.3.3. The user should be able to rank the results according to the availability of in-person meetings.
-* 1.5.4. The search results for questions and discussions shall be ranked according to date.
+* 1.5.4. The user shall be able to filter the results.
+	* 1.5.3.1. The user shall be able to filter the course results according to the availability of in-person meetings.
+	* 1.5.3.1. The user shall be able to filter the discussion channel search results according to topic.
 
 ## System Requirements
 ### 2.1. ----
@@ -43,6 +44,7 @@
 	* 2.5.2.1. The courses that are similar to the user's previous courses should be ranked higher than normal.
 	* 2.5.2.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
 	* 2.5.2.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
+* 2.5.3. The search results for questions and discussions shall be ranked according to date.
 
 # Non-Functional Requirements
 ### 3.1. Accessibility and Availability
