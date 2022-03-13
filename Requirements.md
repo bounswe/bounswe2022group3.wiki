@@ -37,8 +37,8 @@
 	* 2.4.1.2. The courses that have the user's previously completed courses as prequisites should be higher in the recommendations list.
 	* 2.4.1.3. The courses of the teachers with high reputation should be higher in the recommendations list.
 * 2.4.2. Users shall receive course recommendations based on the teachers that have given lectures to them before.
-	* 2.4.2.1. The courses of the teachers with high reputation should be higher in the recommendations list.
-* 2.4.3. Users shall receive previous course based recommendations and previous teacher based recommendations seperately.
+	* 2.4.2.1. The courses of the teachers with high reputation should be higher in the recommendations list. (Remove/adjust duplicate with more expliticism).
+* 2.4.3.  (Should change to system perspective) Users shall receive previous course based recommendations and previous teacher based recommendations seperately.
 ### 2.5. Search Engine
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
 * 2.5.2. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
