@@ -45,7 +45,7 @@
 				* 2.1.1.2.4.3.2. When a student completes a course or a section of it. (Achivement?)
 				* 2.1.1.2.4.3.3. When student enrolls in a new course.
 				* 2.1.1.2.4.3.4. When student drops a course.
-		*2.1.1.2.5. Monitoring
+		* 2.1.1.2.5. Monitoring
 			* 2.1.1.2.5.1. the system shall keep track of the student process in a course showing the following features:
 				* 2.1.1.2.5.1.1. How many sections of a course completed so far.
 				* 2.1.1.2.5.1.2. The remaining sections of the course.
