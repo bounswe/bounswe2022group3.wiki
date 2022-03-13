@@ -1,0 +1,44 @@
+**Date**: 11 March 2022 \
+**Location**: Zoom \
+**Time**: 20:00 - 21:30 \
+**Note Taker**: Bengisu Takkin
+
+**Participants**: 
+- Arif Akbaba
+- Mehmet Gökberk Arslan
+- Bilal Aytekin
+- Nurlan Dadashov
+- Hatice Şule Erkul
+- Kadir Ersoy
+- Ahmet Kudu
+- Muhammet Şen
+- Bengisu Takkin
+- Burak Yılmaz
+- Salim Kemal Tirit
+- Mertcan Özkan
+
+# Agenda:
+- Deciding on main parts of the requirements
+- Distributing minor parts of the requirements among participants
+
+
+# Discussion Notes
+- General sections for requirements are discussed and documented.
+- Requirements are divided into smaller parts and distributed among participants.
+- Everyone shall make a research on the requirements and add their part to the requirements as a draft.
+- A meeting will be held in 13/03/2022 to go over the already written requirements.
+
+# Action Items
+|Action|Assignee|Deadline|
+| --- | --- | --- |
+| Prepare wiki page for Meeting Notes |Bengisu Takkin | 13.03.2022 @23.59 |
+| Adding requirements for User(learner) |Bengisu Takkin | 13.03.2022 @23.59 |
+| Adding requirements for User(lecturer) |Salim Kemal Tirit | 13.03.2022 @23.59 |
+| Adding requirements for Annotation |Burak Yılmaz | 13.03.2022 @23.59 |
+| Adding requirements for Communication Channel |Burak Yılmaz | 13.03.2022 @23.59 |
+| Adding requirements for Search Engine |Bilal Aytekin | 13.03.2022 @23.59 |
+| Adding requirements for Recommendation |Mehmet Gökberk Arslan | 13.03.2022 @23.59 |
+| Adding requirements for Profile Page |Mertcan Özkan | 13.03.2022 @23.59 |
+| Adding requirements for Note Taking |Arif Akbaba | 13.03.2022 @23.59 |
+| Adding requirements for Non-Functional |Nurlan Dadashov | 13.03.2022 @23.59 |
+| [Tracking statuses of Personal Effort Pages](https://github.com/bounswe/bounswe2022group3/issues/4) | Nurlan Dadashov | 07.03.2022 @23.59 |
