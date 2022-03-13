@@ -24,7 +24,7 @@
 	* 1.5.3.1. The user shall be able to filter the discussion channel search results according to topic.
 
 ## System Requirements
-### 2.1. Profile Page [will be modified](https://github.com/bounswe/bounswe2022group3/issues/24)
+### 2.1. Profile Page -[will be modified](https://github.com/bounswe/bounswe2022group3/issues/24)-
 * 2.1.1. Student Profile Page
 	* 2.1.1.1. System shall keep a profile page for every user registered as a student. The page can be edited by the student.
 	* 2.1.1.2. The profile page shall have the following sections:
