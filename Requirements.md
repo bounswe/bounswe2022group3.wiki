@@ -31,6 +31,7 @@
 ### 2.3. ----
 * 2.3.1. ----
 ### 2.4. Recommendations
+(ADD areas of interest --> Show recommendations according to them)
 * 2.4.1. Users shall receive course recommendations based on their previous courses.
 	* 2.4.1.1. The courses that are similar to recently completed courses of the user should be higher in the recommendations list.
 	* 2.4.1.2. The courses that have the user's previously completed courses as prequisites should be higher in the recommendations list.
