@@ -62,7 +62,7 @@
 * 3.2.4. Users shall not be able to perform actions that are not in the scope of their roles.
 	* 3.2.4.1 Users shall not be able to access or modify the data of other users.
 	* 3.2.4.2. API endpoints shall be protected with access tokens.
-		* 3.2.4.2.1. Users shall be able to generate new access tokens either by providing user credentials or an unexpired refresh token.
+		* 3.2.4.2.1. New access tokens shall be generated in exchange for either user credentials or an unexpired refresh token.
 * 3.2.5. Some actions, such as account activation, password change, should be allowed only via email confirmation.
 * 3.2.6. The platform shall use [HTTPS Protocol](https://en.wikipedia.org/wiki/HTTPS).
 * 3.2.7. All inputs provided by the user should be validated in order to mitigate attacks like [SQL injection](https://en.wikipedia.org/wiki/SQL_injection).
