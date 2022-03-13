@@ -20,10 +20,7 @@
 	* 1.5.3.1. The user should be able to rank the results according to the teacher's reputation.
 	* 1.5.3.2. The user should be able to rank the results according to the user's interest and knowledge.
 	* 1.5.3.3. The user should be able to rank the results according to the availability of in-person meetings.
-* 1.5.4. The search results for questions and discussions should be ranked according to the user's prescriptions.
-	* 1.5.4.1. The user should be able to rank the results according to date.
-	* 1.5.4.2. The user should be able to rank the results according to the number of views.
-	* 1.5.4.3. The user should be able to rank the results according to the number of maximum upvotes of an answer on each result item's page.
+* 1.5.4. The search results for questions and discussions shall be ranked according to date.
 
 ## System Requirements
 ### 2.1. ----
