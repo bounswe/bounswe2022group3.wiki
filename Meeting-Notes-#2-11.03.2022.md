@@ -31,6 +31,9 @@
 # Action Items
 |Action|Assignee|Deadline|
 | --- | --- | --- |
+| Rearranging the communication plan |Salim Kemal Tirit | 13.03.2022 @23.59 |
+| Rearranging the main page |Muhammet Şen | 13.03.2022 @23.59 |
+| Rewriting the README file |Ahmet Kudu | 13.03.2022 @23.59 |
 | Prepare wiki page for Meeting Notes |Bengisu Takkin | 13.03.2022 @23.59 |
 | Adding requirements for User(learner) |Bengisu Takkin | 13.03.2022 @23.59 |
 | Adding requirements for User(lecturer) |Salim Kemal Tirit | 13.03.2022 @23.59 |
