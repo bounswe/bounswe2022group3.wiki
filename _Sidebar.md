@@ -18,6 +18,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2022group3/wiki/Communication-Plan)
 ## Meeting Notes
 * [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022)
+* [Week 2 - 11.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-11.03.2022)
 
 ## Research
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories)
@@ -29,3 +30,4 @@
 
 ## Personal Effort
 * [Week 1 - 01.03.22 - 08.03.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-1---Personal-Efforts)
+* [Week 1 - 08.03.22 - 15.03.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-2--Personal-Efforts)
