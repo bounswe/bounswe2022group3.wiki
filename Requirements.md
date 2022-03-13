@@ -45,6 +45,7 @@
 	* 2.5.2.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
 	* 2.5.2.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
 * 2.5.3. The search results for questions and discussions shall be ranked according to date.
+* 2.5.4. The notes belonging to and shared with the user shall be searchable.
 
 # Non-Functional Requirements
 ### 3.1. Accessibility and Availability
