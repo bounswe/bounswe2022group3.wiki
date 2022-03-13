@@ -23,6 +23,7 @@
 
 # Discussion Notes
 - First drafts of the requirements inspected, questions for each requirement were discussed and the ones that couldn't be resolved were [documented](https://github.com/bounswe/bounswe2022group3/issues/26).
+- Decided on filling the Requirements page with the current achievements but it is open to changes and updates with upcoming discussions.
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
