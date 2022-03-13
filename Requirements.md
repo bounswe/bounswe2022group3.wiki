@@ -35,7 +35,7 @@
 ### 2.4. Recommendations
 * 2.4.1. Users shall receive course recommendations based on their previous courses.
 	* 2.4.1.1. The courses that are similar to recently completed courses of the user should be higher in the recommendations list.
-	* 2.4.1.2. The courses that have the user's previous completed courses as prequisites should be higher in the recommendations list.
+	* 2.4.1.2. The courses that have the user's previously completed courses as prequisites should be higher in the recommendations list.
 	* 2.4.1.3. The courses of the teachers with high reputation should be higher in the recommendations list.
 * 2.4.2. Users shall receive course recommendations based on the teachers that have given lectures to them before.
 	* 2.4.2.1. The courses of the teachers with high reputation should be higher in the recommendations list.
