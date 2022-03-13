@@ -27,7 +27,7 @@
 - Requirements are divided into smaller parts and distributed among participants.
 - Everyone shall make a research on the requirements and add their part to the requirements as a draft.
 - A meeting will be held in 13/03/2022 to go over the already written requirements.
-- Every member is responsible for reviewing the issues opened by the person underneath them in the team members list.
+- Every member is responsible for reviewing the issues opened by the person above them in the team members list.
 - Issues must be closed by the reviewer after the inspection.
 
 # Action Items
