@@ -49,3 +49,13 @@
 |Created draft for the requirements for recommendations|~1 hour|documentation|
 |Modified the draft for the recommendations requirements|~45 mins|documentation|
 |Personal effort page|~10 mins|documentation|
+
+## Kadir Ersoy
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewed previous groups' requirements pages|~2 hours|research, documentation|
+|Weekly meetings |~4 hours|communication|
+|Personal effort page|~10 mins|documentation|
+|Writing the requirements for `Event Organization` section|~1 hour|research, documentation|
+|Writing Meeting notes #3 |~30 minutes|documentation|
+|Documented questions about the Requirements subtopics under the issue [#26](https://github.com/bounswe/bounswe2022group3/issues/26)|~1.5 hours|research|
