@@ -32,3 +32,11 @@
 |Learned about semantic web, thanks to Burak|~30 minutes|research|
 |Editing the draft after reviews|~15 minutes|communication, documentation|
 |Documenting personal efforts|~10 minutes|documentation|
+
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended the weekly meetings |~4 hours|communication|
+|Explored the requirements pages from earlier projects|~2 hours|research, documentation|
+|Determined and added first draft Note taking requirements|~2 hours|research, documentation|
+|Prepared the personal effort page for this week|~10 mins|documentation|
