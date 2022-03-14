@@ -1,8 +1,6 @@
 ## Welcome 
 We are Group 3 from BOUN CMPE 352 Software Engineering course. 
 
-**This place is under construction right now!** As Spring 2022 term goes by, it will be updated. 
-
 You can find information about our work from the sidebar. 
 
 ## Project
@@ -21,3 +19,8 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
 * [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
 * [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
+
+## Meeting
+Weekly meetings are held at 20:00 every Friday. 
+
+Team members communicate through GitHub, Slack and WhatsApp group chat.
