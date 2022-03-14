@@ -103,7 +103,8 @@
 				* 2.1.2.3.2.2.2.4. Interests
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
-* 2.2.2. System shall provide a discussion section for any type of user.* 2.2.2.1 System should support replying, mentioning and threaded messages.
+* 2.2.2. System shall provide a discussion section for any type of user.
+            * 2.2.2.1 System should support replying, mentioning and threaded messages.
 * 2.2.3. System should support sharing resources and files.
 ### 2.3. ----
 * 2.3.1. ----
@@ -160,3 +161,6 @@
 ### 3.5. Standards
 * 3.5.1. Annotations shall be compliant with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and follow [W3C standards](https://www.w3.org/standards/).
 * 3.5.2. Implementation of geolocation shall obey the guidelines of [W3C GeoInfo](https://www.w3.org/wiki/GeoInfo).
+***
+
+***
