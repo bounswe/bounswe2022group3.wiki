@@ -104,10 +104,11 @@
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
 * 2.2.2. System shall provide a discussion section for any type of user.
-        * 2.2.2.1. System should support replying, mentioning and threaded messages.
-* 2.4.1. Users shall receive course recommendations based on their previous courses.
-	* 2.4.1.1. The courses that are similar to recently completed courses of the user should be higher in the recommendations list.
+* 2.2.2.1. System should support replying, mentioning and threaded messages.
 * 2.2.3. System should support sharing resources and files.
+
+
+
 ### 2.3. ----
 * 2.3.1. ----
 ### 2.4. Recommendations
