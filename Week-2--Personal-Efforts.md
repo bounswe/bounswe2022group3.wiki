@@ -59,3 +59,13 @@
 |Writing the requirements for `Event Organization` section|~1 hour|research, documentation|
 |Writing Meeting notes #3 |~30 minutes|documentation|
 |Documented questions about the Requirements subtopics under the issue [#26](https://github.com/bounswe/bounswe2022group3/issues/26)|~1.5 hours|documentation|
+
+## Salim Kemal Tirit
+|Task|Duration|Type of work|
+|---|---|---|
+|Updated communication plan.|~10 mins|documentation|
+|Checked previous projects to get ideas about user requirements|~1.5 hours|research|
+|Wrote user requirements on a google docs page|~ 1.5 hours | documentation | 
+|Wrote down questions about user requirements|~30 mins| documentation| 
+|Weekly meeting and one additional meeting|~4 hours | communication | 
+|Personal effort page preparation | ~10 mins | documentation | 
