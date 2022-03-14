@@ -108,8 +108,17 @@
 	* 2.2.2.1. System should support replying, mentioning and threaded messages.
 * 2.2.3. System should support sharing resources and files.
 
-### 2.3. ----
-* 2.3.1. ----
+### 2.3. Note Taking
+* 2.3.1. The system shall provide learner to create a note taking page.
+* 2.3.2. The system shall provide learner to save notes in profile page.
+* 2.3.3. The system shall show saved notes in learners profile page.
+	* 2.3.3.1. The system should provide learner to sort notes according to date or popularity.
+	* 2.3.3.2. The system should provide learner to show previous notes according to filtered systems.
+		* 2.3.3.2.1. The note filtered system should provide learner to filter course name or lecturer.
+* 2.3.4. The system shall provide learner delete or rearrange note taking page.
+* 2.3.5. The system shall provide registered learner to connect notes, annotate and tag them.
+* 2.3.6. The system shall provide learner to share note with others.
+
 ### 2.4. Recommendations
 (ADD areas of interest --> Show recommendations according to them)
 * 2.4.1. Users shall receive course recommendations based on their previous courses.
