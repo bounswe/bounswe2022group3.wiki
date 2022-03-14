@@ -5,26 +5,56 @@
 
 # Functional Requirements
 ## User Requirements
-### 1.1. ----
-* 1.1.1. ----
-### 1.2. ----
-* 1.2.1. ----
-### 1.3. ----
-* 1.3.1. ----
-### 1.4. ----
-* 1.4.1. ----
-### 1.5. Search Engine
-* 1.5.1. Users shall be able to search for courses by entering keywords.
-* 1.5.2. Users shall be able to search the communication channel for questions or discussions by entering keywords.
-* 1.5.3. The search results for courses should be ranked according to the user's prescriptions.
-	* 1.5.3.1. The user should be able to rank the results according to the teacher's reputation.
-	* 1.5.3.2. The user should be able to rank the results according to the user's interest and knowledge.
-* 1.5.4. The user shall be able to filter the results.
-	* 1.5.3.1. The user shall be able to filter the course results according to the availability of in-person meetings.
-	* 1.5.3.1. The user shall be able to filter the discussion channel search results according to topic.
+### 1.1. Account Features
+* 1.1.1. Registration
+    * 1.1.1.1. Users shall be able to register using a valid and unique e-mail address.
+    * 1.1.1.2. Users shall provide a username while registering.
+    * 1.1.1.3. Users shall provide a secure password that is longer than 6 characters and contains at least one uppercase and one lowercase letter, one special character, and one number.
+    * 1.1.1.4. Users shall choose if they are a lecturer or a learner while registering. 
+    * 1.1.1.5. Users shall confirm their e-mail addresses. 
+    * 1.1.1.6. Users should provide a phone number to receive messages and notifications. 
+    * 1.1.1.7. Users shall need to confirm their phone number if they have provided one.
+* 1.1.2. Log In
+    * 1.1.2.1. Users shall be able to log into their account using their e-mail and password.
+    * 1.1.2.2. Users shall be able to log in using their phone number to log in. 
+    * 1.1.2.3. If a user enters wrong password three times while logging in they will need to reset their password using their e-mail or phone number. 
+* 1.1.3. Profile
+    * 1.1.3.1. Users shall have a profile exclusive for themselves.
+	* 1.1.3.2. Users should be able to store their personal information in their profile.
+	* 1.1.3.3. Users shall be able to modify their personal information if needed.
+	* 1.1.3.4. Users shall be able to choose if their profile will be public or private.
+	* 1.1.3.5. Users shall be able to follow other users.
+	* 1.1.3.6. Private profiles shall be visible to only followers.
+	* 1.1.3.7. Public profiles shall be visible to all users.
+	* 1.1.3.8. Users should have their interests and their knowledge in their profile page. 
+	* 1.1.3.9. Users should have their activities and achievements in their profile page. 
+### 1.2. Learner	
+* 1.2.1. Learners shall enroll to any course s/he wants to.
+* 1.2.2. Learners shall track their own process in any course from their profile page.
+* 1.2.3. Learners shall be able to use annotation feature.
+* 1.2.4. Learners shall be able to use note taking feature.
+* 1.2.5. Learners shall be able to use searching feature.
+* 1.2.5. Learners shall be able to use communication tools for asking  
+* 1.2.6. Learners shall be able to evaluate the course content and the lecturers performance. 
+* 1.2.7. Learners shall be able to attend polls that are opened by lecturers.
+### 1.3. Lecturer
+* 1.3.1. Lecturers shall be able to open a course according to their experience.
+* 1.3.2. Lecturers shall have a profile that is open to all users which shows their experience and their reputation.
+* 1.3.3. Lecturers shall be able to use searching feature. 
+* 1.3.4. Lecturers shall be able to use scheduling meetings and preparing events feature.
+* 1.3.5. Lecturers shall be able to use opening poll feature. 
+### 1.4. Search Engine
+* 1.4.1. Users shall be able to search for courses by entering keywords.
+* 1.4.2. Users shall be able to search the communication channel for questions or discussions by entering keywords.
+* 1.4.3. The search results for courses should be ranked according to the user's prescriptions.
+	* 1.4.3.1. The user should be able to rank the results according to the teacher's reputation.
+	* 1.4.3.2. The user should be able to rank the results according to the user's interest and knowledge.
+* 1.4.4. The user shall be able to filter the results.
+	* 1.4.3.1. The user shall be able to filter the course results according to the availability of in-person meetings.
+	* 1.4.3.1. The user shall be able to filter the discussion channel search results according to topic.
 
 ## System Requirements
-### 2.1. Profile Page -[will be modified](https://github.com/bounswe/bounswe2022group3/issues/24)-
+### 2.1. Profile Page 
 * 2.1.1. Student Profile Page
 	* 2.1.1.1. System shall keep a profile page for every user registered as a student. The page can be edited by the student.
 	* 2.1.1.2. The profile page shall have the following sections:
