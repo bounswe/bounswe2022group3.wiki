@@ -120,14 +120,10 @@
 * 2.3.6. The system shall provide learner to share note with others.
 
 ### 2.4. Recommendations
-(ADD areas of interest --> Show recommendations according to them)
-* 2.4.1. Users shall receive course recommendations based on their previous courses.
-	* 2.4.1.1. The courses that are similar to recently completed courses of the user should be higher in the recommendations list.
-	* 2.4.1.2. The courses that have the user's previously completed courses as prequisites should be higher in the recommendations list.
-	* 2.4.1.3. The courses of the teachers with high reputation should be higher in the recommendations list.
-* 2.4.2. Users shall receive course recommendations based on the teachers that have given lectures to them before.
-	* 2.4.2.1. The courses of the teachers with high reputation should be higher in the recommendations list. (Remove/adjust duplicate with more expliticism).
-* 2.4.3.  (Should change to system perspective) Users shall receive previous course based recommendations and previous teacher based recommendations seperately.
+* 2.4.1. The system shall provide a list of recommended courses to users.
+	* 2.4.1.1  The system shall provide users the option to mark courses in the recommendations list as "not interested".
+* 2.4.2. The system shall rank courses that are similar to recently completed courses of the user, courses that have the user's previously completed courses as prequisites and courses that are related to the user's area of interests higher in the recommendations list.
+* 2.4.3. The system shall rank the courses of the teachers with high reputation and courses of the users previous teachers' higher in the recommendations list.
 ### 2.5. Search Engine
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
 * 2.5.2. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
