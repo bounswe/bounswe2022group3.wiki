@@ -12,3 +12,13 @@
 |Attended the weekly meetings |~4 hours|communication|
 |Prepared the personal effort page for this week|~10 mins|documentation|
 |Determined and wrote the requirements for System-Profile section|~2 hours|research, documentation|
+
+
+## Burak Yilmaz
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewed previous group's requirements pages|~2 hours|research, documentation|
+|Weekly meetings |~4 hours|communication|
+|Personal effort page|~10 mins|documentation|
+|Writing the requirements for `System: Annotation` and `System: Coomunication Channel` section|~2 hours|research, documentation|
+|Extract questions about the Requirements subtopics|~30 minutes|research|
