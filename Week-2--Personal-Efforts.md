@@ -69,3 +69,10 @@
 |Wrote down questions about user requirements|~30 mins| documentation| 
 |Weekly meeting and one additional meeting|~4 hours | communication | 
 |Personal effort page preparation | ~10 mins | documentation | 
+
+## Muhammet Şen
+|Task|Duration|Type of work|
+|---|---|---|
+|Weekly meetings |~4 hours|communication|
+| <ul><li> Tracking issues regarding the draft for requirements [#27](https://github.com/bounswe/bounswe2022group3/issues/27) </li> <li>Adding every part to [requirements page](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) as they got approval from reviewers</li></ul>|~3 hours|documentation|
+|Personal effort page|~10 mins|documentation|
