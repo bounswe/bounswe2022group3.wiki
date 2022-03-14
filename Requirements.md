@@ -101,13 +101,12 @@
  				* 2.1.2.3.2.2.2.2. bio
 				* 2.1.2.3.2.2.2.3. Achivements
 				* 2.1.2.3.2.2.2.4. Interests
+
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
 * 2.2.2. System shall provide a discussion section for any type of user.
-* 2.2.2.1. System should support replying, mentioning and threaded messages.
+	* 2.2.2.1. System should support replying, mentioning and threaded messages.
 * 2.2.3. System should support sharing resources and files.
-
-
 
 ### 2.3. ----
 * 2.3.1. ----
