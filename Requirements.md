@@ -120,10 +120,10 @@
 * 2.3.6. The system shall provide learner to share note with others.
 
 ### 2.4. Recommendations
-* 2.4.1. The system shall provide a list of recommended courses to users.
-	* 2.4.1.1  The system shall provide users the option to mark courses in the recommendations list as "not interested".
-* 2.4.2. The system shall rank courses that are similar to recently completed courses of the user, courses that have the user's previously completed courses as prequisites and courses that are related to the user's area of interests higher in the recommendations list.
-* 2.4.3. The system shall rank the courses of the teachers with high reputation and courses of the users previous teachers' higher in the recommendations list.
+* 2.4.1. The system shall provide a list of recommended courses to learners.
+	* 2.4.1.1  The system shall provide learners the option to mark courses in the recommendations list as "not interested".
+* 2.4.2. The system shall rank courses that are similar to recently completed courses of the learner, courses that have the learner's previously completed courses as prequisites and courses that are related to the learner's area of interests higher in the recommendations list.
+* 2.4.3. The system shall rank the courses of the teachers with high reputation and courses of the learner's previous teachers higher in the recommendations list.
 ### 2.5. Search Engine
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
 * 2.5.2. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
