@@ -40,3 +40,12 @@
 |Explored the requirements pages from earlier projects|~2 hours|research, documentation|
 |Determined and added first draft Note taking requirements|~2 hours|research, documentation|
 |Prepared the personal effort page for this week|~10 mins|documentation|
+
+## Mehmet Gökberk Arslan
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended to two weekly meetings|~4 hours|communication|
+|Checked the previous projects to get ideas about the requirements page|~30 mins|research|
+|Created draft for the requirements for recommendations|~1 hour|documentation|
+|Modified the draft for the recommendations requirements|~45 mins|documentation|
+|Personal effort page|~10 mins|documentation|
