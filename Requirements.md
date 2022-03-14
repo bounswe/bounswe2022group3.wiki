@@ -109,15 +109,15 @@
 * 2.2.3. System should support sharing resources and files.
 
 ### 2.3. Note Taking
-* 2.3.1. The system shall provide learner to create a note taking page.
-* 2.3.2. The system shall provide learner to save notes in profile page.
-* 2.3.3. The system shall show saved notes in learners profile page.
-	* 2.3.3.1. The system should provide learner to sort notes according to date or popularity.
-	* 2.3.3.2. The system should provide learner to show previous notes according to filtered systems.
-		* 2.3.3.2.1. The note filtered system should provide learner to filter course name or lecturer.
-* 2.3.4. The system shall provide learner delete or rearrange note taking page.
-* 2.3.5. The system shall provide registered learner to connect notes, annotate and tag them.
-* 2.3.6. The system shall provide learner to share note with others.
+* 2.3.1. The system shall provide learners the ability to create a note taking page.
+* 2.3.2. The system shall provide learners the ability to save notes in their profile page.
+* 2.3.3. The system shall show the saved notes the learner in their profile page.
+	* 2.3.3.1. The system should provide learners the option to sort notes according to date or popularity.
+	* 2.3.3.2. The system should provide learners the option to show previous notes according to filtered systems.
+		* 2.3.3.2.1. The note filtered system should enable learners to filter course name or lecturer.
+* 2.3.4. The system shall provide learners the ability delete or rearrange note taking page.
+* 2.3.5. The system shall provide registered learners the ability to connect notes, annotate and tag them.
+* 2.3.6. The system shall provide learners the ability to share their notes with others.
 
 ### 2.4. Recommendations
 * 2.4.1. The system shall provide a list of recommended courses to learners.
