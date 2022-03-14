@@ -137,11 +137,11 @@
 * 2.5.3. The search results for questions and discussions shall be ranked according to date.
 * 2.5.4. The notes belonging to and shared with the user shall be searchable.
 
-### 2.5. Annotation
-* 2.5.1. System shall support annotating with text, images and URI.
-	* 2.5.1.1. System shall support external links in the case that users provide URI.
-* 2.5.2. System shall support links that relate to semantic resources about the resource.
-* 2.5.3 System shall provide a mechanism such that annotation can be applied to any context.
+### 2.6. Annotation
+* 2.6.1. System shall support annotating with text, images and URI.
+	* 2.6.1.1. System shall support external links in the case that users provide URI.
+* 2.6.2. System shall support links that relate to semantic resources about the resource.
+* 2.6.3 System shall provide a mechanism such that annotation can be applied to any context.
 
 # Non-Functional Requirements
 ### 3.1. Accessibility and Availability
