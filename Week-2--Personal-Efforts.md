@@ -58,4 +58,4 @@
 |Personal effort page|~10 mins|documentation|
 |Writing the requirements for `Event Organization` section|~1 hour|research, documentation|
 |Writing Meeting notes #3 |~30 minutes|documentation|
-|Documented questions about the Requirements subtopics under the issue [#26](https://github.com/bounswe/bounswe2022group3/issues/26)|~1.5 hours|research|
+|Documented questions about the Requirements subtopics under the issue [#26](https://github.com/bounswe/bounswe2022group3/issues/26)|~1.5 hours|documentation|
