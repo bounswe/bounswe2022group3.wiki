@@ -4,3 +4,20 @@ We are Group 3 from BOUN CMPE 352 Software Engineering course.
 **This place is under construction right now!** As Spring 2022 term goes by, it will be updated. 
 
 You can find information about our work from the sidebar. 
+
+## Project
+This project aims to create an e-learning platform that is motivated by learning rather than getting a grade. In this project, a learner will enroll in a learning experience where s/he will utilize resources and solve problems. Communication channels will support asking and answering questions, discussing ideas, and sharing resources, [more details.](https://github.com/bounswe/bounswe2022group3/blob/master/Project1-OLP.pdf)
+
+## Team Members
+* [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
+* [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
+* [Mehmet Gökberk Arslan](https://github.com/bounswe/bounswe2022group3/wiki/Mehmet-G%C3%B6kberk-Arslan)
+* [Bilal Aytekin](https://github.com/bounswe/bounswe2022group3/wiki/Bilal-Aytekin)
+* [Nurlan Dadashov](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov)
+* [Hatice Şule Erkul](https://github.com/bounswe/bounswe2022group3/wiki/Hatice-%C5%9Eule-Erkul)
+* [Kadir Ersoy](https://github.com/bounswe/bounswe2022group3/wiki/Kadir-Ersoy)
+* [Ahmet Kudu](https://github.com/bounswe/bounswe2022group3/wiki/Ahmet-Kudu)
+* [Salim Kemal Tirit](https://github.com/bounswe/bounswe2022group3/wiki/Salim-Kemal-Tirit)
+* [Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
+* [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
+* [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
