@@ -76,3 +76,11 @@
 |Weekly meetings |~4 hours|communication|
 | <ul><li> Tracking issues regarding the draft for requirements [#27](https://github.com/bounswe/bounswe2022group3/issues/27) </li> <li>Adding every part to [requirements page](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) as they got approval from reviewers</li></ul>|~3 hours|documentation|
 |Personal effort page|~10 mins|documentation|
+
+## Nurlan Dadashov
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Participating in team meetings | ~3 hours | communication |
+|[Deciding and documenting the Non-functional requirements](https://github.com/bounswe/bounswe2022group3/issues/12) | ~2 hours | research, documentation|
+|Reviewing requirements written by other team members | ~45 mins | communication |
+|Revising meeting notes| ~10 mins | documentation| 
