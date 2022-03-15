@@ -179,7 +179,7 @@
 
 ### 3.2. Security
 * 3.2.1. Emails shall be valid and unique.
-* 3.2.2. Passwords should be at least 8 characters long and contain at least one uppercase letter, one lowercase letter, one number, one special character.
+* 3.2.2. Passwords should be at least 6 characters long and contain at least one uppercase letter, one lowercase letter, one number, one special character.
 * 3.2.3. The system shall encrypt passwords with [SHA-256](https://en.wikipedia.org/wiki/SHA-2) algorithm using a randomly generated salt. Passwords hashes and the respective salt shall be stored in the database.
 * 3.2.4. Users shall not be able to perform actions that are not in the scope of their roles.
 	* 3.2.4.1 Users shall not be able to access or modify the data of other users.
