@@ -88,8 +88,8 @@
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
 |---|---|---|
-|Created a draft of requirement's glossary|~1 hours|documentation|
-|Attended the weekly meeting on Friday|~2 hours|communication|
+|Studied last years' glossaries and created a draft of requirement's glossary|~1.5 hours| reseach, documentation|
+|Attended the weekly meeting on Friday|~1.5 hours|communication|
 |Attended the check-up meeting on Sunday|~2 hours|communication|
 |Reviewing requirements|~1 hour|documentation|
 
