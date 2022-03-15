@@ -35,7 +35,7 @@
 | --- | --- | --- | --- |
 | Rearranging the communication plan |Salim Kemal Tirit | 13.03.2022 @23.59 | [#14](https://github.com/bounswe/bounswe2022group3/issues/14) |
 | Rearranging the main page |Muhammet Şen | 13.03.2022 @23.59 | [#27](https://github.com/bounswe/bounswe2022group3/issues/27) |
-| Rewriting the README file |Ahmet Kudu | 13.03.2022 @23.59 |
+| Rewriting the README file |Ahmet Kudu | 13.03.2022 @23.59 | [#29](https://github.com/bounswe/bounswe2022group3/issues/29) |
 | Prepare wiki page for Meeting Notes |Bengisu Takkin | 13.03.2022 @23.59 | [#19](https://github.com/bounswe/bounswe2022group3/issues/19) |
 | Adding requirements for User(learner) |Bengisu Takkin | 13.03.2022 @23.59 | [#18](https://github.com/bounswe/bounswe2022group3/issues/18) |
 | Adding requirements for User(lecturer) |Salim Kemal Tirit | 13.03.2022 @23.59 | [#17](https://github.com/bounswe/bounswe2022group3/issues/17) |
