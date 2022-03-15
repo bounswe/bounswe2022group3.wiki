@@ -84,3 +84,12 @@
 |[Deciding and documenting the Non-functional requirements](https://github.com/bounswe/bounswe2022group3/issues/12) | ~2 hours | research, documentation|
 |Reviewing requirements written by other team members | ~45 mins | communication |
 |Revising meeting notes| ~10 mins | documentation| 
+
+## Hatice Şule Erkul
+|Task|Duration|Type of work|
+|---|---|---|
+|Created a draft of requirement's glossary|~1 hours|documentation|
+|Attended the weekly meeting on Friday|~2 hours|communication|
+|Attended the check-up meeting on Sunday|~2 hours|communication|
+|Reviewing requirements|~1 hour|documentation|
+
