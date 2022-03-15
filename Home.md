@@ -21,6 +21,8 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
 
 ## Meeting
-Weekly meetings are held at 20:00 every Friday. 
+Weekly meetings are held at 20:00 every Wednesday and Friday. 
 
-Team members communicate through GitHub, Slack and WhatsApp group chat.
+* [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022)
+* [Week 2 - 11.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-11.03.2022)
+* [Week 2 - 13.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-13.03.2022)
