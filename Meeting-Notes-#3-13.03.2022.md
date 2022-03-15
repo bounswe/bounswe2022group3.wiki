@@ -27,6 +27,6 @@
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
-| Gathering questions for each sub-topic | Group Work | 15.03.2022 @09.00 | [#26](https://github.com/bounswe/bounswe2022group3/issues/26) |
-| Organizing the [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) wiki page |Muhammet Şen| 15.03.2022 @09.00 | [#27](https://github.com/bounswe/bounswe2022group3/issues/27)|
+| Gathering questions for each sub-topic | Group Work | 16.03.2022 | [#26](https://github.com/bounswe/bounswe2022group3/issues/26) |
+| Organizing the [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) wiki page |Muhammet Şen| 16.03.2022 | [#27](https://github.com/bounswe/bounswe2022group3/issues/27)|
 | Documenting Meeting#3 notes | Kadir Ersoy | 13.03.2022 @23.59 | [#28](https://github.com/bounswe/bounswe2022group3/issues/28) |
