@@ -93,3 +93,12 @@
 |Attended the check-up meeting on Sunday|~2 hours|communication|
 |Reviewing requirements|~1 hour|documentation|
 
+## Ahmet Kudu
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended the weekly meeting|~2 hours|communication|
+|Researched on what the requirements should be and considered previous projects|~2 hours|research, documentation|
+|Updated read.me and wiki page|~2 hours|documentation|
+|Attended one more meeting|~2 hours|communication|
+|Prepared the personal effort page for this week|~10 mins|documentation|
+
