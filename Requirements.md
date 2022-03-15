@@ -76,11 +76,11 @@
 				* 2.1.1.2.4.3.3. When student enrolls in a new course.
 				* 2.1.1.2.4.3.4. When student drops a course.
 		* 2.1.1.2.5. Monitoring
-			* 2.1.1.2.5.1. the system shall keep track of the student process in a course showing the following features:
+			* 2.1.1.2.5.1. System shall keep track of the student process in a course showing the following features:
 				* 2.1.1.2.5.1.1. How many sections of a course completed so far.
 				* 2.1.1.2.5.1.2. The remaining sections of the course.
-			* 2.1.1.2.5.2. the system shall keep a monitoring page section for every course that the student takes.
-			* 2.1.1.2.5.3. if student drops a course, its monitoring record shall be erased.
+			* 2.1.1.2.5.2. System shall keep a monitoring page section for every course that the student takes.
+			* 2.1.1.2.5.3. If student drops a course, its monitoring record shall be erased.
 			* 2.1.1.2.5.4. The entire monitoring page shall be visible only to the student.
 			* 2.1.1.2.5.5. A section of the monitoring page that is related to a specific course shall be visible to the teacher giving the lesson.
 	* 2.1.1.3. -Following
@@ -97,7 +97,7 @@
 				* 2.1.1.3.2.2.2.3. Achivements
 				* 2.1.1.3.2.2.2.4. Interests
 * 2.1.2. Teacher Profile Page
-	* 2.1.2.1. System shall keep a profile page for every user registered as a teacher. The page can be edited by the student.
+	* 2.1.2.1. System shall keep a profile page for every user registered as a teacher. The page can be edited by the lecturer.
 	* 2.1.2.2. The profile page shall have the following sections:
 		* 2.1.2.2.1. Bio
 			* 2.1.2.2.1.1. System shall keep an bio section in the profile page written by the teacher.
@@ -141,7 +141,7 @@
 ### 2.3. Note Taking
 * 2.3.1. The system shall provide learners the ability to create a note taking page.
 * 2.3.2. The system shall provide learners the ability to save notes in their profile page.
-* 2.3.3. The system shall show the saved notes the learner in their profile page.
+* 2.3.3. The system shall show the saved notes of the learner in their profile page.
 	* 2.3.3.1. The system should provide learners the option to sort notes according to date or popularity.
 	* 2.3.3.2. The system should provide learners the option to show previous notes according to filtered systems.
 		* 2.3.3.2.1. The note filtered system should enable learners to filter course name or lecturer.
