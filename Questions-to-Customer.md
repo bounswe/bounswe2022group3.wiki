@@ -4,21 +4,21 @@
 - Only Lecturers are allowed to organize events.
 
 > Should events have entrance fee?
-- `They don't have to have an entrance fee, but they could have it. `
+- They don't have to have an entrance fee, but they could have it. 
 
 > Should events be visible to every user or just the ones that are enrolled to the class? (for lecturer meetings)
-- `If the class is public then every user could see it, for private classes, only the learners enrolled in that class and the lecturer can see that event. `
+- If the class is public then every user could see it, for private classes, only the learners enrolled in that class and the lecturer can see that event.
  
 > What happens if very few people interested in event? Maybe there should be a lower limit of attendance to organize the meeting and should be postponed or canceled otherwise? (System should notify the users if the event got postponed or canceled) 
-- `If there are not enough participation event should be cancelled.`
+- If there are not enough participation event should be cancelled.
 
 > Should we make an upcoming events feature in recommendations?
   > * Shown to user by popularity of events(high attendance, almost full of attendance capacity)
   > * Events of the lecturers of already enrolled classes needs higher priority?
-- `Recommendation should be focused on learning, do not recommend events.`
+- Recommendation should be focused on learning, do not recommend events.
 
 > Should events be searchable?
-- `No. `
+- No.
 
 ### System - Annotation:
 
