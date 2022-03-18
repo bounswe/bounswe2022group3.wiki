@@ -22,74 +22,74 @@
 
 ### System - Annotation:
 
-* What is the scope of annotation? (Where, when can it be used?)
-> Classes, events, and class materials should be open to annotation. 
+> What is the scope of annotation? (Where, when can it be used?)
+- Classes, events, and class materials should be open to annotation. 
 
-* What extra types of content can be annotated? (Profile pages,)
-> You should not implement annotaion for profile pages. Learning related material should be open to annotation. 
+> What extra types of content can be annotated? (Profile pages,)
+- You should not implement annotaion for profile pages. Learning related material should be open to annotation. 
 
-* What are the restrictions on annotations?
-> There are no restrictions regarding annotations for now. 
+> What are the restrictions on annotations?
+- There are no restrictions regarding annotations for now. 
 
 ### System - Communicaton Channel:
 
-* What is the difference between asking questions and discussion of ideas?
-  * System shall support both one-to-one chat and group chat functions.
+> What is the difference between asking questions and discussion of ideas?
+- System shall support both one-to-one chat and group chat functions.
 
-* What platforms can be taken reference for this? (github for mentioning etc, reddit, moodle, ... ?) 
-> There are no examples on this topic. 
+> What platforms can be taken reference for this? (github for mentioning etc, reddit, moodle, ... ?) 
+- There are no examples on this topic. 
 
 ### User
 
-- Should the user verification made by phone or mail or else_
-  - Should system send a message to the phone number for verification?
-  - Should there be an Captcha?
-> User should be verified via e-mail. You do not need to implement Captcha.
+> Should the user verification made by phone or mail or else_
+> - Should system send a message to the phone number for verification?
+> - Should there be an Captcha?
+- User should be verified via e-mail. You do not need to implement Captcha.
 
-- Will there be Guest User feature?
-> No, there won't be guest users.
+> Will there be Guest User feature?
+- No, there won't be guest users.
 
-- Should user login to see course content?
-> Yes. 
+> Should user login to see course content?
+- Yes. 
 
-- Will there be a course fee? Will there be a premium account?
-> No, all the content on the platform should be free. Only the events with entrance fees will require payment.
+> Will there be a course fee? Will there be a premium account?
+- No, all the content on the platform should be free. Only the events with entrance fees will require payment.
 
-- Should there be an option for registiration and login via social media accounts?
-> Yes, it can be an option.
+> Should there be an option for registiration and login via social media accounts?
+- Yes, it can be an option.
 
-- Will the lecturers be allowed to give certificates?
-> Rather than certificates, badges could be given to learners. 
+> Will the lecturers be allowed to give certificates?
+- Rather than certificates, badges could be given to learners. 
 
 ####  Lecturer
 
-- Should lecturers confirm their skills by showing a certificate?
-> Will be answered. 
+> Should lecturers confirm their skills by showing a certificate?
+- Will be answered. 
 
 #### Learner
 
-- Should we consider learner education-experience for recommendations?
-> Recommendation questions will be answered later. 
+> Should we consider learner education-experience for recommendations?
+- Recommendation questions will be answered later. 
 
 ### Note Taking
 
-- Where should the note taking take place? On profile or after lectures or etc?
-> This functionality should be a part of courses. If a user wants to share their notes they can share it inside that course.
+> Where should the note taking take place? On profile or after lectures or etc?
+- This functionality should be a part of courses. If a user wants to share their notes they can share it inside that course.
 
-- Should the system provide learner to give permissions read-only,editing,delete to shared notes ?
-> It is not necessary but possible.
+> Should the system provide learner to give permissions read-only,editing,delete to shared notes ?
+- It is not necessary but possible.
 
-- Note taking system as a github profile page and notes as repos ?
-> You can store all of the notes of a user in a hyper-link.
+> Note taking system as a github profile page and notes as repos ?
+- You can store all of the notes of a user in a hyper-link.
 
 
 ### Uncategorized Questions
 
-- How should the notification system work?
-> You should decide that.
+> How should the notification system work?
+- You should decide that.
 
-- Should the user be able to upload files to our server?
-> Only hyper-links are needed.
+> Should the user be able to upload files to our server?
+- Only hyper-links are needed.
 
-- Will there be a filtering system?
-> Yes.
+> Will there be a filtering system?
+- Yes.
