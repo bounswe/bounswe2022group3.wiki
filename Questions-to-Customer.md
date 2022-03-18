@@ -1,7 +1,7 @@
 ### Event Organization
 
 > Should every user be allowed to organize events?
-- `Only Lecturers are allowed to organize events.`
+- Only Lecturers are allowed to organize events.
 
 > Should events have entrance fee?
 - `They don't have to have an entrance fee, but they could have it. `
