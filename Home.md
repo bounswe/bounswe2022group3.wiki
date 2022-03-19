@@ -26,3 +26,4 @@ Weekly meetings are held at 20:00 every Wednesday and Friday.
 * [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022)
 * [Week 2 - 11.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-11.03.2022)
 * [Week 2 - 13.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-13.03.2022)
+* [Week 3 - 18.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-18.03.2022)
