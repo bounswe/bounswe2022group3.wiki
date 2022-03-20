@@ -1,6 +1,7 @@
 ## Project
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements)
 * [Questions about Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Questions-to-Customer)
+* [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group3/wiki/User-Scenarios-and-Mockups)
 
 ## Team Members
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
