@@ -1,3 +1,3 @@
-* Scenerio 1
+* [Scenerio 1](https://github.com/bounswe/bounswe2022group3/wiki/Scenerio-1)
 * Scenerio 2
 * Scenerio 3
