@@ -30,7 +30,7 @@
   - Scenarios:
     - Scenario 1: A lecturer will organize an event.
     - Scenario 2: A learner will ask a question in discussion page of a course.
-    - Scenario 1: A learner will create a note.
+    - Scenario 3: A learner will create a note.
   
 # Action Items
 |Action|Assignee|Deadline|Issue|
@@ -43,7 +43,7 @@
 | Scenario 3 |<ul><li>Nurlan Dadashov</li><li>Bilal Aytekin</li><li>Bengisu Takkin</li><li>Burak Yılmaz</li></ul> |20.03.2022| will be created| 
 | Mockups for Scenario 1 |<ul><li>Kadir Ersoy</li><li>Salim Kemal Tirit</li><li>Mertcan Özkan</li><li>Akif Akbaba</li></ul> |22.03.2022| will be created|
 |Mockups for Scenario 2 |<ul><li>Gökberk Arslan</li><li>Muhammet Şen</li><li>Şule Erkul</li><li>Ahmet Kudu</li></ul> |22.03.2022| will be created|
-| Mockups forScenario 3 |<ul><li>Nurlan Dadashov</li><li>Bilal Aytekin</li><li>Bengisu Takkin</li><li>Burak Yılmaz</li></ul> |22.03.2022| will be created| 
+| Mockups for Scenario 3 |<ul><li>Nurlan Dadashov</li><li>Bilal Aytekin</li><li>Bengisu Takkin</li><li>Burak Yılmaz</li></ul> |22.03.2022| will be created| 
 |Tracking statuses of Personal Effort Pages #3 | Kadir Ersoy  | 22.03.2022 @23.59 | [#33](https://github.com/bounswe/bounswe2022group3/issues/33) |
 
 
