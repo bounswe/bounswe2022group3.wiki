@@ -9,3 +9,4 @@ Describe each step until the scenario is completed. Steps must be enumerated.
 *  Acceptance criteria (the conditions that describe a successful outcome for the action)
 
 # Mockup
+![scenario_3_web](https://user-images.githubusercontent.com/45170430/159320402-f8e918a4-a2c8-47e0-a8bd-284d80553552.png)
