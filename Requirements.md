@@ -157,7 +157,7 @@
 				* 2.1.2.2.4.3.1. When lecturer arranges a meeting or joins one.
 				* 2.1.2.2.4.3.2. When the lecturer opens a new course.
 				* 2.1.2.2.4.3.3. When the lecturer closes a course.
-				* 2.1.2.2.4.3.3. When the lecturer opens a quiz for one course.
+				* 2.1.2.2.4.3.4. When the lecturer opens a quiz for one course.
 		* 2.1.2.2.5. Monitoring
 			* 2.1.2.2.5.1. Following statistics shall be kept by the system about each course:
 				* 2.1.2.2.5.1.1. How many learners have enrolled the course.
@@ -177,7 +177,7 @@
 				* 2.1.2.3.2.1.3. Knowledge
 				* 2.1.2.3.2.1.4. Interests
 				* 2.1.2.3.2.1.5. Feedback Section
-				* 2.1.2.3.2.1.4. Monitoring
+				* 2.1.2.3.2.1.6. Monitoring
 			* 2.1.2.3.2.2.  Following a learner profile
 				* 2.1.2.3.2.2.2.1. Activities
  				* 2.1.2.3.2.2.2.2. bio
