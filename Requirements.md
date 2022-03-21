@@ -170,7 +170,7 @@
 				* 2.1.2.2.6.2.1. This review point shall be the avarage of reviews given by the learners taking the a course of the lecturer.
 	* 2.1.2.3. Following
 		* 2.1.2.3.1. System shall keep record of the user profiles that are followed by the user.(?)
-		* 2.1.2.3.2. System shall allow the learner to see the following features of a profile:
+		* 2.1.2.3.2. System shall allow the lecturer to see the following features of a profile:
 			* 2.1.2.3.2.1.  Following a lecturer profile
 				* 2.1.2.3.2.1.1. Activities
 				* 2.1.2.3.2.1.2. Bio
