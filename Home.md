@@ -6,6 +6,10 @@ You can find information about our work from the sidebar.
 ## Project
 This project aims to create an e-learning platform that is motivated by learning rather than getting a grade. In this project, a learner will enroll in a learning experience where s/he will utilize resources and solve problems. Communication channels will support asking and answering questions, discussing ideas, and sharing resources, [more details.](https://github.com/bounswe/bounswe2022group3/blob/master/Project1-OLP.pdf)
 
+* [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements)
+* [Questions about Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Questions-to-Customer)
+* [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group3/wiki/User-Scenarios-and-Mockups)
+
 ## Team Members
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
 * [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
