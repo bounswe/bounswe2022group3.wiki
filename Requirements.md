@@ -51,6 +51,7 @@
 	* 1.1.3.7. Public profiles shall be visible to all users.
 	* 1.1.3.8. Users should have their interests and their knowledge in their profile page. 
 	* 1.1.3.9. Users should have their activities and achievements in their profile page. 
+	* 1.1.3.10. Users shall be able to block other users.
 ### 1.2. Learner	
 * 1.2.1. Learners shall enroll to any course s/he wants to.
 * 1.2.2. Learners shall track their own process in any course from their profile page.
@@ -62,10 +63,9 @@
 * 1.2.7. Learners shall be able to attend polls that are opened by lecturers.
 ### 1.3. Lecturer
 * 1.3.1. Lecturers shall be able to open a course according to their experience.
-* 1.3.2. Lecturers shall have a profile that is open to all users which shows their experience and their reputation.
-* 1.3.3. Lecturers shall be able to use searching feature. 
-* 1.3.4. Lecturers shall be able to use scheduling meetings and preparing events feature.
-* 1.3.5. Lecturers shall be able to use opening poll feature. 
+* 1.3.2. Lecturers shall be able to use searching feature. 
+* 1.3.3. Lecturers shall be able to use scheduling meetings and preparing events feature.
+* 1.3.4. Lecturers shall be able to use opening poll feature. 
 ### 1.4. Search Engine
 * 1.4.1. Users shall be able to search for courses by entering keywords.
 * 1.4.2. Users shall be able to search the communication channel for questions or discussions by entering keywords.
