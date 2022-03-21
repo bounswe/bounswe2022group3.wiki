@@ -104,6 +104,7 @@
 				* 2.1.1.2.4.3.2. When a learner completes a course or a section of it. 
 				* 2.1.1.2.4.3.3. When learner enrolls in a new course.
 				* 2.1.1.2.4.3.4. When learner drops a course.
+				* 2.1.1.2.4.3.5. When a learner attends a quiz.
 		* 2.1.1.2.5. Monitoring
 			* 2.1.1.2.5.1. System shall keep track of the learner process in a course showing the following features:
 				* 2.1.1.2.5.1.1. How many sections of a course completed so far.
@@ -121,6 +122,8 @@
 				* 2.1.1.3.2.1.2. Bio
 				* 2.1.1.3.2.1.3. Knowledge
 				* 2.1.1.3.2.1.4. Interests
+				* 2.1.1.3.2.1.5. Feeback Section
+				* 2.1.1.3.2.1.6. Monitoring
 			* 2.1.1.3.2.2.  Following a learner profile
 				* 2.1.1.3.2.2.2.1. Activities
  				* 2.1.1.3.2.2.2.2. Bio
@@ -154,12 +157,13 @@
 				* 2.1.2.2.4.3.1. When lecturer arranges a meeting or joins one.
 				* 2.1.2.2.4.3.2. When the lecturer opens a new course.
 				* 2.1.2.2.4.3.3. When the lecturer closes a course.
+				* 2.1.2.2.4.3.3. When the lecturer opens a quiz for one course.
 		* 2.1.2.2.5. Monitoring
 			* 2.1.2.2.5.1. Following statistics shall be kept by the system about each course:
 				* 2.1.2.2.5.1.1. How many learners have enrolled the course.
 				* 2.1.2.2.5.1.2.  How many learners have finished the course.
 				* 2.1.2.2.5.1.3.  How many learners have dropped the course.
-			* 2.1.2.2.5.2. Monitoring  section shall be visible by all users.
+				* 2.1.2.2.5.1.4.  How many learners have attended which quizes of a course.
 		* 2.1.2.2.6. Feedback Section
 			* 2.1.2.2.6.1. System shall keep a feedback section for each lecturer.
 			* 2.1.2.2.6.2. Feedback section shall contain a review point between one to five for ecah course that lecturer gives.
@@ -172,6 +176,8 @@
 				* 2.1.2.3.2.1.2. Bio
 				* 2.1.2.3.2.1.3. Knowledge
 				* 2.1.2.3.2.1.4. Interests
+				* 2.1.2.3.2.1.5. Feedback Section
+				* 2.1.2.3.2.1.4. Monitoring
 			* 2.1.2.3.2.2.  Following a learner profile
 				* 2.1.2.3.2.2.2.1. Activities
  				* 2.1.2.3.2.2.2.2. bio
@@ -183,7 +189,7 @@
 				* 2.1.2.4.1.1.1. System shall allow other users to see the lecturers profile if lecturer opts to choose public profile.
 				* 2.1.2.4.1.1.2. System shall allow other non-follower users to see the profile page as if they were a follower of the lecturer.(see 2.1.1.3.2.2. and 2.1.2.3.2.2.)
 			* 2.1.2.4.1.2. Private Profile
-				* 2.1.2.4.1.2.1. System shall not  allow other non-follower users to see the lecturer profile if lecturer opts to choose private profile.
+				* 2.1.2.4.1.2.1. System shall not  allow other non-follower users to see the lecturers profile if lecturer opts to choose private profile.
 			* 2.1.2.4.1.3. If the lecturer blocks another user, that user shall not be able to see the lecturer's profile page regardless of the profile page setting.
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
