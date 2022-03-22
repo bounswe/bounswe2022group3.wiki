@@ -1,9 +1,27 @@
 # Scenario
 ## The User - Persona
+<figure>
+<img src = "https://user-images.githubusercontent.com/15876225/159442236-f7583338-e971-4b53-829e-f432a128e049.jpg">
+<div></div>
+<figcaption> <sub>Image is taken from <a href = "https://this-person-does-not-exist.com/en">This Person Does Not Exist</a></sub></figcaption>
+</figure>
+
+&nbsp;
+
+Jack is an electrical engineering student in University of Michigan.  He is interested in web development and wants to get a job as a developer. He could not enroll to the courses in his own university so he decided to use an online learning program.  
 
 ## Preconditions
-
+- Jack has an account on the platform.
+- He enrolled to CS104, introduction to web development course, one week ago.
 ## Scenario Actions
+- After watching the first week's content, Jack tries to set up his own computer for web development. He downloaded the IDE specified in the lecture; however, he chose x64 instead of x86 architecture. IDE seems to be installed but Jack sees that it is not working as expected. He decides to ask this to lecturer and his classmates. 
+
+- He visits the discussions page of CS104. He looks through other questions before creating a duplicate question however there are no similar questions to trouble he is experiencing.
+- He creates a new question by describing the status and adding a few screenshots. 
+- After some time, a classmate responds by asking questions about his computer and operating system. After some back and forth, classmate provides a link for Jack and wants him to download the installer he provided. 
+- Jack goes to the URL, downloads and installs the correct version of the IDE.
+- After testing for a minute, he thanks to classmate and closes the discussion.
+
 
 ## Acceptance Criteria
 # Mockup
