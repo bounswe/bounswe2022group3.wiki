@@ -12,10 +12,12 @@ During the lectures, `<Name>` feels the need to take notes to summarize that par
 * Click `Create Notes`
 * Add relevant notes to that body.
 * Click `Save`.
+
 Then, if they want to see their notes about that course:
 * Goes to the relevant course page from their courses page.
 * Click `Notes` on the sidebar.
 * Filter the notes depending on the need.
+
 Then, edit or delete those notes by respectively clicking:
 * Edit: Click `Edit` --> Edit note body --> Click `Save`
 * Delete: Click `Delete`
