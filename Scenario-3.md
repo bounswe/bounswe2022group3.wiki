@@ -2,15 +2,28 @@
 
 *  The user and their persona (role)
 ## Preconditions
-* <Name> is already a learner in the platform, already logged in.
-* <Name> has access to the course content that they want to take notes of.
+* `<Name>` is already a learner in the platform, already logged in.
+* `<Name>` has access to the course content that they want to take notes of.
 
 ## Scenerio Actions
-* During the lectures, <Name> feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the lecture all over again.
+During the lectures, `<Name>` feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the lecture all over again:
+* Goes to the relevant course page from their courses page
+* Chooses the topic that they want to add notes to.
+* Click `Create Notes`
+* Add relevant notes to that body.
+* Click `Save`.
+Then, if they want to see their notes about that course:
+* Goes to the relevant course page from their courses page.
+* Click `Notes` on the sidebar.
+* Filter the notes depending on the need.
+Then, edit or delete those notes by respectively clicking:
+* Edit: Click `Edit` --> Edit note body --> Click `Save`
+* Delete: Click `Delete`
 
-*  Specific actions to achieve some desired goal (what the user wants to do).
-Describe each step until the scenario is completed. Steps must be enumerated.
-*  Acceptance criteria (the conditions that describe a successful outcome for the action)
+## Acceptance Criteria (Will need to edit those to match requirements)
+* When a note is created and saved, it should be successfully displayed in relevant courses' relevant topics/subparts.
+* Users shall be able to edit the notes whenever they want.
+* Users shall be able to link/connect other notes.
 
 # Mockup
 ![scenario_3_web](https://user-images.githubusercontent.com/45170430/159320402-f8e918a4-a2c8-47e0-a8bd-284d80553552.png)
