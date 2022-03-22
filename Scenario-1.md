@@ -24,7 +24,8 @@ Yone is a 56 year old film critic, passionate about movies, loves talking and wr
 # Mockup
 ## Web Mockup
 
-![web scenario 1](https://user-images.githubusercontent.com/64011660/159524805-8dd9a75c-6e9f-4b94-9fe2-da3156fa529a.png)
+![web scenario#1](https://user-images.githubusercontent.com/64011660/159525021-234343ab-619c-493b-b460-2d26a0180537.png)
+
 
 
 ## Mobile Mockup
