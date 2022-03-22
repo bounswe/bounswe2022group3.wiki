@@ -1,14 +1,15 @@
 # Scenario
 <img src="https://pm1.narvii.com/6352/5980bb38418ec17c61cfd6701f007f2b915ef5be_hq.jpg" width=20% height=10%>
+
 ## The User, Persona 
-* Kaneki Ken is a 19 years old student at Kamii University. He learns by taking notes neatly however it is hard for him to keep track of them. So he decided to use this platform's note taking futures.)
+* Kaneki Ken is a 19 years old student at Kamii University. He learns by taking notes neatly however it is hard for him to keep track of them. So he decided to use this platform's note taking futures.
 
 ## Preconditions
-* `<Name>` is already a learner in the platform, already logged in.
-* `<Name>` has access to the course content that they want to take notes of.
+* Kaneki Ken is already a learner in the platform, already logged in.
+* Kaneki Ken has access to the course content that they want to take notes of.
 
 ## Scenerio Actions
-During the lectures, `<Name>` feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the lecture all over again:
+During the lectures, Kaneki Ken feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the lecture all over again:
 * Goes to the relevant course page from their courses page
 * Chooses the topic that they want to add notes to.
 * Click `Create Notes`
