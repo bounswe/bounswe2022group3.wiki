@@ -1,5 +1,7 @@
 # Scenario
-https://pm1.narvii.com/6352/5980bb38418ec17c61cfd6701f007f2b915ef5be_hq.jpg
+![]([Kaneki Ken](https://pm1.narvii.com/6352/5980bb38418ec17c61cfd6701f007f2b915ef5be_hq.jpg) 
+
+## The User, Persona * Kaneki Ken is a 19 years old student at Kamii University. He learns by taking notes neatly however it is hard for him to keep track of them. So he decided to use this platform's note taking futures.)
 ## The User, Persona
 * Kaneki Ken is a 19 years old student at Kamii University. He learns by taking notes neatly however it is hard for him to keep track of them. So he decided to use this platform's note taking futures.
 ## Preconditions
