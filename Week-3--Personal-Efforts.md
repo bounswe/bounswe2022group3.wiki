@@ -19,6 +19,12 @@
 ## Ahmet Kudu
 ## Muhammet Şen
 ## Bengisu Takkin
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attending team meeting|1.5 hours|communication|
+|[Writing Persona #3](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|1 hour|documentation|
+|[Creating the Main Page Mockup for Web](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|3 hours|design|
+|[Creating the Course Page Mockup for Web](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|1.5 hours|design|
 ## Burak Yılmaz
 ## Salim Kemal Tirit
 ## Mertcan Özkan
