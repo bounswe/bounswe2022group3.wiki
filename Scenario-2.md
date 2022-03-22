@@ -24,4 +24,10 @@ Jack is an electrical engineering student in University of Michigan.  He is inte
 
 
 ## Acceptance Criteria
+- 1.2.1. Learners shall enroll to any course s/he wants to
+- 1.2.5. Learners shall be able to use communication tools for asking
+- 2.2.1. System shall provide an interface such that users can ask and answer questions.
+- 2.2.2. System shall provide a discussion section for any type of user.
+- 2.2.2.1. System should support replying, mentioning and threaded messages.
+
 # Mockup
