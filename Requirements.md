@@ -61,11 +61,13 @@
 * 1.2.5. Learners shall be able to use communication tools for asking  
 * 1.2.6. Learners shall be able to evaluate the course content and the lecturers performance. 
 * 1.2.7. Learners shall be able to attend polls that are opened by lecturers.
+* 1.2.8. Learners shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
 ### 1.3. Lecturer
 * 1.3.1. Lecturers shall be able to open a course according to their experience.
 * 1.3.2. Lecturers shall be able to use searching feature. 
-* 1.3.3. Lecturers shall be able to use scheduling meetings and preparing events feature.
-* 1.3.4. Lecturers shall be able to use opening poll feature. 
+* 1.3.3. Lecturers shall be able to organize and schedule events.
+  * 1.3.3.1 If there are not enough participation event should be cancelled.
+* 1.3.4. Lecturers shall be able to create a poll, allowed to be filled by the students enrolled in their course.
 ### 1.4. Search Engine
 * 1.4.1. Users shall be able to search for courses by entering keywords.
 * 1.4.2. Users shall be able to search the communication channel for questions or discussions by entering keywords.
