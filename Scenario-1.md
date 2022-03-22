@@ -14,11 +14,10 @@ Yone is a 56 year old film critic, passionate about movies, loves talking and wr
 - After the results of the poll, he sets up the event on the website (according to these [criterias](https://github.com/bounswe/bounswe2022group3/issues/25)), announcing it to every student. 
 - Event will be at a small cinema. Yone sets up one of the theaters reserved for this event, thus attendance will be allowed only to the enrolled students and it will have a small entrance fee. Attendance capacity is set to the number of current enrolled students.
 ## Acceptance Criteria
-- Lecturers shall be able to organize and schedule meetings.
-- Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
-- If there are not enough participation event should be cancelled.
-- Users should be able to view upcoming events of their enrolled classes.
-- Lecturers shall be able to create a poll, allowed to be filled by the students enrolled in their course.
+- 1.2.8 Learners shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
+- 1.3.3 Lecturers shall be able to organize and schedule meetings.
+- 1.3.3.1 If there are not enough participation event should be cancelled.
+- 1.3.4 Lecturers shall be able to create a poll, allowed to be filled by the students enrolled in their course.
 
 ***
 
