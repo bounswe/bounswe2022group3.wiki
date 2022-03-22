@@ -22,3 +22,10 @@
 ## Burak Yılmaz
 ## Salim Kemal Tirit
 ## Mertcan Özkan
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attending team meeting|1.5 hours|communication|
+|[Reviewing Senario #1](https://github.com/bounswe/bounswe2022group3/issues/37)|~1 hour|documentation|
+|[Editing Requirements Page](https://github.com/bounswe/bounswe2022group3/issues/31)|~3 hours|documentation|
+|Reviewing Web Mockup Template -Scenario 1|30 mins|review, design|
+|Reviewing Mobile Mockup Template -Scenario 1|30 mins|review, design|
