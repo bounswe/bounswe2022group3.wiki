@@ -31,4 +31,5 @@ Then, edit or delete those notes by respectively clicking:
 * Users shall be able to link/connect other notes.
 
 # Mockup
+## Web Mockup
 ![scenario3_webmockup](https://user-images.githubusercontent.com/45170430/159533360-d3a057c5-57f2-4642-937b-a607ea58698d.png)
