@@ -11,13 +11,14 @@ Yone is a 56 year old film critic, passionate about movies, loves talking and wr
 ## Scenario, Actions
 - After several introductory lessons for two weeks, Yone decides to organize an event, a gathering, to watch the first movie that students will write their first critique on. It will also serve as a first face to face meeting, allowing him to know students and them knowing each other. 
 - Yone sets up a poll to find out most preferable day and time to meet-up, aiming to maximize the attendance.
-- After the results of the poll, he sets up the event on the website, announcing it to every student. 
+- After the results of the poll, he sets up the event on the website (according to these [criterias](https://github.com/bounswe/bounswe2022group3/issues/25)), announcing it to every student. 
 - Event will be at a small cinema. Yone sets up one of the theaters reserved for this event, thus attendance will be allowed only to the enrolled students and it will have a small entrance fee. Attendance capacity is set to the number of current enrolled students.
 ## Acceptance Criteria
 - Lecturers shall be able to organize and schedule meetings.
-- Users shall be able to join the attendance list of the event that they would like to participate.
+- Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
 - If there are not enough participation event should be cancelled.
 - Users should be able to view upcoming events of their enrolled classes.
+- Lecturers shall be able to create a poll, allowed to be filled by the students enrolled in their course.
 
 ***
 
