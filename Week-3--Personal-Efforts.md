@@ -11,6 +11,11 @@
 |Revising Meeting Notes |10 mins|documentation|
 ## Hatice Şule Erkul
 ## Kadir Ersoy
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attending team meeting|1.5 hours|communication|
+|[Writing Senario #1](https://github.com/bounswe/bounswe2022group3/issues/37)|2 hours|documentation|
+|[Organizing Senario #1 page](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1)|1 hour|documentation|
 ## Ahmet Kudu
 ## Muhammet Şen
 ## Bengisu Takkin
