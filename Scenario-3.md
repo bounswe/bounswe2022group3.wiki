@@ -8,7 +8,7 @@
 * Kaneki Ken is already a learner in the platform, already logged in.
 * Kaneki Ken has access to the course content that they want to take notes of.
 
-## Scenerio Actions
+## Scenario Actions
 During the lectures, Kaneki Ken feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the lecture all over again:
 * Goes to the relevant course page from their courses page
 * Chooses the topic that they want to add notes to.
