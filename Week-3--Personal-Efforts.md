@@ -1,5 +1,11 @@
 ## Arif Akbaba
+
 ## Bilal Aytekin
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attended the weekly meeting|1.5 hours|communication|
+|Created the mobile mockup for [Scenario #3](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|2 hours|design|
+
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
 | --- | --- | --- |
