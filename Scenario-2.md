@@ -31,3 +31,7 @@ Jack is an electrical engineering student in University of Michigan.  He is inte
 - 2.2.2.1. System should support replying, mentioning and threaded messages.
 
 # Mockup
+
+## Mobile Mockup
+![mockup2](https://user-images.githubusercontent.com/74207333/159613283-7bbf95d3-afdb-495d-ac5d-3fffad9ddfe9.png)
+
