@@ -55,7 +55,7 @@
 |Weekly meeting on zoom|1.5 hours|communication|
 |Reviewing repositories for reference|1 hour|research|
 |Designing & Writing preconditions, actions and acceptance criteria for [scenerio#3](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|30 minutes|review, design|
-|Review all the scenarios, feedback|1 hour|research, communication|
+|Review all the scenarios, feedback|1 hour|review, communication|
 ## Salim Kemal Tirit
 |Task|Duration|Type of work|
 | --- | --- | --- |
