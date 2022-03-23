@@ -1,6 +1,12 @@
 ## Arif Akbaba
 ## Bilal Aytekin
 ## Mehmet Gökberk Arslan
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Weekly meeting on zoom|1.5 hours|communication|
+|Reviewing mobile mockup template|15 minutes|review, design|
+|[Creating a mobile mockup for scenario #2](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-2)|3 hours|design|
+
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
 | --- | --- | --- |
