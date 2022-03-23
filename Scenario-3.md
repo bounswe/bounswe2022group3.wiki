@@ -2,7 +2,7 @@
 <img src="https://pm1.narvii.com/6352/5980bb38418ec17c61cfd6701f007f2b915ef5be_hq.jpg" width=20% height=10%>
 
 ## The User, Persona 
-* Kaneki Ken is a 19 years old student at Kamii University. He learns by taking notes neatly however it is hard for him to keep track of them. So he decided to use this platform's note taking futures.
+* Kaneki Ken is a 19 years old student at Kamii University. He is a self-learner and likes to improve himself in different aspects. He found this platform and started to use it. So far, he was a person who neatly takes notes to papers during his studies however it is hard for him to keep track of all of them. So he decided to also use this platform's note taking futures.
 
 ## Preconditions
 * Kaneki Ken is already a learner in the platform, already logged in.
