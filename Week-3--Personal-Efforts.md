@@ -54,7 +54,7 @@
 |Task|Duration|Type of work|
 | --- | --- | --- |
 |Attending the weekly meeting on zoom|1.5 hours|communication|
-|Creating the web mockup for [Scenario#1](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1)|4 hour|Design|
+|Creating the web mockup for [Scenario#1](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1)|4 hours|Design|
 
 
 
