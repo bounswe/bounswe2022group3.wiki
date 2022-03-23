@@ -1,4 +1,10 @@
 ## Arif Akbaba
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attending team meeting|1.5 hours|communication|
+|Creating [mobile mockup Senario #1](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1#mobile-mockup)|2.5 hours|design|
+|Reviewing senario #1 |10 min|review,design|
+|Reviewing web mockup for senario #1|10 min|review,design|
 
 ## Bilal Aytekin
 |Task|Duration|Type of work|
