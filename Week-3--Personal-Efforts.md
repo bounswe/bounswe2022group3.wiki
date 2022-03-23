@@ -35,6 +35,11 @@
 |[Writing Senario #1](https://github.com/bounswe/bounswe2022group3/issues/37)|2 hours|documentation|
 |[Organizing Senario #1 page](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1)|1 hour|documentation|
 ## Ahmet Kudu
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Weekly meeting on zoom|1.5 hours|communication|
+|Reviewing mobile mockup template|30 minutes|review, design|
+|[Creating a web mockup for scenario #2](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-2)|5 hours|design|
 ## Muhammet Şen
 |Task|Duration|Type of work|
 | --- | --- | --- |
