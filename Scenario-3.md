@@ -41,4 +41,5 @@ Then, edit or delete those notes by respectively clicking:
 ## Web Mockup
 ![scenario3_webmockup](https://user-images.githubusercontent.com/45170430/159533360-d3a057c5-57f2-4642-937b-a607ea58698d.png)
 ## Mobile Mockup
-![scenario_3_mobile](https://user-images.githubusercontent.com/44259352/159430211-8cf67a12-84bf-481b-a348-88419fe2cd61.png)
+![scenario3_mobilemockup](https://user-images.githubusercontent.com/44259352/159724707-8122f720-8c8f-48f8-b581-4bb579993171.png)
+
