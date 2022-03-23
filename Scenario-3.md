@@ -25,10 +25,17 @@ Then, edit or delete those notes by respectively clicking:
 * Edit: Click `Edit` --> Edit note body --> Click `Save`
 * Delete: Click `Delete`
 
-## Acceptance Criteria (Will need to edit those to match requirements)
-* When a note is created and saved, it should be successfully displayed in relevant courses' relevant topics/subparts.
-* Users shall be able to edit the notes whenever they want.
-* Users shall be able to link/connect other notes.
+## Acceptance Criteria
+* 1.2.4. Learners shall be able to use note taking feature.
+* 2.3.1. The system shall provide learners the ability to create a note taking page.
+* 2.3.2. The system shall provide learners the ability to save notes in their profile page.
+* 2.3.3. The system shall show the saved notes of the learner in their profile page.
+* 2.3.3.1. The system should provide learners the option to sort notes according to date or popularity.
+* 2.3.3.2. The system should provide learners the option to show previous notes according to filtered systems.
+* 2.3.3.2.1. The note filtered system should enable learners to filter course name or lecturer.
+* 2.3.4. The system shall provide learners the ability delete or rearrange note taking page.
+* 2.3.5. The system shall provide registered learners the ability to connect notes, annotate and tag them.
+* 2.3.6. The system shall provide learners the ability to share their notes with others.
 
 # Mockup
 ## Web Mockup
