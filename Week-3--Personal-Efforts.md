@@ -24,6 +24,12 @@
 |[Organizing Senario #1 page](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1)|1 hour|documentation|
 ## Ahmet Kudu
 ## Muhammet Şen
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attending team meeting|1.5 hours|communication|
+|[Writing Scenario #2](https://github.com/bounswe/bounswe2022group3/issues/43)|1.5 hours|documentation|
+|[Tracking statuses of scenarios and mockups](https://github.com/bounswe/bounswe2022group3/issues/34) | 1 hour|documentation|
+|Documenting [weekly meeting notes](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-18.03.2022) |2 hours|documentation|
 ## Bengisu Takkin
 |Task|Duration|Type of work|
 | --- | --- | --- |
