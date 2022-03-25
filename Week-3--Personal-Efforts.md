@@ -28,6 +28,11 @@
 |Reviewing Mobile Mockup Template|30 mins|review, design|
 |Revising Meeting Notes |10 mins|documentation|
 ## Hatice Şule Erkul
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Weekly meeting|1.5 hours|communication|
+|[Creating a template diagram for Android devices](https://github.com/bounswe/bounswe2022group3/issues/32)|1.5 hours|design|
+|[Writing Acceptance Criteria for Scenario #2](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-2#acceptance-criteria)|30 mins|design|
 ## Kadir Ersoy
 |Task|Duration|Type of work|
 | --- | --- | --- |
