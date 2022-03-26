@@ -5,6 +5,9 @@
 
 
 Yone is a 56 year old film critic, passionate about movies, loves talking and writing about them. After feeling the lack of having a friend to share his enthusiasm of films, he decides to share his wisdom and knowledge on films by opening a course and creating a community that would like to and be able to have discussions over movies which would allow people with similar passions to come together.
+## User Goals
+- Aims to set up an event for his course.
+- Wants to find student preferences using poll feature.
 ## Preconditions
 - Yone is already a lecturer of the platform, has an account.
 - He has an ongoing class which is at its third week.
