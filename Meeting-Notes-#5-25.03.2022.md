@@ -28,7 +28,7 @@
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
-| Document Meeting notes of Week 4 | Nurlan Dadashov | 26.03.2022 @10.00 |  |
+| Document Meeting notes of Week 4 | Nurlan Dadashov | 26.03.2022 @10.00 | [#57](https://github.com/bounswe/bounswe2022group3/issues/57) |
 | Document Customer Meeting notes | Kadir Ersoy | 29.03.2022 @23.59 |  |
 | Add Goals section to User scenario #1 | Kadir Ersoy | 28.03.2022 @23.59 | [#53](https://github.com/bounswe/bounswe2022group3/issues/53)  |
 | Add Goals section to User scenario #2 | Muhammet Şen | 28.03.2022 @23.59 | [#55](https://github.com/bounswe/bounswe2022group3/issues/55)  |
