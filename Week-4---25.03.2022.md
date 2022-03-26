@@ -1,4 +1,4 @@
-**Date**: 26 March 2022\
+**Date**: 25 March 2022\
 **Location**: Zoom \
 **Time**: 20:45 - 21:15 \
 **Note Taker**: Nurlan Dadashov
