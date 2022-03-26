@@ -18,7 +18,7 @@
 - Mertcan Özkan
 
 # Agenda
-- Customer meeting about project requirements, clarifying vague points with TA
+- Customer meeting about project requirements, clarifying vague points with TA.
 # Discussion Notes
 - TA briefly gave answers to some of our questions from last week about requirements on some controversial points.
 - TA looked through our [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements), pointed out problematic parts.
