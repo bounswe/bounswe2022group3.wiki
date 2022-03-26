@@ -4,10 +4,14 @@
 ## The User, Persona 
 * Kaneki Ken is a 19 years old student at Kamii University. He is a self-learner and likes to improve himself in different aspects. He found this platform and started to use it. So far, he was a person who neatly takes notes to papers during his studies however it is hard for him to keep track of all of them. So he decided to also use this platform's note taking futures.
 
+## User Goals
+* Aims to create and save notes under subtopics of the chosen lecture.
+* Aims to edit saved notes if the need occurs.
+* Aims to delete saved notes if the notes are no longer needed/becomes irrelevant.
+
 ## Preconditions
 * Kaneki Ken is already a learner in the platform, already logged in.
 * Kaneki Ken has access to the course content that they want to take notes of.
-
 ## Scenario Actions
 During the lectures, Kaneki Ken feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the lecture all over again:
 * Goes to the relevant course page from their courses page
