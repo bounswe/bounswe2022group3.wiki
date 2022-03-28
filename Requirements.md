@@ -252,7 +252,11 @@
 
 ### 3.3. Privacy
 * 3.3.1. The platform shall comply with the rules specified by [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
-* 3.3.2. Users shall accept the privacy policy of the platform during registration.
+* 3.3.2. Users shall be able to agree to Terms of Service and Privacy Policy while registering.
+* 3.3.3. Processing personal data outside the purpose for collection shall be prohibited.
+* 3.3.4. User's personal data shall be deleted as soon as it fulfills its purpose for collection.
+* 3.3.5. If the personal data is to be used, the user shall be asked for consent clearly.
+* 3.3.6. Blocked users shall be kept separate from those that block them.
 
 ### 3.4. Performance and Reliability
 * 3.4.1. The platform shall respond in at most 3 seconds.
