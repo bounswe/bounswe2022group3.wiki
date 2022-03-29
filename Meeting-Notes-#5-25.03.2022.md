@@ -33,7 +33,7 @@
 | Add Goals section to User scenario #1 | Kadir Ersoy | 28.03.2022 @23.59 | [#53](https://github.com/bounswe/bounswe2022group3/issues/53)  |
 | Add Goals section to User scenario #2 | Muhammet Şen | 28.03.2022 @23.59 | [#55](https://github.com/bounswe/bounswe2022group3/issues/55)  |
 | Add Goals section to User scenario #3 | Burak Yılmaz | 28.03.2022 @23.59 | [#52](https://github.com/bounswe/bounswe2022group3/issues/52) |
-| Revise User requirements | Salim Kemal Tirit, Bengisu Takkin | 28.03.2022 @23.59 |  |
+| Revise User requirements | Salim Kemal Tirit, Bengisu Takkin | 30.03.2022 @16.59 | [#60](https://github.com/bounswe/bounswe2022group3/issues/60) |
 | Revise Profile Page requirements (System) | Mertcan Özkan | 28.03.2022 @23.59 | [#51](https://github.com/bounswe/bounswe2022group3/issues/51) |
 | Revise Glossary | Hatice Şule Erkul | 28.03.2022 @23.59 | [#56](https://github.com/bounswe/bounswe2022group3/issues/56) |
 | Create Privacy requirements | Bilal Aytekin | 28.03.2022 @23.59 | [#54](https://github.com/bounswe/bounswe2022group3/issues/54)  |
