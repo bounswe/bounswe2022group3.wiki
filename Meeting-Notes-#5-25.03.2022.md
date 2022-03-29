@@ -39,4 +39,4 @@
 | Create Privacy requirements | Bilal Aytekin | 28.03.2022 @23.59 | [#54](https://github.com/bounswe/bounswe2022group3/issues/54)  |
 | Revise requirements written by yourself and merge those that are related | Everyone | 28.03.2022 @23.59 |  |
 | Review Requirements and resolve ambiguities | Kadir Ersoy | 29.03.2022 @23.59 |  |
-| Track statuses of Personal Effort Pages #4 | Muhammet Şen | 29.03.2022 @23.59 |  |
+| Track statuses of Personal Effort Pages #4 | Muhammet Şen | 30.03.2022 @16.00 | [#59](https://github.com/bounswe/bounswe2022group3/issues/59) |
