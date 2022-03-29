@@ -10,6 +10,10 @@
 
 Jack is an electrical engineering student in University of Michigan.  He is interested in web development and wants to get a job as a developer. He could not enroll to the courses in his own university so he decided to use an online learning program.  
 
+## User Goals
+- Aims to find ask a question in the discussion form
+- Wants to share the specific error he got by providing a screenshot
+
 ## Preconditions
 - Jack has an account on the platform.
 - He enrolled to CS104, introduction to web development course, one week ago.
