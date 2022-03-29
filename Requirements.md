@@ -256,7 +256,7 @@
 * 3.3.3. Processing personal data outside the purpose for collection shall be prohibited.
 * 3.3.4. User's personal data shall be deleted as soon as it fulfills its purpose for collection.
 * 3.3.5. If the personal data is to be used, the user shall be asked for consent clearly.
-* 3.3.6. Blocked users shall be kept separate from those that block them.
+* 3.3.6. Users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
 
 ### 3.4. Performance and Reliability
 * 3.4.1. The platform shall respond in at most 3 seconds.
