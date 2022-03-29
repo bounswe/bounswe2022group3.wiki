@@ -25,6 +25,11 @@
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Issue [#56](https://github.com/bounswe/bounswe2022group3/issues/56) : Revised [the glossary](https://github.com/bounswe/bounswe2022group3/wiki/Requirements#glossary) of the requirements|30 mins|Documentation|  
+|Attended the weekly meeting|40 min|Communication|
+|Reviewed team members work|20 mins|Review, Documentation|
+|Wrote my weekly personal effort|10 min|Documentation|
+
 
 
 ## Kadir Ersoy
