@@ -13,6 +13,9 @@
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Weekly group meeting|30 mins|Communication|
+|Rearranging the mobile mockup for [Scenario#2](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-2)|5 mins|Design|
+|Writing down my weekly effort|5 mins|Documentation|
 
 
 ## Nurlan Dadashov
