@@ -17,8 +17,9 @@
 
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
-| --- | --- | --- |
-
+|Attended the weekly meeting|45 mins|Communication|
+|Documented this week's meeting|30 mins|Documentation|
+|Reviewed other team members' work|30 mins|Review|
 
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
