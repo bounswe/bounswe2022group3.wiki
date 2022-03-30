@@ -34,11 +34,12 @@
 |Wrote my weekly personal effort|10 min|Documentation|
 
 
-
 ## Kadir Ersoy
 |Task|Duration|Type of work|
 | --- | --- | --- |
-
+|Attended the weekly meeting|45 mins|Communication|
+|Documented Customer meeting|30 mins|Documentation|
+|Modified the scenario #1|10 mins|Documentation|
 
 ## Ahmet Kudu
 |Task|Duration|Type of work|
