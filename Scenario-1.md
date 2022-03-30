@@ -9,7 +9,7 @@ Yone is a 56 year old film critic, passionate about movies, loves talking and wr
 - Aims to set up an event for his course.
 - Wants to find student preferences using poll feature.
 ## Preconditions
-- Yone is already a lecturer of the platform, has an account.
+- Yone is already a lecturer of the platform, has an account, already logged in.
 - He has an ongoing class which is at its third week.
 ## Scenario, Actions
 - After several introductory lessons for two weeks, Yone decides to organize an event, a gathering, to watch the first movie that students will write their first critique on. It will also serve as a first face to face meeting, allowing him to know students and them knowing each other. 
