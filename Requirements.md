@@ -87,7 +87,7 @@
 	* 2.1.2.2. Achievements
 		* 2.1.2.2.1. System shall keep an achievement section for each user.
 		* 2.1.2.2.2. System shall keep a predefined list of badges that can be earned by user.
-		* 2.1.2.2.3. Users will gain a badge when one the following occurs: user completes a course, user completes one section of the course.
+		* 2.1.2.2.3. Users will gain a badge when one the following occurs: learner completes a course, learner completes one section of the course, lecturer opens a new course, lecturer receives a review point that is greater than 4. (see 2.1.2.7.2.)
 		* 2.1.2.2.4. The system shall allow the course lecturer to add more badges to the badge list.
 		* 2.1.2.2.5. Achivement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
@@ -121,8 +121,6 @@
 			* 2.1.4.1.1.2. System shall allow other non-follower users to see the profile page as if they were a follower of the user.(see 2.1.3)
 		* 2.1.4.1.2. Private Profile
 			* 2.1.4.1.2.1.System shall not  allow other non-follower users to see the users profile if user opts to choose private profile.
-			* 2.1.4.1.2.2. If the user blocks another user, that user shall not be able to see the user's profile page regardless of the profile page setting.
-
 
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
