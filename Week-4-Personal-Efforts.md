@@ -54,6 +54,7 @@
 | --- | --- | --- |
 |Attended the weekly meeting|45 mins|Communication|
 |Modified the scenario #2 [#55](https://github.com/bounswe/bounswe2022group3/issues/55)|10 mins|Documentation|
+|Review modifications in System-Profile Page Requirements [#51](https://github.com/bounswe/bounswe2022group3/issues/51)|15 minutes|Review|
 
 
 ## Bengisu Takkin
