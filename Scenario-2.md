@@ -11,11 +11,11 @@
 Jack is an electrical engineering student in University of Michigan.  He is interested in web development and wants to get a job as a developer. He could not enroll to the courses in his own university so he decided to use an online learning program.  
 
 ## User Goals
-- Aims to find ask a question in the discussion form
+- Aims to ask a question in the discussion form
 - Wants to share the specific error he got by providing a screenshot
 
 ## Preconditions
-- Jack has an account on the platform.
+- Jack has an account on the platform and already logged in.
 - He enrolled to CS104, introduction to web development course, one week ago.
 ## Scenario Actions
 - After watching the first week's content, Jack tries to set up his own computer for web development. He downloaded the IDE specified in the lecture; however, he chose x64 instead of x86 architecture. IDE seems to be installed but Jack sees that it is not working as expected. He decides to ask this to lecturer and his classmates. 
