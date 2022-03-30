@@ -80,119 +80,50 @@
 
 ## System Requirements
 ### 2.1. Profile Page 
-* 2.1.1. Learner Profile Page
-	* 2.1.1.1. System shall keep a profile page for every user registered as a learner. The page can be edited by the learner.
-	* 2.1.1.2. The profile page shall have the following sections:
-		* 2.1.1.2.1. Bio
-			* 2.1.1.2.1.1. System shall keep an bio section in the profile page written by the learner.
-		* 2.1.1.2.2. Achievements
-			* 2.1.1.2.2.1. System shall keep an achievement section for each learner.
-			* 2.1.1.2.2.2. System shall keep a predefined list of badges that can be earned by learners.
-			* 2.1.1.2.2.3. Learners will gain a badge when one the following occurs:
-				* 2.1.1.2.2.3.1. When learner completes a course.
-				* 2.1.1.2.2.3.2. When learner completes one section of the course.
-			* 2.1.1.2.2.4. The system shall allow the course lecturer to add more badges to the badge list.
-			* 2.1.1.2.2.5. Achivement page shall be updated when a learner gains a badge.
-		* 2.1.1.2.3. Interests
-			* 2.1.1.2.3.1. System shall keep an interests’ section in the profile page.
-			* 2.1.1.2.3.2. System shall keep a predifened list for the possible interests a learner may have.
-				* 2.1.1.2.3.2.1. System shall promote learners to choose from this list to define their interests' .
-				* 2.1.1.2.3.2.2. Interests page shall be created based on the selection of learner from this list.
-		* 2.1.1.2.4. Activities
-			* 2.1.1.2.4.1. System shall keep an activities section for each learner.
-			* 2.1.1.2.4.2. Activities page shall be visible by the other users that follow the owner of the profile page.
-			* 2.1.1.2.4.3. System shall update the activities page when at least one of the following happens:
-				* 2.1.1.2.4.3.1. When learner arranges a meeting or joins one.
-				* 2.1.1.2.4.3.2. When a learner completes a course or a section of it. 
-				* 2.1.1.2.4.3.3. When learner enrolls in a new course.
-				* 2.1.1.2.4.3.4. When learner drops a course.
-				* 2.1.1.2.4.3.5. When a learner attends a quiz.
-		* 2.1.1.2.5. Monitoring
-			* 2.1.1.2.5.1. System shall keep track of the learner process in a course showing the following features:
-				* 2.1.1.2.5.1.1. How many sections of a course completed so far.
-				* 2.1.1.2.5.1.2. The remaining sections of the course.
-				* 2.1.1.2.5.1.3. How many quizes the learner have attended so far for each course.
-			* 2.1.1.2.5.2. System shall keep a monitoring page section for every course that the learner takes.
-			* 2.1.1.2.5.3. If learner drops a course, its monitoring record shall be erased.
-			* 2.1.1.2.5.4. The entire monitoring page shall be visible only to the learner .
-			* 2.1.1.2.5.5. A section of the monitoring page that is related to a specific course shall be visible to the lecturer giving the lesson.
-	* 2.1.1.3. Following
-		* 2.1.1.3.1. System shall keep record of the user profiles that are followed by the user.
-		* 2.1.1.3.2. System shall allow the learner to see the following features of a profile:
-			* 2.1.1.3.2.1.  Following a lecturer profile
-				* 2.1.1.3.2.1.1. Activities
-				* 2.1.1.3.2.1.2. Bio
-				* 2.1.1.3.2.1.3. Knowledge
-				* 2.1.1.3.2.1.4. Interests
-				* 2.1.1.3.2.1.5. Feeback Section
-				* 2.1.1.3.2.1.6. Monitoring
-			* 2.1.1.3.2.2.  Following a learner profile
-				* 2.1.1.3.2.2.2.1. Activities
- 				* 2.1.1.3.2.2.2.2. Bio
-				* 2.1.1.3.2.2.2.3. Achivements
-				* 2.1.1.3.2.2.2.4. Interests
-	* 2.1.1.4. Privacy 
-		* 2.1.1.4.1. The system shall have two options for the visiblity setting of a learner profile:
-			* 2.1.1.4.1.1. Public Profile
-				* 2.1.1.4.1.1.1. System shall allow other users to see the learners profile if learner opts to choose public profile.
-				* 2.1.1.4.1.1.2. System shall allow other non-follower users to see the profile page as if they were a follower of the learner.(see 2.1.1.3.2.2. and 2.1.2.3.2.2.)
-			* 2.1.1.4.1.2. Private Profile
-				* 2.1.1.4.1.2.1. System shall not  allow other non-follower users to see the learners profile if learner opts to choose private profile.
-			* 2.1.1.4.1.3. If the learner blocks another user, that user shall not be able to see the learner's profile page regardless of the profile page setting.
+* 2.1.1. System shall keep a profile page for every user registered that can also be edited by the user.
+* 2.1.2. The profile page shall have the following sections:
+	* 2.1.2.1. Bio
+		* 2.1.2.1.1. System shall keep an bio section in the profile page written by the user.
+	* 2.1.2.2. Achievements
+		* 2.1.2.2.1. System shall keep an achievement section for each user.
+		* 2.1.2.2.2. System shall keep a predefined list of badges that can be earned by user.
+		* 2.1.2.2.3. Users will gain a badge when one the following occurs: user completes a course, user completes one section of the course.
+		* 2.1.2.2.4. The system shall allow the course lecturer to add more badges to the badge list.
+		* 2.1.2.2.5. Achivement page shall be updated when a user gains a badge.
+	* 2.1.2.3. Interests
+		* 2.1.2.3.1. System shall keep an interests’ section in the profile page.
+		* 2.1.2.3.2. System shall keep a predifened list for the possible interests a user may have.
+			* 2.1.2.3.2.1. System shall promote users to choose from this list to define their interests' .
+			* 2.1.2.3.2.2. Interests page shall be created based on the selection of user from this list.
+	* 2.1.2.4. Activities
+		* 2.1.2.4.1. System shall keep an activities section for each user .
+		* 2.1.2.4.2. Activities page shall be visible by the other users that follow the owner of the profile page.
+		* 2.1.2.4.3. System shall update the activities page when at least one of the following happens: learner joins a meeting,  learner completes a course or a section of it, learner enrolls in a new course, learner drops a course, learner attends a quiz.
+		* 2.1.2.4.4. System shall update the activities page when at least one of the following happens if user is also a lecturer in a course: lecturer arranges a meeting or joins one, lecturer opens a new course, lecturer closes a course, lecturer opens a quiz for one course.
+	* 2.1.2.5. Monitoring
+		* 2.1.2.5.1. System shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course, how many quizes the learner have attended so far for each course.
+		* 2.1.2.5.2. System shall keep a monitoring page section for every course that the learner takes.
+		* 2.1.2.5.3. If learner drops a course, its monitoring record shall be erased.
+		* 2.1.2.5.4. If user is also a lecturer, following statistics shall be kept by the system about each course that user gives: how many learners have enrolled the course, how many learners have finished the course, how many learners have dropped the course, how many learners have attended which quizes of a course.
+	* 2.1.2.6. Knowledge
+		* 2.1.2.6.1. The system shall keep a knowledge page about the user that is written by user.
+	* 2.1.2.7. Feedback Section
+		* 2.1.2.7.1. System shall keep a feedback section for each lecturer.
+		* 2.1.2.7.2. Feedback section shall contain a review point between one to five for ecah course that lecturer gives.
+			* 2.1.2.7.2.1. The review point shall be the avarage of reviews given by the learners taking the a course of the lecturer.
+* 2.1.3. Following
+	* 2.1.3.1. System shall keep record of the user profiles that are followed by the user.
+	* 2.1.3.2. System shall allow the user to see the following features of a profile: achivements, monitoring, feeback section, interests, knowledge, bio, activities.
+* 2.1.4. Privacy 
+	* 2.1.4.1. The system shall have two options for the visiblity setting of a user profile:
+		* 2.1.4.1.1. Public Profile
+			* 2.1.4.1.1.1. System shall allow other users to see the users profile if user opts to choose public profile.
+			* 2.1.4.1.1.2. System shall allow other non-follower users to see the profile page as if they were a follower of the user.(see 2.1.3)
+		* 2.1.4.1.2. Private Profile
+			* 2.1.4.1.2.1.System shall not  allow other non-follower users to see the users profile if user opts to choose private profile.
+			* 2.1.4.1.2.2. If the user blocks another user, that user shall not be able to see the user's profile page regardless of the profile page setting.
 
-* 2.1.2. Lecturer Profile Page
-	* 2.1.2.1. System shall keep a profile page for every user registered as a lecturer. The page can be edited by the lecturer.
-	* 2.1.2.2. The profile page shall have the following sections:
-		* 2.1.2.2.1. Bio
-			* 2.1.2.2.1.1. System shall keep an bio section in the profile page written by the lecturer.
-		* 2.1.2.2.2. Knowledge
-			* 2.1.2.2.2.1. The system shall keep a knowledge page about the lecturer that is written by lecturer.
-		* 2.1.2.2.3. Interests
-			* 2.1.2.2.3.1. System shall keep an interest’s section in the profile page written by the lecturer.
-			* 2.1.1.2.3.2. System shall keep a predifened list for the possible interests a lecturer may have.
-				* 2.1.1.2.3.2.1. System shall promote teachers to choose from this list to define their interests' .
-				* 2.1.1.2.3.2.2. Interests page shall be created based on the selection of teacher from this list.
-		* 2.1.2.2.4. Activities
-			* 2.1.2.2.4.1. System shall keep an activities section for each lecturer.
-			* 2.1.2.2.4.2. Activities page shall be visible by the other users that follow the owner of the profile page.
-			* 2.1.2.2.4.3. System shall update the activities page when at least one of the following happens:
-				* 2.1.2.2.4.3.1. When lecturer arranges a meeting or joins one.
-				* 2.1.2.2.4.3.2. When the lecturer opens a new course.
-				* 2.1.2.2.4.3.3. When the lecturer closes a course.
-				* 2.1.2.2.4.3.4. When the lecturer opens a quiz for one course.
-		* 2.1.2.2.5. Monitoring
-			* 2.1.2.2.5.1. Following statistics shall be kept by the system about each course:
-				* 2.1.2.2.5.1.1. How many learners have enrolled the course.
-				* 2.1.2.2.5.1.2.  How many learners have finished the course.
-				* 2.1.2.2.5.1.3.  How many learners have dropped the course.
-				* 2.1.2.2.5.1.4.  How many learners have attended which quizes of a course.
-		* 2.1.2.2.6. Feedback Section
-			* 2.1.2.2.6.1. System shall keep a feedback section for each lecturer.
-			* 2.1.2.2.6.2. Feedback section shall contain a review point between one to five for ecah course that lecturer gives.
-				* 2.1.2.2.6.2.1. This review point shall be the avarage of reviews given by the learners taking the a course of the lecturer.
-	* 2.1.2.3. Following
-		* 2.1.2.3.1. System shall keep record of the user profiles that are followed by the user.(?)
-		* 2.1.2.3.2. System shall allow the lecturer to see the following features of a profile:
-			* 2.1.2.3.2.1.  Following a lecturer profile
-				* 2.1.2.3.2.1.1. Activities
-				* 2.1.2.3.2.1.2. Bio
-				* 2.1.2.3.2.1.3. Knowledge
-				* 2.1.2.3.2.1.4. Interests
-				* 2.1.2.3.2.1.5. Feedback Section
-				* 2.1.2.3.2.1.6. Monitoring
-			* 2.1.2.3.2.2.  Following a learner profile
-				* 2.1.2.3.2.2.2.1. Activities
- 				* 2.1.2.3.2.2.2.2. bio
-				* 2.1.2.3.2.2.2.3. Achivements
-				* 2.1.2.3.2.2.2.4. Interests
-	* 2.1.2.4. Privacy 
-		* 2.1.2.4.1. The system shall have two options for the visiblity setting of a lecturer profile:
-			* 2.1.2.4.1.1. Public Profile
-				* 2.1.2.4.1.1.1. System shall allow other users to see the lecturers profile if lecturer opts to choose public profile.
-				* 2.1.2.4.1.1.2. System shall allow other non-follower users to see the profile page as if they were a follower of the lecturer.(see 2.1.1.3.2.2. and 2.1.2.3.2.2.)
-			* 2.1.2.4.1.2. Private Profile
-				* 2.1.2.4.1.2.1. System shall not  allow other non-follower users to see the lecturers profile if lecturer opts to choose private profile.
-			* 2.1.2.4.1.3. If the lecturer blocks another user, that user shall not be able to see the lecturer's profile page regardless of the profile page setting.
+
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
 * 2.2.2. System shall provide a discussion section for any type of user.
