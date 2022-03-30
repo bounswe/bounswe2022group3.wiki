@@ -12,7 +12,7 @@
 - **Interface**: The graphical platform provided by this application to supply users with ease of use. 
 - **Knowledge**: A user’s previous experience consisting of given courses if the user is a lecturer and completed courses if the user is learner.
 - **Learner**: The type of user that is enrolled in a course.
-- **Lecturer**: User that can create couses, have admin privileges on the courses they created, such as; uploading content, creating events, creating polls. 
+- **Lecturer**: Users that can create courses, have admin privileges on the courses they created, such as; uploading content, creating events, creating polls. 
 - **Note Taking**: The act of recording information.
 - **Meeting**: An assembly of users, created by users. 
 - **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
