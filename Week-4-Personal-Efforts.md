@@ -1,3 +1,8 @@
+## Ahmet Kudu
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Weekly group meeting|45 mins|Communication|
+|Review members' work|10 minutes|Review|
 ## Arif Akbaba
 |Task|Duration|Type of work|
 | --- | --- | --- |
