@@ -59,7 +59,9 @@
 ## Burak Yılmaz
 |Task|Duration|Type of work|
 | --- | --- | --- |
-
+|Weekly meeting|45 mins|Communication|
+|Add User goals to [Scenario-3](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|10 minsa|Documentation|
+|Review members' work|15 minutes|Review, Documentation|
 
 ## Salim Kemal Tirit
 |Task|Duration|Type of work|
