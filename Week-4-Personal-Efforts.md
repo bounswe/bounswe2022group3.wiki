@@ -52,6 +52,8 @@
 ## Muhammet Şen
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended the weekly meeting|45 mins|Communication|
+|Modified the scenario #2 [#55](https://github.com/bounswe/bounswe2022group3/issues/55)|10 mins|Documentation|
 
 
 ## Bengisu Takkin
