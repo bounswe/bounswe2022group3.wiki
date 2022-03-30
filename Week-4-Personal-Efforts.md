@@ -60,7 +60,7 @@
 |Task|Duration|Type of work|
 | --- | --- | --- |
 |Weekly meeting|45 mins|Communication|
-|Add User goals to [Scenario-3](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|10 minsa|Documentation|
+|Add User goals to [Scenario-3](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-3)|10 mins|Documentation|
 |Review members' work|15 minutes|Review, Documentation|
 
 ## Salim Kemal Tirit
