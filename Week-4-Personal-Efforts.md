@@ -60,6 +60,8 @@
 ## Bengisu Takkin
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Weekly meeting|45 mins|Communication|
+|Revising user requirements [#60](https://github.com/bounswe/bounswe2022group3/issues/60)|2 hours|Documentation|
 
 
 ## Burak Yılmaz
