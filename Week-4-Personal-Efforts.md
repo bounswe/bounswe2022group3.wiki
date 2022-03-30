@@ -1,7 +1,10 @@
 ## Arif Akbaba
 |Task|Duration|Type of work|
 | --- | --- | --- |
-
+|Weekly group meeting|40 mins|Communication|
+|Rearranging the mobile mockup for [Scenario#1](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1#mobile-mockup)|15 mins|Design|
+|Review members' work|10 minutes|Review|
+|Writing down my weekly effort|5 mins|Documentation|
 
 ## Bilal Aytekin
 |Task|Duration|Type of work|
