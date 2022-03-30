@@ -74,3 +74,7 @@
 ## Mertcan Özkan
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended the weekly meeting|45 mins|Communication|
+|Edited the [requirements page](https://github.com/bounswe/bounswe2022group3/issues/51)|1.5 hours|Documentation|
+|Reviewed other team members' work|30 mins|Review|
+|Writing down my weekly effort|5 mins|Documentation|
