@@ -109,8 +109,8 @@
 		* 2.1.2.6.1. The system shall keep a knowledge page about the user that is written by user.
 	* 2.1.2.7. Feedback Section
 		* 2.1.2.7.1. System shall keep a feedback section for each lecturer.
-		* 2.1.2.7.2. Feedback section shall contain a review point between one to five for ecah course that lecturer gives.
-			* 2.1.2.7.2.1. The review point shall be the avarage of reviews given by the learners taking the a course of the lecturer.
+		* 2.1.2.7.2. Feedback section shall contain a review point between one to five for each course a lecturer gives.
+			* 2.1.2.7.2.1. The review point shall be the avarage of reviews given by the learners taking the course of the lecturer.
 * 2.1.3. Following
 	* 2.1.3.1. System shall keep record of the user profiles that are followed by the user.
 	* 2.1.3.2. System shall allow the user to see the following features of a profile: achivements, monitoring, feeback section, interests, knowledge, bio, activities.
