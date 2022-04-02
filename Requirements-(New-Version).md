@@ -1,3 +1,31 @@
+## Glossary
+- **Account Activation**: Confirmation of an account registration.
+- **Achievements**: A record of completed sections and/or courses of a user.
+- **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, enrolling in a course, etc.).
+- **Annotation**: Content referring to some other resource.
+- **Bio**: “About me” section of a user.
+- **Communication channel**: A platform users can use to get in touch.
+- **Course**: Structured educational content that is uploaded by lecturers.
+- **Event**: Planned organisation in which the attendees are users of this platform.
+- **Geolocation**: The actual location(latitude and longitude) of the user.
+- **Interests**: A user’s preferred topics, and courses.
+- **Interface**: The graphical platform provided by this application to supply users with ease of use. 
+- **Knowledge**: A user’s previous experience consisting of given courses if the user is a lecturer and completed courses if the user is learner.
+- **Learner**: The type of user that is enrolled in a course.
+- **Lecturer**: Users that can create courses, have admin privileges on the courses they created, such as; uploading content, creating events, creating polls. 
+- **Note Taking**: The act of recording information.
+- **Meeting**: An assembly of users, created by users. 
+- **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
+- **Popularity**: A degree of positive and negative opinions on a lecturer, a course, or other content in the application.
+- **Prerequsite Course**: A course that is required to take another course.
+- **Profile Page**: A page of a user giving information about that user.
+- **Public Profile**: A profile page that every user of the application can view.
+- **Recommendation**: The component of the application that can provide suggestions according to a user's past activities, interests, and followings.
+- **Reputation**: Degree of a lecturer’s past achievements, experience and influence on others.
+- **Users**: People who are registered to the application and using it.
+- **Semantic resources**: Resources that have correlation between their meaning.
+- **Tag**: Identification labels of topics, and courses.
+
 # Functional Requirements
 ## User Requirements
 
