@@ -31,7 +31,7 @@
   - User Requirements' subsection titles will be transformed to drop-down content, to make it more organized.
 - Use Case ideas written down together, brainstorming.
   - > There were some confusion about whether we should have sub-classes for user (Lecturer, Learner) and distribute different actions for each one or single user class containing both actions for Lecturer and Learner.
-    > Decision: Single User Class
+      > - Decision: Single User Class
       > - Question: If we have a single User class and defined actions of both student and lecturer allowed to do in it, how do we avoid students of a course to accomplish actions of the lecturer for the same course?
   - Distributed Use Case topics among team, all will be produced in the same environmnet(LucidChart) to maintain consistency and coordination between them. Also each one will be discussed and brought together at the Monday meeting.
 
