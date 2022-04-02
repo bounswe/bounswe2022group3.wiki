@@ -77,7 +77,7 @@
 </details>
 
 - There will be a meeting on **04.04.2022 Monday 20:00** to review and coordinate Design works.
-- **Please also review this week's [Customer Meeting Notes](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-30.03.2022---Customer-Meeting) for other Action Items of this week.**
+- **Please also review this week's [Customer Meeting Notes](https://github.com/bounswe/bounswe2022group3/wiki/Customer-Meeting-Notes-%232-30.03.2022) for other Action Items of this week.**
 
 # Action Items
 |Action|Assignee|Deadline|Issue|
