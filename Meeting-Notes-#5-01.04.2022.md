@@ -25,7 +25,7 @@
 - Looked through previous years' use case, class and sequence diagrams, discussed what is critique to accomplish doing the assignment.
 - Issue templates will be created and used for the future issues.
 - For the topic of User Requirements, 
-  - User Requirements [Draft]() of last week will be transferred to its wiki page, already reviewed by TA.
+  - User Requirements [Draft](https://github.com/bounswe/bounswe2022group3/issues/60#issuecomment-1083128851) of last week will be transferred to its wiki page, already reviewed by TA.
   - Admin user requirements will be specified.
   - Privacy related requirements will be moved from Profile section in System to Privacy subsection of Non-functional Requirements.
   - User Requirements' subsection titles will be transformed to drop-down content, to make it more organized.
