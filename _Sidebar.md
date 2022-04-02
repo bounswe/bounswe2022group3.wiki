@@ -25,7 +25,7 @@
 * [Week 3 - 18.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-18.03.2022)
 * [Week 4 - 23.03.2022 - Customer Meeting](https://github.com/bounswe/bounswe2022group3/wiki/Customer-Meeting-Notes-%231-23.03.2022)
 * [Week 4 - 25.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%235-25.03.2022)
-* [Week 5 - 30.03.2022 - Customer Meeting](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-30.03.2022---Customer-Meeting)
+* [Week 5 - 30.03.2022 - Customer Meeting](https://github.com/bounswe/bounswe2022group3/wiki/Customer-Meeting-Notes-%232-30.03.2022)
 
 ## Research
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories)
