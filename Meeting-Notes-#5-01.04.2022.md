@@ -34,20 +34,30 @@
     > Decision: Single User Class
       > - Question: If we have a single User class and defined actions of both student and lecturer allowed to do in it, how do we avoid students of a course to accomplish actions of the lecturer for the same course?
   - Distributed Use Case topics among team, all will be produced in the same environmnet(LucidChart) to maintain consistency and coordination between them. Also each one will be discussed and brought together at the Monday meeting.
-  -  > Register / Sign Up, Create Profile (Kadir)
-  -  > Login / Sign in (Salim)
-  -  > View Profile, Edit  Profile(Mertcan)
-  -  > Create Courses(Arif)
-  -  > Enroll to Courses(Gökberk)
-  -  > Create Discussion Post (Ahmet)
-  -  > Manage Course
-  -  > - Add Content (Bengisu)
-  -  > - Create Event (Nurlan)
-  -  > - Create Poll (Burak)
-  -  > Search (Bilal )
-  -  > View Course Content (Sule Erkul)
-  -  > Create a Note (Muhammet Sen)
+
+<details>
+  <summary>Use Cases</summary>
+  
+-  > Register / Sign Up, Create Profile (Kadir)
+-  > Login / Sign in (Salim)
+-  > View Profile, Edit  Profile(Mertcan)
+-  > Create Courses(Arif)
+-  > Enroll to Courses(Gökberk)
+-  > Create Discussion Post (Ahmet)
+-  > Manage Course
+-  > - Add Content (Bengisu)
+-  > - Create Event (Nurlan)
+-  > - Create Poll (Burak)
+-  > Search (Bilal )
+-  > View Course Content (Sule Erkul)
+-  > Create a Note (Muhammet Sen)
+</details>
+
+
 - Class types were discussed, some fundamental classes written down and distributed among team to come up with the basic details. More classes and details will be added after coming up with the Use Cases and reviewing all of them together to before starting on Sequence Diagrams.
+<details>
+  <summary>Class Diagrams</summary>
+
   - > User (Kadir)
   - > Personal Information (Mertcan)
   - > Course(Arif)
@@ -64,6 +74,7 @@
   - > - AuthorizationService(Salim)
   - > - NotificationService (?)
   - > - SearchService (Bilal)
+</details>
 - There will be a meeting on **04.04.2022 Monday 20:00** to review and coordinate Design works.
 **Please also review this week's [Customer Meeting Notes](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-30.03.2022---Customer-Meeting) for other Action Items of this week.**
 
