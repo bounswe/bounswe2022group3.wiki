@@ -73,7 +73,7 @@
 		* 2.1.2.2.2. System shall keep a predefined list of badges that can be earned by user.
 		* 2.1.2.2.3. Users will gain a badge when one the following occurs: learner completes a course, learner completes one section of the course, lecturer opens a new course, lecturer receives a review point that is greater than 4. (see 2.1.2.7.2.)
 		* 2.1.2.2.4. The system shall allow the course lecturer to add more badges to the badge list.
-		* 2.1.2.2.5. Achivement page shall be updated when a user gains a badge.
+		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
 		* 2.1.2.3.1. System shall keep an interests’ section in the profile page.
 		* 2.1.2.3.2. System shall keep a predifened list for the possible interests a user may have.
@@ -97,7 +97,7 @@
 			* 2.1.2.7.2.1. The review point shall be the avarage of reviews given by the learners taking the course of the lecturer.
 * 2.1.3. Following
 	* 2.1.3.1. System shall keep record of the user profiles that are followed by the user.
-	* 2.1.3.2. System shall allow the user to see the following features of a profile: achivements, monitoring, feeback section, interests, knowledge, bio, activities.
+	* 2.1.3.2. System shall allow the user to see the following features of a profile: achievements, monitoring, feeback section, interests, knowledge, bio, activities.
 * 2.1.4. Privacy 
 	* 2.1.4.1. The system shall have two options for the visiblity setting of a user profile:
 		* 2.1.4.1.1. Public Profile
