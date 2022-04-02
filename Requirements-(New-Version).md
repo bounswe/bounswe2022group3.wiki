@@ -31,37 +31,35 @@
 
 ### 1.1. Account Features
 * 1.1.1 Registration 	
-    * 1.1.1.1. Users shall be able to register either using a valid and unique email address, a username, and a secure password as defined in the security section or using their facebook, twitter, google account. 
+    * 1.1.1.1. Users shall be able to register either using a valid and unique email address, a username, and a password as defined in the security section or using their Facebook, Twitter, Google account. 
+    * 1.1.1.2. Users who are registered by providing their emails shall confirm their accounts via clicking to the link sent in the confirmation email.
 
-* 1.1.2. Authentication
-    * 1.1.2.1 Users shall confirm their email addresses via clicking to the link sent in the confirmation email.
-
-* 1.1.3 Log In
-    * 1.1.3.1. Users shall be able to log into their account using their email and password combination or via using their facebook, twitter, google account.
-    * 1.1.3.2. If a user enters a wrong password three times while logging in, they will need to reset their password using their email.
+* 1.1.2 Log In
+    * 1.1.2.1. Users shall be able to log into their account using their email and password combination or via using their Facebook, Twitter, Google account.
+    * 1.1.2.2. If a user enters a wrong password three times while logging in, they shall reset their password using their email.
 
 ###  1.2. Profile
 * 1.2.1. Users shall have a profile exclusive for themselves
-    * 1.2.2. Users should be able to store their personal information in their profile.
-    * 1.2.3. Users shall be able to modify their personal information if needed.
-    * 1.2.4. Users shall be able to choose if their profile will be public or private.
-    * 1.2.5. Users shall be able to follow other users.
-    * 1.2.6. Users should have their interests and their knowledge in their profile page. 
-    * 1.2.7. Users should have their activities and achievements in their profile page. 
-    * 1.2.8. Users shall be able to block other users.
-    * 1.2.9. Users shall be able change their password via email confirmation.
-    * 1.2.10 Users shall be able to delete their account.
+* 1.2.2. Users should be able to store their personal information in their profile.
+* 1.2.3. Users shall be able to modify their personal information if they want to.
+* 1.2.4. Users shall be able to choose if their profile will be public or private.
+* 1.2.5. Users should have their interests and their knowledge in their profile page. 
+* 1.2.6. Users should have their activities and achievements in their profile page. 
+* 1.2.7. Users shall be able change their password via email confirmation.
+* 1.2.8 Users shall be able to delete their account.
 
-* 1.1.5. User Actions
-    * 1.1.5..1. Users shall be able to use the communication channel (described in 2.2.)
-    * 1.1.5.2. Users shall be able to use the note taking features (described in 2.3.)
-    * 1.1.5.3. Users shall be able to use the search engine (described in 2.5.)
-    * 1.1.5.4. Users shall be able to use the annotation features (described in 2.6.)
-    * 1.1.5.5. Users shall enroll to any course s/he wants to.
-    * 1.1.5.6. Users shall be able to open a course in any subject, they don’t need to prove any document regarding their experience on the topic. The user becomes the lecturer of the course s/he opened.
-    * 1.1.5.7. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
-    * 1.1.5.8. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
-    * 1.1.5.9. The lecturer has the right to cancel the event.
+### 1.3. User Actions
+* 1.3.1. Users shall be able to block other users.
+* 1.3.2. Users shall be able to follow other users.
+* 1.3.3. Users shall be able to use the communication channel (described in 2.2.)
+* 1.3.4. Users shall be able to use the note taking features (described in 2.3.)
+* 1.3.5. Users shall be able to use the search engine (described in 2.5.)
+* 1.3.6. Users shall be able to use the annotation features (described in 2.6.)
+* 1.3.7. Users shall enroll to any course s/he wants to.
+* 1.3.8. Users shall be able to open a course in any subject, they don’t need to prove any document regarding their experience on the topic. The user becomes the lecturer of the course s/he opened.
+    * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
+    * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
+    * 1.3.8.3. The lecturer has the right to cancel the event.
 
 
 ## System Requirements
@@ -133,21 +131,18 @@
 
 ### 2.5. Search Engine
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
-* 2.5.2. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
-	* 2.5.2.1. The courses that are similar to the user's previous courses should be ranked higher than normal.
-	* 2.5.2.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
-	* 2.5.2.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
-* 2.5.3. The search results for questions and discussions shall be ranked according to date.
-* 2.5.4. The notes belonging to and shared with the user shall be searchable.
- 
-* 2.5.5. Courses shall be searched by entering keywords.
-* 2.5.6. Communication channel for questions or discussions shall be searched by entering keywords.
-* 2.5.7. The search results for courses should be ranked according to the user's prescriptions.
-	* 2.5.7.1. The user should be able to rank the results according to the teacher's reputation.
-	* 2.5.7.2. The user should be able to rank the results according to the user's interest and knowledge.
-* 2.5.8. The user shall be able to filter the results.
-	* 2.5.8.1. The user shall be able to filter the course results according to the availability of in-person meetings.
-	* 2.5.8.2. The user shall be able to filter the discussion channel search results according to topic.
+* 2.5.2. Courses shall be searched by entering keywords.
+* 2.5.3. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
+	* 2.5.3.1. The courses that are similar to the user's previous courses should be ranked higher than normal.
+	* 2.5.3.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
+	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
+* 2.5.4. Communication channel for questions or discussions shall be searched by entering keywords. Those results shall be ranked according to date.
+* 2.5.5. The notes belonging to and shared with the user shall be searchable.
+* 2.5.6. The search results for courses should be ranked according to the user's prescriptions.
+	* 2.5.6.1. The user should be able to rank the results according to the teacher's reputation, number of enrolled learners, rating of courses.
+* 2.5.7. The user shall be able to filter the results.
+	* 2.5.7.1. The user shall be able to filter the course results according to the availability of in-person meetings.
+	* 2.5.7.2. The user shall be able to filter the discussion channel search results according to topic.
 
 
 ### 2.6. Annotation
