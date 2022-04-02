@@ -82,7 +82,7 @@
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
-| Document Meeting notes of Week 5 | Kadir Ersoy | 02.04.2022 @15.00 |  |
+| Document Meeting notes of Week 5 | Kadir Ersoy | 02.04.2022 @15.00 | [#65](https://github.com/bounswe/bounswe2022group3/issues/65) |
 | Issue templates will be created | Ahmet Kudu | 03.04.2022 @23.59 |  |
 | Admin User Requirements will be documented | Ahmet Kudu | 03.04.2022 @23.59 |  |
 | Use Case - "Register / Sign Up, Create Profile" | Kadir Ersoy | 03.04.2022 @23.59 |  |
