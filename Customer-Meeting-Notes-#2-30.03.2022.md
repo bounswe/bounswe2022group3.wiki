@@ -33,7 +33,6 @@
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
 | Document Customer Meeting notes of Week 6 | Bengisu Takkin | 01.04.2022 @15.00 | [#57](https://github.com/bounswe/bounswe2022group3/issues/61) |
-| Readjusting the requirements to make it openable-closable | Ahmet Kudu | 03.04.2022 @23.59 |  |
 | The draft of the User requirements will be added to the requirements. | Bengisu Takkin, Salim Kemal Tirit | 03.04.2022 @23.59 |  |
 | The privacy part will be removed from the profile part. Instead "A user shall change privacy settings." will be added. | Nurlan Dadashov | 03.04.2022 @23.59 |  |
 | Documentation of the requirements will be adjusted to make requirements openable-closable. | Muhammet Şen | 03.04.2022 @23.59 |  |
