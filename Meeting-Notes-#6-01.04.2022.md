@@ -91,7 +91,7 @@
 | Use Case - "Create Courses" | Arif Akbaba | 03.04.2022 @23.59 |  |
 | Use Case - "Enroll to Courses" | Mehmet Gökberk Arslan | 03.04.2022 @23.59 |  |
 | Use Case - "Create Discussion Post" | Ahmet Kudu | 03.04.2022 @23.59 |  |
-| Use Case - "Add Content(Manage Course)" | Bengisu Takkin | 03.04.2022 @23.59 |  |
+| Use Case - "Add Content(Manage Course)" | Bengisu Takkin | 03.04.2022 @23.59 | [#75](https://github.com/bounswe/bounswe2022group3/issues/75) |
 | Use Case - "Create Event(Manage Course)" | Nurlan Dadashov | 03.04.2022 @23.59 | [#68](https://github.com/bounswe/bounswe2022group3/issues/68)  |
 | Use Case - "Create Poll(Manage Course)" | Burak Yılmaz | 03.04.2022 @23.59 | [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
 | Use Case - "Search" | Bilal Aytekin | 03.04.2022 @23.59 |  |
