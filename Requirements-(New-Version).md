@@ -98,13 +98,10 @@
 * 2.1.3. Following
 	* 2.1.3.1. System shall keep record of the user profiles that are followed by the user.
 	* 2.1.3.2. System shall allow the user to see the following features of a profile: achievements, monitoring, feeback section, interests, knowledge, bio, activities.
-* 2.1.4. Privacy 
-	* 2.1.4.1. The system shall have two options for the visiblity setting of a user profile:
-		* 2.1.4.1.1. Public Profile
-			* 2.1.4.1.1.1. System shall allow other users to see the users profile if user opts to choose public profile.
-			* 2.1.4.1.1.2. System shall allow other non-follower users to see the profile page as if they were a follower of the user.(see 2.1.3)
-		* 2.1.4.1.2. Private Profile
-			* 2.1.4.1.2.1.System shall not  allow other non-follower users to see the users profile if user opts to choose private profile.
+
+* 2.1.4. Privacy
+    * 2.1.4.1. Users shall be able to change privacy settings. (visibility of their profile page to other users)
+
 
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
@@ -173,11 +170,14 @@
 
 ### 3.3. Privacy
 * 3.3.1. The platform shall comply with the rules specified by [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
-* 3.3.2. Users shall be able to agree to Terms of Service and Privacy Policy while registering.
-* 3.3.3. Processing personal data outside the purpose for collection shall be prohibited.
-* 3.3.4. User's personal data shall be deleted as soon as it fulfills its purpose for collection.
+* 3.3.2. Users shall be able to agree to the Terms of Service and Privacy Policy while registering.
+* 3.3.3. Processing personal data outside the purpose of collection shall be prohibited.
+* 3.3.4. A user's personal data shall be deleted as soon as it fulfills its purpose for collection.
 * 3.3.5. If the personal data is to be used, the user shall be asked for consent clearly.
-* 3.3.6. Users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
+* 3.3.6. The system shall have two options for the visibility setting of a user profile:
+    * 3.3.6.1. Public Profile: The system shall allow other users to see the user's profile if the user opts to choose the public profile option.
+    * 3.3.6.2. Private Profile: System shall not allow other non-following users to see the user's profile if the user opts to choose the private profile.
+    * 3.3.6.3. Additionally, users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
 
 ### 3.4. Performance and Reliability
 * 3.4.1. The platform shall respond in at most 3 seconds.
