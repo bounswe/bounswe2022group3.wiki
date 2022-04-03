@@ -1,14 +1,14 @@
 ### Task: 
 
 ### Format (make a table, list, etc.):
-
+None
 ### Required tools (if applicable) or researches:
-
+None
 ### Place to put the documentation:
 
 ### Additional notes:
-
-### Deadline:
+None
+### Deadline: XX.XX.XXXX - XX.XX
 
 ***
 ### Task: 
@@ -18,7 +18,7 @@ An issue which is needed to be comprehensive about like what the problem with th
 Write your tools used which could be Github tools or other tools that are not in Github. 
 
 ### Place to put the documentation:
-Finalize your issue where to be seen.
+A link that finalises your issue where to be seen
 
 ### Additional notes:
 if necessary
