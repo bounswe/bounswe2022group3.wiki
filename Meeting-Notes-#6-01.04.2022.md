@@ -104,7 +104,7 @@
 | Class Diagram - "Post(Discussion)" | Ahmet Kudu | 03.04.2022 @23.59 |  |
 | Class Diagram - "Comment(Discussion)" | Mehmet Gökberk Arslan | 03.04.2022 @23.59 |  |
 | Class Diagram - "Achievement" | Şule Erkul | 03.04.2022 @23.59 | [#72](https://github.com/bounswe/bounswe2022group3/issues/72) |
-| Class Diagram - "Note" | Muhammet Şen | 03.04.2022 @23.59 |  |
+| Class Diagram - "Note" | Muhammet Şen | 03.04.2022 @23.59 | [#84](https://github.com/bounswe/bounswe2022group3/issues/84) |
 | Class Diagram - "Poll" | Burak Yılmaz | 03.04.2022 @23.59 | [#67](https://github.com/bounswe/bounswe2022group3/issues/67) |
 | Class Diagram - "Enrollment" | Muhammet Şen | 03.04.2022 @23.59 |  |
 | Class Diagram - "EmailService" | Bengisu Takkin | 03.04.2022 @23.59 | [#77](https://github.com/bounswe/bounswe2022group3/issues/77) |
