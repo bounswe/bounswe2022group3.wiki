@@ -31,12 +31,13 @@
 
 ### 1.1. Account Features
 * 1.1.1 Registration 	
-    * 1.1.1.1. Users shall be able to register either using a valid and unique email address, a username, and a password as defined in the security section or using their Facebook, Twitter, Google account. 
-    * 1.1.1.2. Users who are registered by providing their emails shall confirm their accounts via clicking to the link sent in the confirmation email.
-
+    *  1.1.1.1. Users shall be able to register using a valid and unique email address, a username, and a password as defined in the security section.
+         *  1.1.1.1.1. Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email.
+    *  1.1.1.2. Users shall be able to register using their Facebook, Twitter, Google account.
 * 1.1.2 Log In
-    * 1.1.2.1. Users shall be able to log into their account using their email and password combination or via using their Facebook, Twitter, Google account.
-    * 1.1.2.2. If a user enters a wrong password three times while logging in, they shall reset their password using their email.
+    * 1.1.2.1. Users shall be able to log into their account using their email and password combination or via 
+    * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter, Google account (if they have previously completed 1.1.1.2.).
+    * 1.1.2.3. If a user enters a wrong password three times while logging in, they shall reset their password using their email.
 
 ###  1.2. Profile
 * 1.2.1. Users shall have a profile exclusive for themselves
