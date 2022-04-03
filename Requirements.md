@@ -28,59 +28,40 @@
 
 # Functional Requirements
 ## User Requirements
-### 1.1. Account Features
-* 1.1.1. Registration
-    * 1.1.1.1. Users shall be able to register using a valid and unique e-mail address.
-    * 1.1.1.2. Users shall provide a username while registering.
-    * 1.1.1.3. Users shall provide a secure password that is longer than 6 characters and contains at least one uppercase and one lowercase letter, one special character, and one number.
-    * 1.1.1.4. Users shall choose if they are a lecturer or a learner while registering. 
-    * 1.1.1.5. Users shall confirm their e-mail addresses. 
-    * 1.1.1.6. Users should provide a phone number to receive messages and notifications. 
-    * 1.1.1.7. Users shall need to confirm their phone number if they have provided one.
-* 1.1.2. Log In
-    * 1.1.2.1. Users shall be able to log into their account using their e-mail and password.
-    * 1.1.2.2. Users shall be able to log in using their phone number to log in. 
-    * 1.1.2.3. If a user enters wrong password three times while logging in they will need to reset their password using their e-mail or phone number. 
-* 1.1.3. Profile
-    * 1.1.3.1. Users shall have a profile exclusive for themselves.
-	* 1.1.3.2. Users should be able to store their personal information in their profile.
-	* 1.1.3.3. Users shall be able to modify their personal information if needed.
-	* 1.1.3.4. Users shall be able to choose if their profile will be public or private.
-	* 1.1.3.5. Users shall be able to follow other users.
-	* 1.1.3.6. Private profiles shall be visible to only followers.
-	* 1.1.3.7. Public profiles shall be visible to all users.
-	* 1.1.3.8. Users should have their interests and their knowledge in their profile page. 
-	* 1.1.3.9. Users should have their activities and achievements in their profile page. 
-	* 1.1.3.10. Users shall be able to block other users.
-### 1.2. Learner	
-* 1.2.1. Learners shall enroll to any course s/he wants to.
-* 1.2.2. Learners shall track their own process in any course from their profile page.
-* 1.2.3. Learners shall be able to use annotation feature.
-* 1.2.4. Learners shall be able to use note taking feature.
-* 1.2.5. Learners shall be able to use searching feature.
-* 1.2.5. Learners shall be able to use communication tools for asking  
-* 1.2.6. Learners shall be able to evaluate the course content and the lecturers performance. 
-* 1.2.7. Learners shall be able to attend polls that are opened by lecturers.
-* 1.2.8. Learners shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
-### 1.3. Lecturer
-* 1.3.1. Lecturers shall be able to open a course according to their experience.
-* 1.3.2. Lecturers shall be able to use searching feature. 
-* 1.3.3. Lecturers shall be able to organize and schedule events.
-  * 1.3.3.1 If there are not enough participation event should be cancelled.
-* 1.3.4. Lecturers shall be able to create a poll, allowed to be filled by the students enrolled in their course.
-### 1.4. Search Engine
-* 1.4.1. Users shall be able to search for courses by entering keywords.
-* 1.4.2. Users shall be able to search the communication channel for questions or discussions by entering keywords.
-* 1.4.3. The search results for courses should be ranked according to the user's prescriptions.
-	* 1.4.3.1. The user should be able to rank the results according to the teacher's reputation.
-	* 1.4.3.2. The user should be able to rank the results according to the user's interest and knowledge.
-* 1.4.4. The user shall be able to filter the results.
-	* 1.4.3.1. The user shall be able to filter the course results according to the availability of in-person meetings.
-	* 1.4.3.1. The user shall be able to filter the discussion channel search results according to topic.
 
-### 1.5. Administrator
-* 1.5.1. Admins shall be able to ban users for inconvenient behaviours.
-* 1.5.2. Admins shall be able to delete inconvenient comments and articles.
+### 1.1. Account Features
+* 1.1.1 Registration 	
+    *  1.1.1.1. Users shall be able to register using a valid and unique email address, a username, and a password as defined in the security section.
+         *  1.1.1.1.1. Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email.
+    *  1.1.1.2. Users shall be able to register using their Facebook, Twitter, Google account.
+* 1.1.2 Log In
+    * 1.1.2.1. Users shall be able to log into their account using their email and password combination or via 
+    * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter, Google account (if they have previously completed 1.1.1.2.).
+    * 1.1.2.3. If a user enters a wrong password three times while logging in, they shall reset their password using their email.
+
+###  1.2. Profile
+* 1.2.1. Users shall have a profile exclusive for themselves
+* 1.2.2. Users should be able to store their personal information in their profile.
+* 1.2.3. Users shall be able to modify their personal information if they want to.
+* 1.2.4. Users shall be able to choose if their profile will be public or private.
+* 1.2.5. Users should have their interests and their knowledge in their profile page. 
+* 1.2.6. Users should have their activities and achievements in their profile page. 
+* 1.2.7. Users shall be able change their password via email confirmation.
+* 1.2.8 Users shall be able to delete their account.
+
+### 1.3. User Actions
+* 1.3.1. Users shall be able to block other users.
+* 1.3.2. Users shall be able to follow other users.
+* 1.3.3. Users shall be able to use the communication channel (described in 2.2.)
+* 1.3.4. Users shall be able to use the note taking features (described in 2.3.)
+* 1.3.5. Users shall be able to use the search engine (described in 2.5.)
+* 1.3.6. Users shall be able to use the annotation features (described in 2.6.)
+* 1.3.7. Users shall enroll to any course s/he wants to.
+* 1.3.8. Users shall be able to open a course in any subject, they don’t need to prove any document regarding their experience on the topic. The user becomes the lecturer of the course s/he opened.
+    * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
+    * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
+    * 1.3.8.3. The lecturer has the right to cancel the event.
+
 
 ## System Requirements
 ### 2.1. Profile Page 
@@ -93,7 +74,7 @@
 		* 2.1.2.2.2. System shall keep a predefined list of badges that can be earned by user.
 		* 2.1.2.2.3. Users will gain a badge when one the following occurs: learner completes a course, learner completes one section of the course, lecturer opens a new course, lecturer receives a review point that is greater than 4. (see 2.1.2.7.2.)
 		* 2.1.2.2.4. The system shall allow the course lecturer to add more badges to the badge list.
-		* 2.1.2.2.5. Achivement page shall be updated when a user gains a badge.
+		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
 		* 2.1.2.3.1. System shall keep an interests’ section in the profile page.
 		* 2.1.2.3.2. System shall keep a predifened list for the possible interests a user may have.
@@ -117,14 +98,11 @@
 			* 2.1.2.7.2.1. The review point shall be the avarage of reviews given by the learners taking the course of the lecturer.
 * 2.1.3. Following
 	* 2.1.3.1. System shall keep record of the user profiles that are followed by the user.
-	* 2.1.3.2. System shall allow the user to see the following features of a profile: achivements, monitoring, feeback section, interests, knowledge, bio, activities.
-* 2.1.4. Privacy 
-	* 2.1.4.1. The system shall have two options for the visiblity setting of a user profile:
-		* 2.1.4.1.1. Public Profile
-			* 2.1.4.1.1.1. System shall allow other users to see the users profile if user opts to choose public profile.
-			* 2.1.4.1.1.2. System shall allow other non-follower users to see the profile page as if they were a follower of the user.(see 2.1.3)
-		* 2.1.4.1.2. Private Profile
-			* 2.1.4.1.2.1.System shall not  allow other non-follower users to see the users profile if user opts to choose private profile.
+	* 2.1.3.2. System shall allow the user to see the following features of a profile: achievements, monitoring, feeback section, interests, knowledge, bio, activities.
+
+* 2.1.4. Privacy
+    * 2.1.4.1. Users shall be able to change privacy settings. (visibility of their profile page to other users)
+
 
 ### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
@@ -148,14 +126,22 @@
 	* 2.4.1.1  The system shall provide learners the option to mark courses in the recommendations list as "not interested".
 * 2.4.2. The system shall rank courses that are similar to recently completed courses of the learner, courses that have the learner's previously completed courses as prequisites and courses that are related to the learner's area of interests higher in the recommendations list.
 * 2.4.3. The system shall rank the courses of the teachers with high reputation and courses of the learner's previous teachers higher in the recommendations list.
+
 ### 2.5. Search Engine
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
-* 2.5.2. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
-	* 2.5.2.1. The courses that are similar to the user's previous courses should be ranked higher than normal.
-	* 2.5.2.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
-	* 2.5.2.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
-* 2.5.3. The search results for questions and discussions shall be ranked according to date.
-* 2.5.4. The notes belonging to and shared with the user shall be searchable.
+* 2.5.2. Courses shall be searched by entering keywords.
+* 2.5.3. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
+	* 2.5.3.1. The courses that are similar to the user's previous courses should be ranked higher than normal.
+	* 2.5.3.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
+	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
+* 2.5.4. Communication channel for questions or discussions shall be searched by entering keywords. Those results shall be ranked according to date.
+* 2.5.5. The notes belonging to and shared with the user shall be searchable.
+* 2.5.6. The search results for courses should be ranked according to the user's prescriptions.
+	* 2.5.6.1. The user should be able to rank the results according to the teacher's reputation, number of enrolled learners, rating of courses.
+* 2.5.7. The user shall be able to filter the results.
+	* 2.5.7.1. The user shall be able to filter the course results according to the availability of in-person meetings.
+	* 2.5.7.2. The user shall be able to filter the discussion channel search results according to topic.
+
 
 ### 2.6. Annotation
 * 2.6.1. System shall support annotating with text, images and URI.
@@ -185,11 +171,14 @@
 
 ### 3.3. Privacy
 * 3.3.1. The platform shall comply with the rules specified by [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
-* 3.3.2. Users shall be able to agree to Terms of Service and Privacy Policy while registering.
-* 3.3.3. Processing personal data outside the purpose for collection shall be prohibited.
-* 3.3.4. User's personal data shall be deleted as soon as it fulfills its purpose for collection.
+* 3.3.2. Users shall be able to agree to the Terms of Service and Privacy Policy while registering.
+* 3.3.3. Processing personal data outside the purpose of collection shall be prohibited.
+* 3.3.4. A user's personal data shall be deleted as soon as it fulfills its purpose for collection.
 * 3.3.5. If the personal data is to be used, the user shall be asked for consent clearly.
-* 3.3.6. Users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
+* 3.3.6. The system shall have two options for the visibility setting of a user profile:
+    * 3.3.6.1. Public Profile: The system shall allow other users to see a user's profile if the user opts to choose the public profile option.
+    * 3.3.6.2. Private Profile: System shall not allow other non-follower users to see a user's profile if the user opts to choose the private profile.
+    * 3.3.6.3. Additionally, users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
 
 ### 3.4. Performance and Reliability
 * 3.4.1. The platform shall respond in at most 3 seconds.
