@@ -78,6 +78,10 @@
 	* 1.4.3.1. The user shall be able to filter the course results according to the availability of in-person meetings.
 	* 1.4.3.1. The user shall be able to filter the discussion channel search results according to topic.
 
+### 1.5. Administrator
+* 1.5.1. Admins shall be able to ban users for inconvenient behaviours.
+* 1.5.2. Admins shall be able to delete inconvenient comments and articles.
+
 ## System Requirements
 ### 2.1. Profile Page 
 * 2.1.1. System shall keep a profile page for every user registered that can also be edited by the user.
