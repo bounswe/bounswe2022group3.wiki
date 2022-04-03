@@ -94,7 +94,7 @@
 | Use Case - "Add Content(Manage Course)" | Bengisu Takkin | 03.04.2022 @23.59 | [#75](https://github.com/bounswe/bounswe2022group3/issues/75) |
 | Use Case - "Create Event(Manage Course)" | Nurlan Dadashov | 03.04.2022 @23.59 | [#68](https://github.com/bounswe/bounswe2022group3/issues/68)  |
 | Use Case - "Create Poll(Manage Course)" | Burak Yılmaz | 03.04.2022 @23.59 | [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
-| Use Case - "Search" | Bilal Aytekin | 03.04.2022 @23.59 |  |
+| Use Case - "Search" | Bilal Aytekin | 03.04.2022 @23.59 |[#81](https://github.com/bounswe/bounswe2022group3/issues/81)|
 | Use Case - "View Course Content" | Şule Erkul | 03.04.2022 @23.59 | [#71](https://github.com/bounswe/bounswe2022group3/issues/71) |
 | Use Case - "Create a Note" | Muhammet Şen | 03.04.2022 @23.59 | [#78](https://github.com/bounswe/bounswe2022group3/issues/78) |
 | Class Diagram - "User" | Kadir Ersoy | 03.04.2022 @23.59 |  |
@@ -109,4 +109,4 @@
 | Class Diagram - "Enrollment" | Muhammet Şen | 03.04.2022 @23.59 |  |
 | Class Diagram - "EmailService" | Bengisu Takkin | 03.04.2022 @23.59 | [#77](https://github.com/bounswe/bounswe2022group3/issues/77) |
 | Class Diagram - "AuthorizationService" | Salim Kemal Tirit | 03.04.2022 @23.59 |  |
-| Class Diagram - "SearchService" | Bilal Aytekin | 03.04.2022 @23.59 |  |
+| Class Diagram - "SearchService" | Bilal Aytekin | 03.04.2022 @23.59 |[#82](https://github.com/bounswe/bounswe2022group3/issues/82)|
