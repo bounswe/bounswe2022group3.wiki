@@ -96,7 +96,7 @@
 | Use Case - "Create Poll(Manage Course)" | Burak Yılmaz | 03.04.2022 @23.59 | [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
 | Use Case - "Search" | Bilal Aytekin | 03.04.2022 @23.59 |  |
 | Use Case - "View Course Content" | Şule Erkul | 03.04.2022 @23.59 | [#71](https://github.com/bounswe/bounswe2022group3/issues/71) |
-| Use Case - "Create a Note" | Muhammet Şen | 03.04.2022 @23.59 |  |
+| Use Case - "Create a Note" | Muhammet Şen | 03.04.2022 @23.59 | [#78](https://github.com/bounswe/bounswe2022group3/issues/78) |
 | Class Diagram - "User" | Kadir Ersoy | 03.04.2022 @23.59 |  |
 | Class Diagram - "Personal Information" | Mertcan Özkan | 03.04.2022 @23.59 |  |
 | Class Diagram - "Course" | Arif Akbaba | 03.04.2022 @23.59 |  |
