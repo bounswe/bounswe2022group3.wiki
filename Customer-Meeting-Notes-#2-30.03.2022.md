@@ -36,4 +36,4 @@
 | The draft of the User requirements will be added to the requirements. | Bengisu Takkin, Salim Kemal Tirit | 03.04.2022 @23.59 | [#63](https://github.com/bounswe/bounswe2022group3/issues/63) |
 | The privacy part will be removed from the profile part. Instead "A user shall change privacy settings." will be added. | Nurlan Dadashov | 03.04.2022 @23.59 | [#64](https://github.com/bounswe/bounswe2022group3/issues/64) |
 | Documentation of the requirements will be adjusted to make requirements openable-closable. | Muhammet Şen | 03.04.2022 @23.59 |  |
-| Revising the Requirements, lexical errors | Hatice Şule Erkul | 03.04.2022 @23.59 |  |
+| Revising the Requirements, lexical errors | Hatice Şule Erkul | 05.04.2022 @10.00 | [#73](https://github.com/bounswe/bounswe2022group3/issues/73)  |
