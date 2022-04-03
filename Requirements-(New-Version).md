@@ -175,8 +175,8 @@
 * 3.3.4. A user's personal data shall be deleted as soon as it fulfills its purpose for collection.
 * 3.3.5. If the personal data is to be used, the user shall be asked for consent clearly.
 * 3.3.6. The system shall have two options for the visibility setting of a user profile:
-    * 3.3.6.1. Public Profile: The system shall allow other users to see the user's profile if the user opts to choose the public profile option.
-    * 3.3.6.2. Private Profile: System shall not allow other non-following users to see the user's profile if the user opts to choose the private profile.
+    * 3.3.6.1. Public Profile: The system shall allow other users to see a user's profile if the user opts to choose the public profile option.
+    * 3.3.6.2. Private Profile: System shall not allow other non-follower users to see a user's profile if the user opts to choose the private profile.
     * 3.3.6.3. Additionally, users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
 
 ### 3.4. Performance and Reliability
