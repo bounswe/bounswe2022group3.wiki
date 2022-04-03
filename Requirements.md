@@ -201,7 +201,7 @@
   <summary><b>3.3. Privacy</b></summary>
 
 * 3.3.1. The platform shall comply with the rules specified by [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
-* 3.3.2. Users shall be able to agree to the Terms of Service and Privacy Policy while registering.
+* 3.3.2. Users shall agree to the Terms of Service and Privacy Policy while registering.
 * 3.3.3. Processing personal data outside the purpose of collection shall be prohibited.
 * 3.3.4. A user's personal data shall be deleted as soon as it fulfills its purpose for collection.
 * 3.3.5. If the personal data is to be used, the user shall be asked for consent clearly.
