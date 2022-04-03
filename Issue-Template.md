@@ -1,7 +1,5 @@
 ### Task: 
 
-### Format (make a table, list, etc.):
-None
 ### Required tools (if applicable) or researches:
 None
 ### Place to put the documentation:
