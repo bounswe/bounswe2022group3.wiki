@@ -107,6 +107,6 @@
 | Class Diagram - "Note" | Muhammet Şen | 03.04.2022 @23.59 |  |
 | Class Diagram - "Poll" | Burak Yılmaz | 03.04.2022 @23.59 | [#67](https://github.com/bounswe/bounswe2022group3/issues/67) |
 | Class Diagram - "Enrollment" | Muhammet Şen | 03.04.2022 @23.59 |  |
-| Class Diagram - "EmailService" | Bengisu Takkin | 03.04.2022 @23.59 |  |
+| Class Diagram - "EmailService" | Bengisu Takkin | 03.04.2022 @23.59 | [#77](https://github.com/bounswe/bounswe2022group3/issues/77) |
 | Class Diagram - "AuthorizationService" | Salim Kemal Tirit | 03.04.2022 @23.59 |  |
 | Class Diagram - "SearchService" | Bilal Aytekin | 03.04.2022 @23.59 |  |
