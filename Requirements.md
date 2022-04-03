@@ -28,18 +28,22 @@
 
 # Functional Requirements
 ## User Requirements
-
-### 1.1. Account Features
-* 1.1.1 Registration 	
+<details>
+  <summary><b>1.1 Account Features</b></summary>
+  
+  * 1.1.1 Registration 	
     *  1.1.1.1. Users shall be able to register using a valid and unique email address, a username, and a password as defined in the security section.
-         *  1.1.1.1.1. Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email.
+        *  1.1.1.1.1. Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email.
     *  1.1.1.2. Users shall be able to register using their Facebook, Twitter, Google account.
 * 1.1.2 Log In
     * 1.1.2.1. Users shall be able to log into their account using their email and password combination or via 
     * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter, Google account (if they have previously completed 1.1.1.2.).
     * 1.1.2.3. If a user enters a wrong password three times while logging in, they shall reset their password using their email.
+</details>
 
-###  1.2. Profile
+<details>
+  <summary><b>1.2. Profile</b></summary>
+  
 * 1.2.1. Users shall have a profile exclusive for themselves
 * 1.2.2. Users should be able to store their personal information in their profile.
 * 1.2.3. Users shall be able to modify their personal information if they want to.
@@ -48,8 +52,11 @@
 * 1.2.6. Users should have their activities and achievements in their profile page. 
 * 1.2.7. Users shall be able change their password via email confirmation.
 * 1.2.8 Users shall be able to delete their account.
+</details>
 
-### 1.3. User Actions
+<details>
+  <summary><b>1.3. User Actions</b></summary>
+
 * 1.3.1. Users shall be able to block other users.
 * 1.3.2. Users shall be able to follow other users.
 * 1.3.3. Users shall be able to use the communication channel (described in 2.2.)
@@ -61,10 +68,12 @@
     * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
     * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
     * 1.3.8.3. The lecturer has the right to cancel the event.
-
+</details>
 
 ## System Requirements
-### 2.1. Profile Page 
+<details>
+  <summary><b>2.1. Profile Page</b></summary>
+
 * 2.1.1. System shall keep a profile page for every user registered that can also be edited by the user.
 * 2.1.2. The profile page shall have the following sections:
 	* 2.1.2.1. Bio
@@ -102,15 +111,20 @@
 
 * 2.1.4. Privacy
     * 2.1.4.1. Users shall be able to change privacy settings. (visibility of their profile page to other users)
+</details>
 
+<details>
+  <summary><b>2.2. Communication Channel</b></summary>
 
-### 2.2. Communication Channel
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
 * 2.2.2. System shall provide a discussion section for any type of user.
 	* 2.2.2.1. System should support replying, mentioning and threaded messages.
 * 2.2.3. System should support sharing resources and files.
+</details>
 
-### 2.3. Note Taking
+<details>
+  <summary><b>2.3. Note Taking</b></summary>
+
 * 2.3.1. The system shall provide learners the ability to create a note taking page.
 * 2.3.2. The system shall provide learners the ability to save notes in their profile page.
 * 2.3.3. The system shall show the saved notes of the learner in their profile page.
@@ -120,14 +134,20 @@
 * 2.3.4. The system shall provide learners the ability delete or rearrange note taking page.
 * 2.3.5. The system shall provide registered learners the ability to connect notes, annotate and tag them.
 * 2.3.6. The system shall provide learners the ability to share their notes with others.
+</details>
 
-### 2.4. Recommendations
+<details>
+  <summary><b>2.4. Recommendations</b></summary>
+
 * 2.4.1. The system shall provide a list of recommended courses to learners.
 	* 2.4.1.1  The system shall provide learners the option to mark courses in the recommendations list as "not interested".
 * 2.4.2. The system shall rank courses that are similar to recently completed courses of the learner, courses that have the learner's previously completed courses as prequisites and courses that are related to the learner's area of interests higher in the recommendations list.
 * 2.4.3. The system shall rank the courses of the teachers with high reputation and courses of the learner's previous teachers higher in the recommendations list.
+</details>
 
-### 2.5. Search Engine
+<details>
+  <summary><b>2.5. Search Engine</b></summary>
+
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
 * 2.5.2. Courses shall be searched by entering keywords.
 * 2.5.3. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
@@ -141,23 +161,31 @@
 * 2.5.7. The user shall be able to filter the results.
 	* 2.5.7.1. The user shall be able to filter the course results according to the availability of in-person meetings.
 	* 2.5.7.2. The user shall be able to filter the discussion channel search results according to topic.
+</details>
 
+<details>
+  <summary><b>2.6. Annotation</b></summary>
 
-### 2.6. Annotation
 * 2.6.1. System shall support annotating with text, images and URI.
 	* 2.6.1.1. System shall support external links in the case that users provide URI.
 * 2.6.2. System shall support links that relate to semantic resources about the resource.
 * 2.6.3 System shall provide a mechanism such that annotation can be applied to any context.
+</details>
 
 # Non-Functional Requirements
-### 3.1. Accessibility and Availability
+<details>
+  <summary><b>3.1. Accessibility and Availability</b></summary>
+
 * 3.1.1. The platform shall be accessed via both a native Android application and a web application.
 	* 3.1.1.1 The web application of the platform shall support modern browsers (Chrome, Firefox, Safari, Opera, Edge).
 	* 3.1.1.2 The web application of the platform should be responsive.
 * 3.1.2. The platform language shall be English.
 * 3.1.3 The platform should support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.
+</details>
 
-### 3.2. Security
+<details>
+  <summary><b>3.2. Security</b></summary>
+
 * 3.2.1. Emails shall be valid and unique.
 * 3.2.2. Passwords should be at least 6 characters long and contain at least one uppercase letter, one lowercase letter, one number, one special character.
 * 3.2.3. The system shall encrypt passwords with [SHA-256](https://en.wikipedia.org/wiki/SHA-2) algorithm using a randomly generated salt. Passwords hashes and the respective salt shall be stored in the database.
@@ -168,8 +196,11 @@
 * 3.2.5. Some actions, such as account activation, password change, should be allowed only via email confirmation.
 * 3.2.6. The platform shall use [HTTPS Protocol](https://en.wikipedia.org/wiki/HTTPS).
 * 3.2.7. All inputs provided by the user should be validated in order to mitigate attacks like [SQL injection](https://en.wikipedia.org/wiki/SQL_injection).
+</details>
 
-### 3.3. Privacy
+<details>
+  <summary><b>3.3. Privacy</b></summary>
+
 * 3.3.1. The platform shall comply with the rules specified by [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
 * 3.3.2. Users shall be able to agree to the Terms of Service and Privacy Policy while registering.
 * 3.3.3. Processing personal data outside the purpose of collection shall be prohibited.
@@ -179,18 +210,24 @@
     * 3.3.6.1. Public Profile: The system shall allow other users to see a user's profile if the user opts to choose the public profile option.
     * 3.3.6.2. Private Profile: System shall not allow other non-follower users to see a user's profile if the user opts to choose the private profile.
     * 3.3.6.3. Additionally, users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
+</details>
 
-### 3.4. Performance and Reliability
+<details>
+  <summary><b>3.4. Performance and Reliability</b></summary>
+
 * 3.4.1. The platform shall respond in at most 3 seconds.
 * 3.4.2. The platform shall support at least 100 simultaneous user actions. 
 * 3.4.3. The platform shall support at least 10000 user accounts. 
 * 3.4.4. Database backup should be generated each week.
 * 3.4.5. In case of failure, the platform should be back online in at most 2 hours.
 * 3.4.6. The platform should have an uptime of at least 99%.
+</details>
 
-### 3.5. Standards
+<details>
+  <summary><b>3.5. Standards</b></summary>
+
 * 3.5.1. Annotations shall be compliant with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and follow [W3C standards](https://www.w3.org/standards/).
 * 3.5.2. Implementation of geolocation shall obey the guidelines of [W3C GeoInfo](https://www.w3.org/wiki/GeoInfo).
-***
+</details>
 
-***
+
