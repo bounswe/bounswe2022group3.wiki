@@ -87,8 +87,8 @@
 | Admin User Requirements will be documented | Ahmet Kudu | 03.04.2022 @23.59 |  |
 | Use Case - "Register / Sign Up, Create Profile" | Kadir Ersoy | 03.04.2022 @23.59 | [#79](https://github.com/bounswe/bounswe2022group3/issues/79) |
 | Use Case - "Login / Sign in" | Salim Kemal Tirit | 03.04.2022 @23.59 |  |
-| Use Case - "View Profile, Edit Profile" | Mertcan Özkan | 03.04.2022 @23.59 |  |
-| Use Case - "Create Courses" | Arif Akbaba | 03.04.2022 @23.59 |  |
+| Use Case - "View Profile, Edit Profile" | Mertcan Özkan | 03.04.2022 @23.59 | [#80](https://github.com/bounswe/bounswe2022group3/issues/80) |
+| Use Case - "Create Courses" | Arif Akbaba | 03.04.2022 @23.59 | [#83](https://github.com/bounswe/bounswe2022group3/issues/83) |
 | Use Case - "Enroll to Courses" | Mehmet Gökberk Arslan | 03.04.2022 @23.59 |  |
 | Use Case - "Create Discussion Post" | Ahmet Kudu | 03.04.2022 @23.59 |  |
 | Use Case - "Add Content(Manage Course)" | Bengisu Takkin | 03.04.2022 @23.59 | [#75](https://github.com/bounswe/bounswe2022group3/issues/75) |
