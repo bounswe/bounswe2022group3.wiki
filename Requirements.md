@@ -157,7 +157,7 @@
 * 2.5.4. Communication channel for questions or discussions shall be searched by entering keywords. Those results shall be ranked according to date.
 * 2.5.5. The notes belonging to and shared with the user shall be searchable.
 * 2.5.6. It shall be possible to sort the results from newest to oldest or oldest to newest.
-* 2.5.6. The user shall be able to filter the results.
+* 2.5.7. The user shall be able to filter the results.
 	* 2.5.7.1. The user shall be able to filter the course results according to the availability of in-person meetings.
 	* 2.5.7.2. The user shall be able to filter the discussion channel search results according to topic.
 </details>
