@@ -36,6 +36,7 @@
 - Course Class
     - We decided that notes should live under `Enrollment` class instead of `Course` class. However, courses will have public notes that can be viewed by anyone.
     - Course requirements can be a list of labels and topics with addition to a text written by the lecturer.
+    - Lecturer will be able to create custom badges for the course. They will be rewarded to users as they complete chapters.
 - Discussion
     - Comments of a discussion will live under that discussion. Discussion will have a list of comment ids.
 -  We must add corresponding requirements to each use case diagram
@@ -45,7 +46,21 @@
 - There will be two types of events as public and private. When a course lecturer creates an event, there will be an option for making the event public or private. If an event is private, lecturer will provide  a list of possible participants and only the users in that list will be able to join to the event.
 - We will prepare a use case diagram for viewing the results of a poll
 - We have decided that notes can be public as well as private. 
-- 
+- We will prepare admin user requirements and diagrams. Moderator will be able to delete comments, delete courses and specific content of a course, and ban a user.
+- We have agreed on some conventions in order to have consistency between diagrams.
+    - We will show list with List\<>. For example, list of strings will be shown with List\<String> and list of user ids will be shown with List\<User.user_id>
+    - We will use snake case notation in classes' fields. \
+        `user_id: UID`\
+        `linked_notes: List<UID>`
+    - We will use camel case notation in classes' methods. Every argument and method must have a type.\
+        `linkAnotherNote(note_id: UID)-> String`
+- We will prepare requirements for comments. 
+- Enrollment class will store the process of a user. 
+- User shall be able to add files while creating a note. 
+- Notes will be accessible by visiting the course page.
+- We could not fully understand how we are going to use geolocation in our project. We will ask to customer in the next meeting.
+- We want to understand the difference between polls and quizes. It would be more clear if they were two seperate classes. We will ask to customer in the next meeting.
+- User class shall contain the following and followed users.
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | :---: | :---: | :---: |
@@ -57,5 +72,9 @@
 | Adding `Chapter` to both glossary and requirements | --- | 06.04.2022 | --- |
 | Class diagram for `Chapter` | --- | 06.04.2022 | --- |
 | Use case diagram for viewing the results of a poll | Burak Yılmaz | 06.04.2022 | --- |
-| --- | --- | --- | --- |
+| Adding admin user to glossary and improving requirements |  | 06.04.2022 | --- |
+| Use case diagram for moderator user | Burak Yılmaz | 06.04.2022 | --- |
+| Adding comments to glossary and improving requirements | Ahmet Kudu | 06.04.2022 | --- |
+| Use case diagram for making and editing a comment |  | 06.04.2022 | --- |
+| Adding logout requirements | --- | 06.04.2022 | --- |
 
