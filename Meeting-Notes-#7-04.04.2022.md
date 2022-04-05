@@ -74,7 +74,7 @@
 | Use case diagram for viewing the results of a poll | Burak Yılmaz | 06.04.2022 | (didn't create a new one) [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
 | Adding admin user to glossary and improving requirements |  | 06.04.2022 | --- |
 | Use case diagram for moderator user | Burak Yılmaz | 06.04.2022 | [#106](https://github.com/bounswe/bounswe2022group3/issues/106) |
-| Adding comments to glossary and improving requirements | Ahmet Kudu | 06.04.2022 | --- |
+| Adding comments to glossary and improving requirements | Ahmet Kudu | 06.04.2022 | [#110](https://github.com/bounswe/bounswe2022group3/issues/110) |
 | Use case diagram for making and editing a comment |  | 06.04.2022 | --- |
 | Adding logout requirements | --- | 06.04.2022 | --- |
 
