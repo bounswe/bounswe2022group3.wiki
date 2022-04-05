@@ -90,7 +90,7 @@
 | Use Case - "View Profile, Edit Profile" | Mertcan Özkan | 03.04.2022 @23.59 | [#80](https://github.com/bounswe/bounswe2022group3/issues/80) |
 | Use Case - "Create Courses" | Arif Akbaba | 03.04.2022 @23.59 | [#83](https://github.com/bounswe/bounswe2022group3/issues/83) |
 | Use Case - "Enroll to Courses" | Mehmet Gökberk Arslan | 03.04.2022 @23.59 |  |
-| Use Case - "Create Discussion Post" | Ahmet Kudu | 03.04.2022 @23.59 |  |
+| Use Case - "Create Discussion Post" | Ahmet Kudu | 03.04.2022 @23.59 | [#93](https://github.com/bounswe/bounswe2022group3/issues/93) |
 | Use Case - "Add Content(Manage Course)" | Bengisu Takkin | 03.04.2022 @23.59 | [#75](https://github.com/bounswe/bounswe2022group3/issues/75) |
 | Use Case - "Create Event(Manage Course)" | Nurlan Dadashov | 03.04.2022 @23.59 | [#68](https://github.com/bounswe/bounswe2022group3/issues/68)  |
 | Use Case - "Create Poll(Manage Course)" | Burak Yılmaz | 03.04.2022 @23.59 | [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
@@ -101,7 +101,7 @@
 | Class Diagram - "Personal Information" | Mertcan Özkan | 03.04.2022 @23.59 |  |
 | Class Diagram - "Course" | Arif Akbaba | 03.04.2022 @23.59 |  |
 | Class Diagram - "Event" | Nurlan Dadashov | 03.04.2022 @23.59 | [#69](https://github.com/bounswe/bounswe2022group3/issues/69)  |
-| Class Diagram - "Post(Discussion)" | Ahmet Kudu | 03.04.2022 @23.59 |  |
+| Class Diagram - "Post(Discussion)" | Ahmet Kudu | 03.04.2022 @23.59 | [#95](https://github.com/bounswe/bounswe2022group3/issues/95) |
 | Class Diagram - "Comment(Discussion)" | Mehmet Gökberk Arslan | 03.04.2022 @23.59 |  |
 | Class Diagram - "Achievement" | Şule Erkul | 03.04.2022 @23.59 | [#72](https://github.com/bounswe/bounswe2022group3/issues/72) |
 | Class Diagram - "Note" | Muhammet Şen | 03.04.2022 @23.59 | [#84](https://github.com/bounswe/bounswe2022group3/issues/84) |
