@@ -46,14 +46,13 @@
 <details>
   <summary><b>1.2. Profile</b></summary>
   
-* 1.2.1. Users shall have a profile exclusive for themselves
-* 1.2.2. Users should be able to store their personal information in their profile.
-* 1.2.3. Users shall be able to modify their personal information if they want to.
-* 1.2.4. Users shall be able to choose if their profile will be a public profile or private profile.
-* 1.2.5. Users should have their interests and their knowledge in their profile page. 
-* 1.2.6. Users should have their activities and achievements in their profile page. 
-* 1.2.7. Users shall be able change their password via email confirmation.
-* 1.2.8 Users shall be able to delete their account.
+* 1.2.1. Users shall have a profile exclusive for themselves.
+* 1.2.2. Users shall be able to use the features of their profile page. (described in 2.1.2.)
+* 1.2.3. Users shall be able to choose if their profile will be a public profile or private profile.
+* 1.2.4. Users should have their interests and their knowledge in their profile page. 
+* 1.2.5. Users should have their activities and achievements in their profile page. 
+* 1.2.6. Users shall be able change their password via email confirmation.
+* 1.2.7. Users shall be able to delete their account.
 </details>
 
 <details>
