@@ -72,7 +72,7 @@
 | Adding `Chapter` to both glossary and requirements | --- | 06.04.2022 | --- |
 | Class diagram for `Chapter` | Salim Kemal Tirit | 06.04.2022 | --- |
 | Use case diagram for viewing the results of a poll | Burak Yılmaz | 06.04.2022 | (didn't create a new one) [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
-| Adding admin user to glossary and improving requirements |  | 06.04.2022 | --- |
+| Adding admin user to glossary and improving requirements | Şule Erkul | 06.04.2022 | --- |
 | Use case diagram for admin user | Burak Yılmaz | 06.04.2022 | [#106](https://github.com/bounswe/bounswe2022group3/issues/106) |
 | Adding comments to glossary and improving requirements | Ahmet Kudu | 06.04.2022 | [#110](https://github.com/bounswe/bounswe2022group3/issues/110) |
 | Adding logout requirements | Salim Kemal Tirit, Bengisu Takkin | 06.04.2022 | [#63](https://github.com/bounswe/bounswe2022group3/issues/63) |
