@@ -60,8 +60,8 @@
 * 1.3.1. Users shall be able to block other users.(described in 3.3.6)
 * 1.3.2. Users shall be able to follow other users.(described in 2.1.3)
 * 1.3.3. Users shall be able to use the communication channel (described in 2.2.)
-  * 1.3.3. Users shall be able to open a discussion post to ask questions.
-  * 1.3.3. Users shall be able to make a comment to an existing question.
+  * 1.3.3.1. Users shall be able to open a discussion post to ask questions.
+  * 1.3.3.2. Users shall be able to make a comment to an existing question.
 * 1.3.4. Users shall be able to use the note taking features (described in 2.3.)
 * 1.3.5. Users shall be able to use the search engine (described in 2.5.)
 * 1.3.6. Users shall be able to use the annotation features (described in 2.6.)
