@@ -70,6 +70,13 @@
     * 1.3.8.3. The lecturer has the right to cancel the event.
 </details>
 
+<details>
+  <summary><b>1.4. Admin User</b></summary>
+
+* 1.4.1. Admins shall be able to ban users for inconvenient behaviours.
+* 1.4.2. Admins shall be able to delete inconvenient comments and articles.
+</details>
+
 ## System Requirements
 <details>
   <summary><b>2.1. Profile Page</b></summary>
