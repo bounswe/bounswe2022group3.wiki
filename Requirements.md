@@ -47,7 +47,7 @@
 * 1.2.1. Users shall have a profile exclusive for themselves
 * 1.2.2. Users should be able to store their personal information in their profile.
 * 1.2.3. Users shall be able to modify their personal information if they want to.
-* 1.2.4. Users shall be able to choose if their profile will be public or private.
+* 1.2.4. Users shall be able to choose if their profile will be public profile or private profile.
 * 1.2.5. Users should have their interests and their knowledge in their profile page. 
 * 1.2.6. Users should have their activities and achievements in their profile page. 
 * 1.2.7. Users shall be able change their password via email confirmation.
