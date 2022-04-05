@@ -39,6 +39,8 @@
     * 1.1.2.1. Users shall be able to log into their account using their email and password combination.
     * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter, Google account (if they have previously completed 1.1.1.2.).
     * 1.1.2.3. If a user enters their password wrong three times while logging in, they shall reset their password using their email.
+* 1.1.3 Log Out
+    * 1.1.3.1 User shall be able to log out from their account.
 </details>
 
 <details>
