@@ -17,9 +17,10 @@
 - **Meeting**: An assembly of users, created by users. 
 - **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
 - **Popularity**: A degree of positive and negative opinions on a lecturer, a course, or other content in the application.
-- **Prerequsite Course**: A course that is required to take another course.
+- **Prerequisite Course**: A course that is required to take another course.
 - **Profile Page**: A page of a user giving information about that user.
 - **Public Profile**: A profile page that every user of the application can view.
+- **Private Profile**: A profile page that is only visible to that user's followers.
 - **Recommendation**: The component of the application that can provide suggestions according to a user's past activities, interests, and followings.
 - **Reputation**: Degree of a lecturer’s past achievements, experience and influence on others.
 - **Users**: People who are registered to the application and using it.
@@ -39,8 +40,10 @@
     * 1.1.2.1. Users shall be able to log into their account using their email and password combination.
     * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter, Google account (if they have previously completed 1.1.1.2.).
     * 1.1.2.3. If a user enters their password wrong three times while logging in, they shall reset their password using their email.
+    * 1.1.2.4. Users shall be able to reset their password via email verification by clicking Forget Password button.
+    * 1.1.2.5. Users shall be able to change their password by using the profile settings page.
 * 1.1.3 Log Out
-    * 1.1.3.1 User shall be able to log out from their account.
+    * 1.1.3.1 Users shall be able to log out from their account.
 </details>
 
 <details>
@@ -48,11 +51,6 @@
   
 * 1.2.1. Users shall have a profile exclusive for themselves.
 * 1.2.2. Users shall be able to use the features of their profile page. (described in 2.1.2.)
-* 1.2.3. Users shall be able to choose if their profile will be a public profile or private profile.
-* 1.2.4. Users should have their interests and their knowledge in their profile page. 
-* 1.2.5. Users should have their activities and achievements in their profile page. 
-* 1.2.6. Users shall be able change their password via email confirmation.
-* 1.2.7. Users shall be able to delete their account.
 </details>
 
 <details>
@@ -71,6 +69,8 @@
     * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
     * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
     * 1.3.8.3. The lecturer has the right to cancel the event.
+* 1.3.9. Users shall be able to delete their accounts.
+* 1.3.10. Users shall be able to change their password by visiting the settings on the profile page.
 </details>
 
 <details>
@@ -120,7 +120,7 @@
 	* 2.1.3.2. System shall allow the user to see the following features of a profile: achievements, monitoring, feeback section, interests, knowledge, bio, activities.
 
 * 2.1.4. Privacy
-    * 2.1.4.1. Users shall be able to change privacy settings. (visibility of their profile page to other users)
+    * 2.1.4.1. Users shall be able to change privacy settings. User can have a public or private profile.
 </details>
 
 <details>
