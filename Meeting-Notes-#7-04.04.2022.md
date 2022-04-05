@@ -76,5 +76,5 @@
 | Use case diagram for admin user | Burak Yılmaz | 06.04.2022 | [#106](https://github.com/bounswe/bounswe2022group3/issues/106) |
 | Adding comments to glossary and improving requirements | Ahmet Kudu | 06.04.2022 | [#110](https://github.com/bounswe/bounswe2022group3/issues/110) |
 | Use case diagram for making and editing a comment |  | 06.04.2022 | --- |
-| Adding logout requirements | --- | 06.04.2022 | --- |
+| Adding logout requirements | Salim Kemal Tirit, Bengisu Takkin | 06.04.2022 | [#63](https://github.com/bounswe/bounswe2022group3/issues/63) |
 
