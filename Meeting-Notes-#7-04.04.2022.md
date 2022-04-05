@@ -67,8 +67,8 @@
 | Overlap of Enrollment and Achievements Classes  | Şule Erkul and Muhammet Şen | 05.04.2022 | [#97](https://github.com/bounswe/bounswe2022group3/issues/97) |
 | Resolving the Feedback/Ratings  | Mertcan Özkan | 05.04.2022 |  [#96](https://github.com/bounswe/bounswe2022group3/issues/96)|
 | Adding corresponding requirements to use case issues | Everyone | 06.04.2022 | [#108](https://github.com/bounswe/bounswe2022group3/issues/108) |
-| Class diagram for Feedback | --- | 06.04.2022 | --- |
-| Use case diagram for Feedback | --- | 06.04.2022 | --- |
+| Class diagram for Feedback | Muhammet Şen | 06.04.2022 | --- |
+| Use case diagram for Feedback | Şule Erkul | 06.04.2022 | --- |
 | Adding `Chapter` to both glossary and requirements | --- | 06.04.2022 | --- |
 | Class diagram for `Chapter` | Salim Kemal Tirit | 06.04.2022 | --- |
 | Use case diagram for viewing the results of a poll | Burak Yılmaz | 06.04.2022 | (didn't create a new one) [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
