@@ -4,6 +4,7 @@
 - **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, enrolling in a course, etc.).
 - **Annotation**: Content referring to some other resource.
 - **Bio**: “About me” section of a user.
+- **Comment**: A text that typed down by users when they reply, mention or thread messages. 
 - **Communication channel**: A platform users can use to get in touch.
 - **Course**: Structured educational content that is uploaded by lecturers.
 - **Event**: Planned organisation in which the attendees are users of this platform.
@@ -128,7 +129,7 @@
 
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
 * 2.2.2. System shall provide a discussion section for any type of user.
-	* 2.2.2.1. System should support replying, mentioning and threaded messages.
+	* 2.2.2.1. System should support replying, mentioning and threaded messages to create a comment.
 * 2.2.3. System should support sharing resources and files.
 </details>
 
