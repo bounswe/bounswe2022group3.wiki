@@ -70,7 +70,7 @@
 | Class diagram for Feedback | --- | 06.04.2022 | --- |
 | Use case diagram for Feedback | --- | 06.04.2022 | --- |
 | Adding `Chapter` to both glossary and requirements | --- | 06.04.2022 | --- |
-| Class diagram for `Chapter` | --- | 06.04.2022 | --- |
+| Class diagram for `Chapter` | Salim Kemal Tirit | 06.04.2022 | --- |
 | Use case diagram for viewing the results of a poll | Burak Yılmaz | 06.04.2022 | --- |
 | Adding admin user to glossary and improving requirements |  | 06.04.2022 | --- |
 | Use case diagram for moderator user | Burak Yılmaz | 06.04.2022 | --- |
