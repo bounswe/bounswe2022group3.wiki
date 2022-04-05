@@ -1,6 +1,6 @@
-**Date**: 01 April 2022\
+**Date**: 04 April 2022\
 **Location**: Zoom \
-**Time**: 20.00 - 22:30 \
+**Time**: 21.00 - 01:00 (the next day)\
 **Note Taker**: Muhammet Şen
 
 **Participants**: 
