@@ -46,7 +46,7 @@
 - There will be two types of events as public and private. When a course lecturer creates an event, there will be an option for making the event public or private. If an event is private, lecturer will provide  a list of possible participants and only the users in that list will be able to join to the event.
 - We will prepare a use case diagram for viewing the results of a poll
 - We have decided that notes can be public as well as private. 
-- We will prepare admin user requirements and diagrams. Moderator will be able to delete comments, delete courses and specific content of a course, and ban a user.
+- We will prepare admin user requirements and diagrams. Admin will be able to delete comments, delete courses and specific content of a course, and ban a user.
 - We have agreed on some conventions in order to have consistency between diagrams.
     - We will show list with List\<>. For example, list of strings will be shown with List\<String> and list of user ids will be shown with List\<User.user_id>
     - We will use snake case notation in classes' fields. \
@@ -73,7 +73,7 @@
 | Class diagram for `Chapter` | Salim Kemal Tirit | 06.04.2022 | --- |
 | Use case diagram for viewing the results of a poll | Burak Yılmaz | 06.04.2022 | (didn't create a new one) [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
 | Adding admin user to glossary and improving requirements |  | 06.04.2022 | --- |
-| Use case diagram for moderator user | Burak Yılmaz | 06.04.2022 | [#106](https://github.com/bounswe/bounswe2022group3/issues/106) |
+| Use case diagram for admin user | Burak Yılmaz | 06.04.2022 | [#106](https://github.com/bounswe/bounswe2022group3/issues/106) |
 | Adding comments to glossary and improving requirements | Ahmet Kudu | 06.04.2022 | [#110](https://github.com/bounswe/bounswe2022group3/issues/110) |
 | Use case diagram for making and editing a comment |  | 06.04.2022 | --- |
 | Adding logout requirements | --- | 06.04.2022 | --- |
