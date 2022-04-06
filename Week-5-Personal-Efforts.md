@@ -86,6 +86,14 @@
 |Designing class diagram for `Chapter` class [#111](https://github.com/bounswe/bounswe2022group3/issues/111) | 1 hour | Design, Review |
 |Documenting Meeting Notes Week #5 05.04.2022 [#115](https://github.com/bounswe/bounswe2022group3/issues/115) | 3 hours |  Documentation |
 
+
 ## Burak Yılmaz
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Team Meetings|9.5 hours|Communication, Design, Review|
+|Providing Lucid common document [#62](https://github.com/bounswe/bounswe2022group3/issues/62)|15 mins|Communication, design|
+|Creating User Case - Poll diagram [#66](https://github.com/bounswe/bounswe2022group3/issues/66)|1 hour|design, documentation|
+|Creating User Case - Admin User [#106](https://github.com/bounswe/bounswe2022group3/issues/106)|30 minutes|design|
+|Creating Use Case - Manage Polls [#66](https://github.com/bounswe/bounswe2022group3/issues/66)|1 hour|design|
+|Tracking weekly efforts [#90](https://github.com/bounswe/bounswe2022group3/issues/90)|15 mins|communication, review|
+|Writing own weekly effort|10 mins|documentation|
