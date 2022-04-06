@@ -13,6 +13,10 @@
 ## Bilal Aytekin
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending the weekly meetings | 9.5 hours | Communication, Design, Review|
+|Designing the [use case diagram for searching functionality](https://github.com/bounswe/bounswe2022group3/issues/81) | 1 hour | Design |
+|Designing the [class diagram for `SearchService` class](https://github.com/bounswe/bounswe2022group3/issues/82) | 1 hour | Design |
+|Designing a [sequence diagram for `SearchService` class](https://github.com/bounswe/bounswe2022group3/issues/105) | 1 hours | Design |
 
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
