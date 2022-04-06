@@ -6,6 +6,9 @@
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending 3 seperate group meetings|9.5 hours|Communication, Design, Review|
+|Designing class diagram for comments|2 hours|Design, Documentation|
+|Designing use case diagram for enrolling a course|30 mins|Design, Documentation|
 
 ## Bilal Aytekin
 |Task|Duration|Type of work|
