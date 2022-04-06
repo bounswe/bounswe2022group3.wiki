@@ -52,7 +52,7 @@
 |Issue [#107](https://github.com/bounswe/bounswe2022group3/issues/107) : Designing sequence diagram for `Register/Sign-up`| 1.5 hour |Design, Documentation| 
 |Issue [#104](https://github.com/bounswe/bounswe2022group3/issues/104) : Designing class diagram for `UserService` class |1 hour|Design, Documentation| 
 |Issue [#100](https://github.com/bounswe/bounswe2022group3/issues/100) : Designing class diagram for `User` class |2 hours|Design,Documentation|
-|Issue [#89](https://github.com/bounswe/bounswe2022group3/issues/89) : Designing use case diagram for `Create Profile`|0.5 hour|Design, Documentation|  
+|Issue [#89](https://github.com/bounswe/bounswe2022group3/issues/89) : Designing use case diagram for `Create Profile`|1 hour|Design, Documentation|  
 |Issue [#79](https://github.com/bounswe/bounswe2022group3/issues/79) : Designing use case diagram for `Register`|1 hour|Design, Documentation|  
 |Issue [#65](https://github.com/bounswe/bounswe2022group3/issues/65) : Documenting Meeting Notes Week #5 01.04.2022 |1 hour|Documentation|  
 |Wrote my weekly personal effort|15 min|Documentation|
