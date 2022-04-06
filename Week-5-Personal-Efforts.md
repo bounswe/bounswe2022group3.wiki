@@ -94,6 +94,5 @@
 |Providing Lucid common document [#62](https://github.com/bounswe/bounswe2022group3/issues/62)|15 mins|Communication, design|
 |Creating User Case - Poll diagram [#66](https://github.com/bounswe/bounswe2022group3/issues/66)|1 hour|design, documentation|
 |Creating User Case - Admin User [#106](https://github.com/bounswe/bounswe2022group3/issues/106)|30 minutes|design|
-|Creating Use Case - Manage Polls [#66](https://github.com/bounswe/bounswe2022group3/issues/66)|1 hour|design|
 |Tracking weekly efforts [#90](https://github.com/bounswe/bounswe2022group3/issues/90)|15 mins|communication, review|
 |Writing own weekly effort|10 mins|documentation|
