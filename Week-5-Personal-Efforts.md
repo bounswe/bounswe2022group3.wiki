@@ -21,6 +21,12 @@
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending weekly meetings | 9.5 hours | Communication, Design, Review |
+|Reviewing user requirements [#63](https://github.com/bounswe/bounswe2022group3/issues/63) | 1 hour | Review |
+|Revising Privacy requirements [#64](https://github.com/bounswe/bounswe2022group3/issues/64) | 1 hour | Review |
+|Designing use case diagram for Events [#68](https://github.com/bounswe/bounswe2022group3/issues/68) | 1 hour | Design |
+|Designing class diagram for `Event` class [#69](https://github.com/bounswe/bounswe2022group3/issues/69) | 1 hour | Design |
+|Designing sequence diagram for Creating an Event [#109](https://github.com/bounswe/bounswe2022group3/issues/109) | 1.5 hours | Design |
 
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
