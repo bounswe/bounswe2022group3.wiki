@@ -68,7 +68,7 @@
 | Resolving the Feedback/Ratings  | Mertcan Özkan | 05.04.2022 |  [#96](https://github.com/bounswe/bounswe2022group3/issues/96)|
 | Adding corresponding requirements to use case issues | Everyone | 06.04.2022 | [#108](https://github.com/bounswe/bounswe2022group3/issues/108) |
 | Class diagram for Feedback | Muhammet Şen | 06.04.2022 | [#113](https://github.com/bounswe/bounswe2022group3/issues/113)|
-| Use case diagram for Feedback | Şule Erkul | 06.04.2022 | --- |
+| Use case diagram for Feedback | Şule Erkul | 06.04.2022 | (didn't create a new one) [#71](https://github.com/bounswe/bounswe2022group3/issues/71) |
 | Adding `Chapter` to both glossary and requirements |Şule Erkul| 06.04.2022 | --- |
 | Class diagram for `Chapter` | Salim Kemal Tirit | 06.04.2022 | [#111](https://github.com/bounswe/bounswe2022group3/issues/111) |
 | Use case diagram for viewing the results of a poll | Burak Yılmaz | 06.04.2022 | (didn't create a new one) [#66](https://github.com/bounswe/bounswe2022group3/issues/66) |
