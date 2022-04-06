@@ -136,7 +136,7 @@
 <details>
   <summary><b>2.3. Note Taking</b></summary>
 
-* 2.3.1. The system shall provide learners the ability to create a note taking page.
+* 2.3.1. The system shall provide learners the ability to create a note.
 * 2.3.2. The system shall provide learners the ability to save notes in their profile page.
 * 2.3.3. The system shall show the saved notes of the learner in their profile page.
 	* 2.3.3.1. The system should provide learners the option to sort notes according to date or popularity.
