@@ -25,12 +25,14 @@
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
 | --- | --- | --- |
-|Attended team meetings| ? | Communication |
-|Issue [#71](https://github.com/bounswe/bounswe2022group3/issues/71) : Prepared a use case diagram for `View Course Content` functionality | 1 hour |Design, Documentation| 
+|Attended team meetings on 01.04, 04.04, 05.04| 9.5 hours | Communication |
+|Issue [#71](https://github.com/bounswe/bounswe2022group3/issues/71) : Prepared a use case diagram for `View Course Content` functionality | 1.5 hour |Design, Documentation| 
 |Issue [#72](https://github.com/bounswe/bounswe2022group3/issues/72) : Prepared a class diagram for `Achievement` class |2 hours|Design, Documentation| 
-|Issue [#73](https://github.com/bounswe/bounswe2022group3/issues/73) : Revised the Requirements |? hours|Review, Documentation|  
+|Issue [#97](https://github.com/bounswe/bounswe2022group3/issues/97) : Discussed about overlapping features of some classes |1.5 hours|Review, Design|
+|Issue [#99](https://github.com/bounswe/bounswe2022group3/issues/99) : Prepared a class diagram for `Badge` class |1 hour|Design, Documentation|  
+|Issue [#114](https://github.com/bounswe/bounswe2022group3/issues/114) : Prepared a class diagram for `Course Content` class |1 hour|Design, Documentation|  
 |Wrote my weekly personal effort|15 min|Documentation|
-|Review other teammember's work| +30 min | Review |
+|Reviewed other team members' work | +30 min | Review |
 
 ## Kadir Ersoy
 |Task|Duration|Type of work|
