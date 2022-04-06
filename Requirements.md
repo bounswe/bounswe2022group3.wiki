@@ -70,7 +70,7 @@
     * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
     * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
          * 1.3.8.2.1. If the event is private, lecturer has to provide list of learners who can attend the event. These users shall be notified.
-    * 1.3.8.3. The lecturer has the right to edit details (date/time, title, description, location, quota, list of attendees) of the event.
+    * 1.3.8.3. The lecturer has the right to edit details (date/time, title, description, location, quota, list of attendees, fee) of the event.
     * 1.3.8.4. The lecturer has the right to cancel the event.
 * 1.3.9. Users shall be able to delete their accounts.
 * 1.3.10. Users shall be able to change their password by visiting the settings on the profile page.
