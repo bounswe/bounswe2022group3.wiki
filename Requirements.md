@@ -74,6 +74,7 @@
     * 1.3.8.4. The lecturer has the right to cancel the event.
 * 1.3.9. Users shall be able to delete their accounts.
 * 1.3.10. Users shall be able to change their password by visiting the settings on the profile page.
+* 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
 </details>
 
 <details>
