@@ -42,8 +42,9 @@
 - After the discussions above we started connecting the class diagrams. We decided to proceed systematically starting with `User` and as we connected new classes we reviewed that class and also the issue about that class.
 - Communication between classes and their relations are resolved.
 - `Private` and `Public` are moved to the `Personal Information` class.
-- We talked about the parameters of the functions in every class. They need to be in the format of function(<argument name>:<argument type>) -> <return value> as stated in the previous meeting notes. Some of them were wrong we quickly fixed them. 
-
+- We talked about the parameters of the functions in every class. They need to be in the format of function(\<argument name\>:\<argument type\>) -\> \<return value\> as stated in the previous meeting notes. Some of them were wrong we quickly fixed them. 
+- We discussed if there needs to be a `Following Request` when a user wants to follow another user. We decided to postpone this topic to another meeting.
+- 
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
