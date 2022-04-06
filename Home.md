@@ -35,4 +35,5 @@ Weekly meetings are held at PS hours on Wednesdays and at 20:00 on Fridays.
 * [Week 4 - 25.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%235-25.03.2022)
 * [Week 5 - 30.03.2022 - Customer Meeting](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-30.03.2022---Customer-Meeting)
 * [Week 5 - 01.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-01.04.2022)
+* [Week 5 - 01.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%237-04.04.2022)
 * [Week 5 - 05.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%238-05.04.2022)
