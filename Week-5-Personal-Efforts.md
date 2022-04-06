@@ -47,6 +47,7 @@
 |Reviewing user requirements [#63](https://github.com/bounswe/bounswe2022group3/issues/63) with @Brunettow | 2 hours | Review |
 |Designing use case diagram for managing notes [#78](https://github.com/bounswe/bounswe2022group3/issues/78) | 1 hour | Design |
 |Designing class diagram for `Note` class [#84](https://github.com/bounswe/bounswe2022group3/issues/84) | 1 hour | Design |
+|Designing class diagram for `Feedback` class [#113](https://github.com/bounswe/bounswe2022group3/issues/113) | 45 mins | Design |
 |Designing class diagram for `Enrollment` class [#88](https://github.com/bounswe/bounswe2022group3/issues/88) | 2 hours | Design |
 |Designing class diagram for `UserService` class [#104](https://github.com/bounswe/bounswe2022group3/issues/104) | 1 hours | Design |
 |Making subsections collapsable in requirements [#76](https://github.com/bounswe/bounswe2022group3/issues/76) | 30 mins | Documentation |
