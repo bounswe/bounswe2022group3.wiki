@@ -40,6 +40,15 @@
 ## Muhammet Şen
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending weekly meetings | 9.5 hours | Communication, Design, Review|
+|Reviewing user requirements [#63](https://github.com/bounswe/bounswe2022group3/issues/63) with @Brunettow | 2 hours | Review |
+|Designing use case diagram for managing notes [#78](https://github.com/bounswe/bounswe2022group3/issues/78) | 1 hour | Design |
+|Designing class diagram for `Note` class [#84](https://github.com/bounswe/bounswe2022group3/issues/84) | 1 hour | Design |
+|Designing class diagram for `Enrollment` class [#88](https://github.com/bounswe/bounswe2022group3/issues/88) | 2 hours | Design |
+|Designing class diagram for `UserService` class [#104](https://github.com/bounswe/bounswe2022group3/issues/104) | 1 hours | Design |
+|Making subsections collapsable in requirements [#76](https://github.com/bounswe/bounswe2022group3/issues/76) | 30 mins | Documentation |
+|Documenting Meeting Notes Week #5 04.04.2022 [#98](https://github.com/bounswe/bounswe2022group3/issues/98) | 3 hours |  Documentation |
+| Discussion with @hsuleerkul about overlap of Enrollment and Achievements classes [#97](https://github.com/bounswe/bounswe2022group3/issues/97) | 1 hours | Design |
 
 ## Bengisu Takkin
 |Task|Duration|Type of work|
