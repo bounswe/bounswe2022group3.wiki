@@ -2,6 +2,11 @@
 ## Arif Akbaba
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending the weekly meetings | 9.5 hours | Communication, Design, Review|
+|Designing the use case diagram for `create course` functionality [#83](https://github.com/bounswe/bounswe2022group3/issues/83) | 1 hour | Design |
+|Designing the class diagram for `Course` class [#86](https://github.com/bounswe/bounswe2022group3/issues/86) | 1.5 hour | Design |
+|Wrote my weekly personal effort|10 min|Documentation|
+|Reviewed other team members' work|30 min| Review|
 
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
