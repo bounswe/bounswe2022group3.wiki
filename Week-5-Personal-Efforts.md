@@ -89,6 +89,12 @@
 ## Bengisu Takkin
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending weekly meetings | 9.5 hours | Communication, Design, Review|
+|Reviewing user requirements [#63](https://github.com/bounswe/bounswe2022group3/issues/63) with @muhammetssen | 2 hours | Review |
+|Changing the requirements according to the discussions on group meetings and comments on issue [#63](https://github.com/bounswe/bounswe2022group3/issues/63) with @muhammetssen and @salimtirit | 2 hours | Documentation |
+|Designing use case diagram for create content & changing the design according to the discussions [#75](https://github.com/bounswe/bounswe2022group3/issues/75) | 2 hours | Design |
+|Designing class diagram for `EmailService` class [#77](https://github.com/bounswe/bounswe2022group3/issues/77) | 1 hour | Design |
+
 
 ## Salim Kemal Tirit
 |Task|Duration|Type of work|
