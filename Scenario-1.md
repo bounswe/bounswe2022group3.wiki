@@ -17,11 +17,13 @@ Yone is a 56 year old film critic, passionate about movies, loves talking and wr
 - After the results of the poll, he sets up the event on the website (according to these [criterias](https://github.com/bounswe/bounswe2022group3/issues/25)), announcing it to every student. 
 - Event will be at a small cinema. Yone sets up one of the theaters reserved for this event, thus attendance will be allowed only to the enrolled students and it will have a small entrance fee. Attendance capacity is set to the number of current enrolled students.
 ## Acceptance Criteria
-- 1.2.8 Learners shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
-- 1.3.3 Lecturers shall be able to organize and schedule meetings.
-- 1.3.3.1 If there are not enough participation event should be cancelled.
-- 1.3.4 Lecturers shall be able to create a poll, allowed to be filled by the students enrolled in their course.
 
+- 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
+- 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter.
+  - 1.3.8.2.1. If the event is private, lecturer has to provide list of learners who can attend the event. These users shall be notified.
+- 1.3.8.3. The lecturer has the right to edit details (date/time, title, description, location, quota, list of attendees, fee) of the event.
+- 1.3.8.4. The lecturer has the right to cancel the event.
+- 1.3.11 Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
 ***
 
 # Mockup
