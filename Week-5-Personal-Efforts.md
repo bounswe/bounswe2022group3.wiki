@@ -67,6 +67,12 @@
 ## Salim Kemal Tirit
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending weekly meetings | 9.5 hours | Communication, Design, Review|
+|Reviewing user requirements [#63](https://github.com/bounswe/bounswe2022group3/issues/63) with @Brunettow and @muhammetssen | 2 hours | Review |
+|Designing use case diagram for  `Login / Sign in` [#91](https://github.com/bounswe/bounswe2022group3/issues/91) | 1 hour | Design |
+|Designing class diagram for `AuthorizationService` class [#94](https://github.com/bounswe/bounswe2022group3/issues/94) and reviewing it with @muhammetssen | 2 hours | Design, Review |
+|Designing class diagram for `Chapter` class [#111](https://github.com/bounswe/bounswe2022group3/issues/111) | 1 hour | Design, Review |
+|Documenting Meeting Notes Week #5 05.04.2022 [#115](https://github.com/bounswe/bounswe2022group3/issues/115) | 3 hours |  Documentation |
 
 ## Burak Yılmaz
 |Task|Duration|Type of work|
