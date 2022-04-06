@@ -45,6 +45,12 @@
 ## Mertcan Özkan
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending weekly meetings | 9.5 hours | Communication, Design, Review|
+|Tracking the feedback issue and resolving it [#96](https://github.com/bounswe/bounswe2022group3/issues/96) | 30 mins | Documentation|
+|Designing use case diagram for 'View profile Edit Profile' [#80](https://github.com/bounswe/bounswe2022group3/issues/80)| 2 hour | Design |
+|Designing class diagram for 'Personal Information' class [#92](https://github.com/bounswe/bounswe2022group3/issues/92) | 2 hour | Design |
+| Discussion with @ersoykadir  about merging use cases 'Create Profile' and View profile Edit Profile [#80](https://github.com/bounswe/bounswe2022group3/issues/80)- [#89](https://github.com/bounswe/bounswe2022group3/issues/89) | 1 hours | Design |
+|Reviewed other team members' work | +30 min | Review |
 
 ## Muhammet Şen
 |Task|Duration|Type of work|
