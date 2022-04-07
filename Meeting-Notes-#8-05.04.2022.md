@@ -59,7 +59,10 @@
 - There will be a function that is going to track the progress of the user in the `Enrollment` class.
 - `CourseContent` class got connected to `Chapter` class. They will be stored in a list.
 - `Badge` class got connected to `User`, `Chapter`, and `Course` classes.
--  
+- After the user finishes a chapter badge information will be checked and for every 
+- In our slack group (different than the one with the teacher) under the questions channel our questions that are going to be asked to the customer are gathered.
+- Other classes are reviewed and their related issues are connected.
+
 
 # Action Items
 |Action|Assignee|Deadline|Issue|
