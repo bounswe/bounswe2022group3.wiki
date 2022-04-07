@@ -44,7 +44,23 @@
 - `Private` and `Public` are moved to the `Personal Information` class.
 - We talked about the parameters of the functions in every class. They need to be in the format of function(\<argument name\>:\<argument type\>) -\> \<return value\> as stated in the previous meeting notes. Some of them were wrong we quickly fixed them. 
 - We discussed if there needs to be a `Following Request` when a user wants to follow another user. We decided to postpone this topic to another meeting.
-- 
+- We decided to add a field indicating that the user confirmed his/her email.
+- `Personal Information` class got connected to the `User` class. Then the [related issue #92](https://github.com/bounswe/bounswe2022group3/issues/92) was reviewed. The connection was done as one to one.
+- We decided the knowledge field in the `Personal Information` class will be a list of strings and it will also show the interests of the user.
+- Personal rating was defined as an integer we decided that it needs to be stored as a double. 
+- We discussed if the functions defined as void actually need to return a boolean. From now on most of the void functions will return a boolean value indicating the success of the operation.
+- We decided that classes need a constructor and if there is a function doing the job of the constructor it needs to be in the format of a constructor.
+- `User` and `Enrollment` classes got connected. The connection was done as one to many. [Related issue](https://github.com/bounswe/bounswe2022group3/issues/88) got reviewed. 
+- `Course` and `Enrollment` classes got connected. [Related issue](https://github.com/bounswe/bounswe2022group3/issues/86) got reviewed.
+- In the course class there was an `Enrolled Users` list it is changed to the `Enrollments` list. There was also a `Participants` field it is deleted.
+- `Chapter` class and [related issue](https://github.com/bounswe/bounswe2022group3/issues/111) reviewed.
+- `Chapter` and `Enrollment` classes got connected since the badges will be stored in the `Enrollment` class.
+- `User` and `Course` classes are connected directly because if the user is the lecturer of the class s/he needs to have direct access to the content of the course.
+- There will be a function that is going to track the progress of the user in the `Enrollment` class.
+- `CourseContent` class got connected to `Chapter` class. They will be stored in a list.
+- `Badge` class got connected to `User`, `Chapter`, and `Course` classes.
+-  
+
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
