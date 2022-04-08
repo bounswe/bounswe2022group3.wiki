@@ -1,3 +1,15 @@
+## Ahmet Kudu
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attended team meetings on [01.04](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-01.04.2022), [04.04](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%237-04.04.2022), [05.04](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%238-05.04.2022), team reviews for use case and class diagrams| 9.5 hours | Communication |
+|Issue [#70](https://github.com/bounswe/bounswe2022group3/issues/70) : Creating a Issue Template | 1.5 hour |Design, Documentation| 
+|Issue [#74](https://github.com/bounswe/bounswe2022group3/issues/74) : Creating an admin modulation for the requirements|30 min |Design, Documentation| 
+|Issue [#110](https://github.com/bounswe/bounswe2022group3/issues/110) : Adding comments to glossary and improving requirements | 30 min |Design, Documentation|  
+|Issue [#93](https://github.com/bounswe/bounswe2022group3/issues/93) : Designing use case diagram for `Discussion` and `Comment`|2 hour | Design, Documentation|
+|Issue [#95](https://github.com/bounswe/bounswe2022group3/issues/95) : Designing class diagram for `Discussion` class |2 hours | Design , Documentation|
+|Issue [#102](https://github.com/bounswe/bounswe2022group3/issues/102) : Designing sequence diagram for `Discussion` |3 hour | Documentation|  
+|Wrote my weekly personal effort|30 min|Documentation|
+|Reviewed other use case diagrams | +30 min | Review |
 
 ## Arif Akbaba
 |Task|Duration|Type of work|
@@ -57,10 +69,6 @@
 |Issue [#65](https://github.com/bounswe/bounswe2022group3/issues/65) : Documenting Meeting Notes Week #5 01.04.2022 |1 hour|Documentation|  
 |Wrote my weekly personal effort|15 min|Documentation|
 |Reviewed other use case diagrams | +30 min | Review |
-
-## Ahmet Kudu
-|Task|Duration|Type of work|
-| --- | --- | --- |
 
 ## Mertcan Özkan
 |Task|Duration|Type of work|
