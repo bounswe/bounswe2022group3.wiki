@@ -67,11 +67,11 @@
 # Action Items
 |Action|Assignee|Deadline|Issues|
 | --- | --- | --- | ---- | 
-| Designing The Sequence Diagrams | Each member will do the one with their related use cases. | 08.04.2022 | --- |
+| Designing The Sequence Diagrams | Each member will do the one with their related use cases. | 08.04.2022 | [#73](https://github.com/bounswe/bounswe2022group3/issues/73) |
 | Adding diagrams to the wiki page and to the side bar. | Kadir Ersoy | 08.04.2022| --- |
-| Doing a grammar check over the `Requirements`, doing a glossary update including the definition of banning. | Şule Erkul | 08.04.2022 | --- |
+| Doing a grammar check over the `Requirements`, doing a glossary update including the definition of banning. | Şule Erkul | 08.04.2022 |  |
 | Writing the requirements of feedback and rating mechanisms. | Mertcan Özkan | 08.04.2022 | --- | 
 | Designing `Feedback` class' class diagram. | Muhammet Şen | 08.04.2022| [#113](https://github.com/bounswe/bounswe2022group3/issues/113)  |
-| Adding `Giving Feedback` to `Attend Course` part in use case diagram. | Şule Erkul | 08.04.2022 | --- | 
-| Designing `CourseContent` class' class diagram. | Şule Erkul | 08.04.2022 | --- | 
+| Adding `Giving Feedback` to `Attend Course` part in use case diagram. | Şule Erkul | 08.04.2022 | [#71](https://github.com/bounswe/bounswe2022group3/issues/71) | 
+| Designing `CourseContent` class' class diagram. | Şule Erkul | 08.04.2022 |[#114](https://github.com/bounswe/bounswe2022group3/issues/114)| 
 | Rearranging the discussion part in use case diagram | Ahmet Kudu | 08.04.2022 | --- |
