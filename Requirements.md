@@ -2,31 +2,40 @@
 - **Account Activation**: Confirmation of an account registration.
 - **Achievements**: A record of completed sections and/or courses of a user.
 - **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, enrolling in a course, etc.).
+- **Admin User:** The type of user, who is responsible for the moderation of the system.
 - **Annotation**: Content referring to some other resource.
+- **Badge:** The thing users gain when they complete some chapters of courses, or achieve the basic system milestones.
+- **Banning a user:** Taking away a user's access to the platform.
 - **Bio**: “About me” section of a user.
-- **Comment**: A text that typed down by users when they reply, mention or thread messages. 
+- **Chapter:** A part of a course that consists of course contents, if a user completes a chapter, that has a badge  they will receive a badge
+- **Comment**: A text that typed down by users when they reply, mention or thread messages.
 - **Communication channel**: A platform users can use to get in touch.
 - **Course**: Structured educational content that is uploaded by lecturers.
+- **Course Content:** A part of a course that consists of a part of the course material. It can be only text or supported with audovisial media.
+- **Discussion:** A forum-like post inside courses that is used to ask questions, exchange information.
 - **Event**: Planned organisation in which the attendees are users of this platform.
+- **Feedback:** A text consisting of thoughts of enrolled learners’ of a course  about that course.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Interests**: A user’s preferred topics, and courses.
-- **Interface**: The graphical platform provided by this application to supply users with ease of use. 
+- **Interface**: The graphical platform provided by this application to supply users with ease of use.
 - **Knowledge**: A user’s previous experience consisting of given courses if the user is a lecturer and completed courses if the user is learner.
 - **Learner**: The type of user that is enrolled in a course.
-- **Lecturer**: Users that can create courses, have admin privileges on the courses they created, such as; uploading content, creating events, creating polls. 
+- **Lecturer**: Users that can create courses, have admin privileges on the courses they created, such as; uploading content, creating events, creating polls.
 - **Note Taking**: The act of recording information.
-- **Meeting**: An assembly of users, created by users. 
+- **Meeting**: An assembly of users, created by users.
 - **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
 - **Popularity**: A degree of positive and negative opinions on a lecturer, a course, or other content in the application.
 - **Prerequisite Course**: A course that is required to take another course.
 - **Profile Page**: A page of a user giving information about that user.
 - **Public Profile**: A profile page that every user of the application can view.
 - **Private Profile**: A profile page that is only visible to that user's followers.
+- **Rating:**  A point from 1 to 5, of a course or a user that has created courses.
 - **Recommendation**: The component of the application that can provide suggestions according to a user's past activities, interests, and followings.
 - **Reputation**: Degree of a lecturer’s past achievements, experience and influence on others.
 - **Users**: People who are registered to the application and using it.
 - **Semantic resources**: Resources that have correlation between their meaning.
 - **Tag**: Identification labels of topics, and courses.
+- **Topic:** A label that describes which category a course belongs to. 
 
 # Functional Requirements
 ## User Requirements
@@ -65,7 +74,7 @@
 * 1.3.4. Users shall be able to use the note taking features (described in 2.3.)
 * 1.3.5. Users shall be able to use the search engine (described in 2.5.)
 * 1.3.6. Users shall be able to use the annotation features (described in 2.6.)
-* 1.3.7. Users shall enroll to any course s/he wants to.
+* 1.3.7. Users shall enroll to any course they want to.
 * 1.3.8. Users shall be able to open a course in any subject, they don’t need to prove any document regarding their experience on the topic. The user becomes the lecturer of the course s/he opened.
     * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
     * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
@@ -91,12 +100,12 @@
 * 2.1.1. System shall keep a profile page for every user registered that can also be edited by the user.
 * 2.1.2. The profile page shall have the following sections:
 	* 2.1.2.1. Bio
-		* 2.1.2.1.1. System shall keep an bio section in the profile page written by the user.
+		* 2.1.2.1.1. System shall keep a bio section in the profile page written by the user.
 	* 2.1.2.2. Achievements
 		* 2.1.2.2.1. System shall keep an achievement section for each user.
 		* 2.1.2.2.2. System shall keep a predefined list of badges that can be earned by user.
 		* 2.1.2.2.3. Users will gain a badge when one the following occurs: learner completes a course, learner completes one section of the course, lecturer opens a new course, lecturer receives a review point that is greater than 4. (see 2.1.2.7.2.)
-		* 2.1.2.2.4. The system shall allow the course lecturer to add more badges to the badge list.
+		* 2.1.2.2.4. The system shall allow a lecturer to add more badges to the badge list of the course they created.
 		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
 		* 2.1.2.3.1. System shall keep an interests’ section in the profile page.
@@ -105,33 +114,32 @@
 			* 2.1.2.3.2.2. Interests page shall be created based on the selection of user from this list.
 	* 2.1.2.4. Activities
 		* 2.1.2.4.1. System shall keep an activities section for each user .
-		* 2.1.2.4.2. Activities page shall be visible by the other users that follow the owner of the profile page.
+		* 2.1.2.4.2. Activities page shall be visible to the users that follow the owner of the profile page.
 		* 2.1.2.4.3. System shall update the activities page when at least one of the following happens: learner joins a meeting,  learner completes a course or a section of it, learner enrolls in a new course, learner drops a course, learner attends a quiz.
 		* 2.1.2.4.4. System shall update the activities page when at least one of the following happens if user is also a lecturer in a course: lecturer arranges a meeting or joins one, lecturer opens a new course, lecturer closes a course, lecturer opens a quiz for one course.
 	* 2.1.2.5. Monitoring
 		* 2.1.2.5.1. System shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course, how many quizes the learner have attended so far for each course.
 		* 2.1.2.5.2. System shall keep a monitoring page section for every course that the learner takes.
 		* 2.1.2.5.3. If learner drops a course, its monitoring record shall be erased.
-		* 2.1.2.5.4. If user is also a lecturer, following statistics shall be kept by the system about each course that user gives: how many learners have enrolled the course, how many learners have finished the course, how many learners have dropped the course, how many learners have attended which quizes of a course.
+		* 2.1.2.5.4. If user is also a lecturer, following statistics shall be kept by the system about each course that user gives: how many users have enrolled the course, how many users have completed the course, how many users have dropped the course, how many users have attended which quizes of a course.
 	* 2.1.2.6. Knowledge
 		* 2.1.2.6.1. The system shall keep a knowledge page about the user that is written by user.
-	* 2.1.2.7. Feedback Section
-		* 2.1.2.7.1. System shall keep a feedback section for each lecturer.
-		* 2.1.2.7.2. Feedback section shall contain a review point between one to five for each course a lecturer gives.
-			* 2.1.2.7.2.1. The review point shall be the avarage of reviews given by the learners taking the course of the lecturer.
+	* 2.1.2.7. Rating
+		* 2.1.2.7.1. System shall keep a rating point between one to five for each user that is a lecturer.
+			* 2.1.2.7.2.1. The rating point shall be the average of the ratings of the courses that user gives.
 * 2.1.3. Following
 	* 2.1.3.1. System shall keep record of the user profiles that are followed by the user.
-	* 2.1.3.2. System shall allow the user to see the following features of a profile: achievements, monitoring, feeback section, interests, knowledge, bio, activities.
+	* 2.1.3.2. System shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio, activities.
 
 * 2.1.4. Privacy
-    * 2.1.4.1. Users shall be able to change privacy settings. User can have a public or private profile.
+    * 2.1.4.1. Users shall be able to change privacy settings. User can have a public or private profile. (described in 3.3.6.)
 </details>
 
 <details>
   <summary><b>2.2. Communication Channel</b></summary>
 
 * 2.2.1. System shall provide an interface such that users can ask and answer questions.
-* 2.2.2. System shall provide a discussion section for any type of user.
+* 2.2.2. System shall provide a discussion section for any type of user inside a course.
 	* 2.2.2.1. System should support replying, mentioning and threaded messages to create a comment.
 * 2.2.3. System should support sharing resources and files.
 </details>
@@ -156,7 +164,7 @@
 * 2.4.1. The system shall provide a list of recommended courses to learners.
 	* 2.4.1.1  The system shall provide learners the option to mark courses in the recommendations list as "not interested".
 * 2.4.2. The system shall rank courses that are similar to recently completed courses of the learner, courses that have the learner's previously completed courses as prequisites and courses that are related to the learner's area of interests higher in the recommendations list.
-* 2.4.3. The system shall rank the courses of the teachers with high reputation and courses of the learner's previous teachers higher in the recommendations list.
+* 2.4.3. The system shall rank the courses of the lecturers with high reputation and courses of the learner's previous teachers higher in the recommendations list.
 </details>
 
 <details>
@@ -165,10 +173,10 @@
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
 * 2.5.2. Courses shall be searched by entering keywords.
 * 2.5.3. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
-	* 2.5.3.1. The courses that are similar to the user's previous courses should be ranked higher than normal.
-	* 2.5.3.2. The courses that are about a topic in which the user has shown interest should be ranked higher than normal.
-	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than normal.
-* 2.5.4. Communication channel for questions or discussions shall be searched by entering keywords. Those results shall be ranked according to date.
+	* 2.5.3.1. The courses that are similar to the user's previous courses should be ranked higher than other courses.
+	* 2.5.3.2. The courses that are about a topic in which the user has shown interest should be ranked higher than other courses.
+	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than other courses.
+* 2.5.4. Communication channel for discussions shall be searched by entering keywords. Those results shall be ranked according to date.
 * 2.5.5. The notes belonging to and shared with the user shall be searchable.
 * 2.5.6. It shall be possible to sort the results from newest to oldest or oldest to newest.
 * 2.5.7. The system shall provide filtering on the results.
