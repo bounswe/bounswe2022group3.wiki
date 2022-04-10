@@ -18,6 +18,7 @@
 
 # Agenda:
 - Reviewing the first drafts of sequence diagrams.
+- Going over Use Case Diagrams and Class Diagrams.
 
 
 # Discussion Notes
@@ -44,6 +45,7 @@
   - We decided to remove `AuthorizationService` class.
   - We decided to add `isBanned` field into the User class.
   - The relation between `SearchService` and other classes should be drawn.
+  - The `UserService` class and `EmailService` class has some overlaps and they are unclear. We decided that Kadir, Bengisu and Muhammed should prepare a solution to that problem, and we will go over their solution next time. 
 
 - **Sequence Diagrams**
 
@@ -96,3 +98,10 @@
 # Action Items
 |Action|Assignee|Deadline|Issues|
 | --- | --- | --- | ---- | 
+| Adding corresponding requirements to the use case diagram issues | Burak Yılmaz (tracker) | 13.04.2022 @17.00 | ---- | 
+| Reviewing class diagram relations and correcting them | Kadir Ersoy | 11.04.2022 @20.00 | ---- | 
+| Correcting class diagram according to the decided conventions | Mertcan Özkan (tracker) | 11.04.2022 @20.00 | ---- | 
+| Correcting the use of `extends` and `includes` arrows in the use case diagram | Bengisu Takkin | 11.04.2022 @20.00 | ---- | 
+| Changing the place of `createEvent` method | Nurlan Dadashov | 11.04.2022 @20.00 | ---- | 
+| Adding Feedback section to the system requirements | Şule Erkul | 11.04.2022 @20.00 | ---- | 
+| Updating Knowledge section of the profile page requirements | Mertcan Özkan | 11.04.2022 @20.00 | ---- | 
