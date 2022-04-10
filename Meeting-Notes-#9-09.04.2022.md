@@ -99,7 +99,7 @@
 |Action|Assignee|Deadline|Issues|
 | --- | --- | --- | ---- | 
 | Adding corresponding requirements to the use case diagram issues | Burak Yılmaz (tracker) | 13.04.2022 @17.00 | [#108](https://github.com/bounswe/bounswe2022group3/issues/108) | 
-| Reviewing class diagram relations and correcting them | Kadir Ersoy | 11.04.2022 @20.00 | ---- | 
+| Reviewing class diagram relations and correcting them | Kadir Ersoy | 11.04.2022 @20.00 | [#126](https://github.com/bounswe/bounswe2022group3/issues/126) | 
 | Correcting class diagram according to the decided conventions | Mertcan Özkan (tracker) | 11.04.2022 @20.00 | ---- | 
 | Correcting the use of `extends` and `includes` arrows in the use case diagram | Bengisu Takkin | 11.04.2022 @20.00 | [#121](https://github.com/bounswe/bounswe2022group3/issues/121) | 
 | Changing the place of `createEvent` method | Nurlan Dadashov | 11.04.2022 @20.00 | ---- | 
