@@ -26,13 +26,19 @@ Jack is an electrical engineering student in University of Michigan.  He is inte
 - Jack goes to the URL, downloads and installs the correct version of the IDE.
 - After testing for a minute, he thanks to classmate and closes the discussion.
 
-
 ## Acceptance Criteria
-- 1.2.5. Learners shall be able to use communication tools for asking
+- 1.3.3. Users shall be able to use the communication channel (described in 2.2.)
+   - 1.3.3.1. Users shall be able to open a discussion post to ask questions.
+   - 1.3.3.2. Users shall be able to make a comment to an existing question.
+- 1.3.6. Users shall be able to use the annotation features (described in 2.6.)
 - 2.2.1. System shall provide an interface such that users can ask and answer questions.
-- 2.2.2. System shall provide a discussion section for any type of user.
-- 2.2.2.1. System should support replying, mentioning and threaded messages.
-- 2.2.3. System should support sharing resources and files
+- 2.2.2. System shall provide a discussion section for any type of user inside a course.
+   - 2.2.2.1. System should support replying, mentioning and threaded messages to create a comment.
+- 2.2.3. System should support sharing resources and files.
+- 2.6.1. System shall support annotating with text, images and URI.
+  - 2.6.1.1. System shall support external links in the case that users provide URI.
+- 2.6.2. System shall support links that relate to semantic resources about the resource.
+- 2.6.3 System shall provide a mechanism such that annotation can be applied to any context.
 
 # Mockup
 
