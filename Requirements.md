@@ -84,6 +84,7 @@
 * 1.3.9. Users shall be able to delete their accounts.
 * 1.3.10. Users shall be able to change their password by visiting the settings on the profile page.
 * 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
+* 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between 1-5 and an optional text explaining their thoughts, to the classes they have enrolled.
 </details>
 
 <details>
