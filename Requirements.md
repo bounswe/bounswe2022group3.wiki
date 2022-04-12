@@ -124,7 +124,10 @@
 		* 2.1.2.5.3. If learner drops a course, its monitoring record shall be erased.
 		* 2.1.2.5.4. If user is also a lecturer, following statistics shall be kept by the system about each course that user gives: how many users have enrolled the course, how many users have completed the course, how many users have dropped the course, how many users have attended which quizes of a course.
 	* 2.1.2.6. Knowledge
-		* 2.1.2.6.1. The system shall keep a knowledge page about the user that is written by user.
+		* 2.1.2.6.1. System shall keep an knowledge section in the profile page.
+		* 2.1.2.6.2. System shall keep a predifened list for the posssible knowledge a user may have.
+			* 2.1.2.6.2.1. System shall promote users to choose from this list to define their knowledge.
+			* 2.1.2.6.2.2. Knowledge page shall be created based on the selection of user from this list.
 	* 2.1.2.7. Rating
 		* 2.1.2.7.1. System shall keep a rating point between one to five for each user that is a lecturer.
 			* 2.1.2.7.2.1. The rating point shall be the average of the ratings of the courses that user gives.
