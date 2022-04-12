@@ -21,6 +21,13 @@
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended team meetings on 09.04, 10.04| 4 hours | Communication |
+|Issue [#122](https://github.com/bounswe/bounswe2022group3/issues/122) : Documented meeting notes of [Meeting #9](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%239-09.04.2022)| 2.5 hour |Design, Documentation| 
+|Issue [#73](https://github.com/bounswe/bounswe2022group3/issues/73) : Updated [Glossary](https://github.com/bounswe/bounswe2022group3/wiki/Requirements#glossary), corrected grammar mistakes and ambiguous expressions, added `Feedback` section |2.5 hours|Review, Documentation| 
+|Issue [#101](https://github.com/bounswe/bounswe2022group3/issues/101) : Prepared a sequence diagram for `Modifying Custom Badges` |1 hours|Design|
+|Issue [#103](https://github.com/bounswe/bounswe2022group3/issues/103) : Updated Acceptance Criteria part of [Scenario 2](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-2#acceptance-criteria) |10 mins|Documentation|  
+|Issue [#108](https://github.com/bounswe/bounswe2022group3/issues/108) : Updated my Use Case Diagram's [issue](https://github.com/bounswe/bounswe2022group3/issues/71)'s description, added corresponding requirements as explained in the issue [#108](https://github.com/bounswe/bounswe2022group3/issues/108)|10 mins|Documentation|
+|Wrote my weekly personal effort|15 min|Documentation|
 
 ## Kadir Ersoy
 |Task|Duration|Type of work|
