@@ -1,1 +1,21 @@
-Fill in this page
+
+## View Feedback Section - Hatice Şule Erkul
+![view feedbacks](https://user-images.githubusercontent.com/56507424/163275740-ae18e7ac-356c-4140-8667-4acbd65e2e9f.png)
+
+## Give Feedback to a Course - Hatice Şule Erkul
+![givefeedback](https://user-images.githubusercontent.com/56507424/163273158-64c6225e-3d0b-4da4-8ecc-82252fc371a5.PNG)
+
+## View Course Content - Hatice Şule Erkul
+![viewcontent](https://user-images.githubusercontent.com/56507424/163273190-e37820fb-c9f9-4403-8726-4c744dce828f.PNG)
+
+## Participate in a Poll - Hatice Şule Erkul
+![participate poll](https://user-images.githubusercontent.com/56507424/163273236-c9ba36dc-fda6-4e25-87f8-18781b310d63.PNG)
+
+## View Events - Hatice Şule Erkul
+![vieweventsn](https://user-images.githubusercontent.com/56507424/163273259-57d7a8eb-3609-4fe2-81ed-a6ed9d048e7f.PNG)
+
+## Register to an Event - Hatice Şule Erkul
+![eventsregister](https://user-images.githubusercontent.com/56507424/163273320-2f015170-a3f2-450f-afef-8d631886416f.PNG)
+
+## Modify a Badge - Hatice Şule Erkul
+![modifybadge](https://user-images.githubusercontent.com/56507424/163275562-9903c9e7-3a36-40f6-98f4-744444b45cf7.png)
