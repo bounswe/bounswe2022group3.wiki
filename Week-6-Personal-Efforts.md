@@ -16,6 +16,10 @@
 ## Bilal Aytekin
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending the weekly meetings on April 9 and 10|4 hours|Communication|
+|Revising the [``SearchService`` class diagram](https://github.com/bounswe/bounswe2022group3/issues/82)|30 mins|Design|
+|Revising the [sequence diagram of searching](https://github.com/bounswe/bounswe2022group3/issues/105)|30 mins|Design|
+|Reviewing other sequence diagrams|1 hour|Review|
 
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
