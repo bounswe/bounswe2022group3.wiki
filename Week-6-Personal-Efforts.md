@@ -17,6 +17,11 @@
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended team meetings on 09.04, 10.04| 4 hours | Communication |
+|Revised sequence diagram for "Create Event" | 1 hour | Design | 
+|Revised use case and class diagrams for Events | 1 hour | Design |
+|Reviewed other team members work | 1 hour | Review |
+| Updated Event requirements | 20 mins | Documentation |
 
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
