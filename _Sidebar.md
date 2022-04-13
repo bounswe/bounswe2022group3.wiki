@@ -5,7 +5,7 @@
 * Diagrams
   * [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Use-Case-Diagrams)
   * [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Class-Diagrams)
-  * Sequence Diagrams
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Sequence-Diagrams)
 ## Team Members
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
 * [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
