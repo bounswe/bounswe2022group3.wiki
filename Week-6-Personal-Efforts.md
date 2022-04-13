@@ -9,6 +9,9 @@
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended the weekly meetings|4 hours|Communication|
+|Creating a sequence diagram for enrolling to a course ([Issue#116](https://github.com/bounswe/bounswe2022group3/issues/116))|3 hours|Design|
+|Reviewed the sequence diagrams of the team members|30 mins|Review|
 
 ## Bilal Aytekin
 |Task|Duration|Type of work|
