@@ -5,6 +5,11 @@
 ## Arif Akbaba
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending the weekly meetings |4 hours | Communication|
+|Created and revised sequence diagram for `Create Course` [#112](https://github.com/bounswe/bounswe2022group3/issues/105) | 1 hours | Design |
+|Revised use case and class diagrams for Create Course| 1 hour | Design |
+|Wrote my weekly personal effort|10 min|Documentation|
+
 
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
