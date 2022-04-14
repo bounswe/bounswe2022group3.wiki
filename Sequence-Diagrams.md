@@ -37,4 +37,6 @@
 ## Edit Profile Page - Mertcan Özkan
 ![son](https://user-images.githubusercontent.com/74208991/163452778-b1cf34d5-79ae-4393-9005-64d9ce8c427d.png)
 
-
+## Registration/Sign-up - Kadir Ersoy
+![seq-reg1](https://user-images.githubusercontent.com/49765256/163419714-901a8749-1ce3-4f3e-a7d1-06506bb7536c.png)
+![seq-reg-google1](https://user-images.githubusercontent.com/49765256/163351584-d1ababcb-8cfe-495f-9439-f00e16d3d63c.png)
