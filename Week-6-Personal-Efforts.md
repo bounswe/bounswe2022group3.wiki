@@ -53,6 +53,12 @@
 ## Mertcan Özkan
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended team meetings on 09.04, 10.04| 4 hours | Communication |
+|Revised sequence diagram for "Edit Profile Page" | 1 hour | Design | 
+|Revised use case and class diagrams for "Edit Personal Page" and Personal Information| 1 hour | Design |
+|Reviewed other team members work | 1 hour | Review |
+|Edited  the Knowledge section of requirements | 20 mins | Documentation|
+|Tracking [Class Diagram Conventions](https://github.com/bounswe/bounswe2022group3/issues/123) | 20 mins | Documentation|
 
 ## Muhammet Şen
 |Task|Duration|Type of work|
