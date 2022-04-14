@@ -30,7 +30,7 @@ Then, edit or delete those notes by respectively clicking:
 * Delete: Click `Delete`
 
 ## Acceptance Criteria
-* 1.2.4. Learners shall be able to use note taking feature.
+* 1.3.4. Users shall be able to use the note taking features (described in 2.3.)
 * 2.3.1. The system shall provide learners the ability to create a note taking page.
 * 2.3.2. The system shall provide learners the ability to save notes in their profile page.
 * 2.3.3. The system shall show the saved notes of the learner in their profile page.
