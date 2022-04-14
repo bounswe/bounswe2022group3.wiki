@@ -26,3 +26,8 @@
 
 ## Create Event - Nurlan Dadashov
 ![image](https://user-images.githubusercontent.com/45170430/163423505-9c2f96c9-66a7-434b-840c-915c34adbf80.png)
+
+## Create Course - Arif Akbaba
+![image](https://user-images.githubusercontent.com/66492431/163440440-022c54bb-847c-46e2-8c28-b6a04fcfee7b.png)
+
+
