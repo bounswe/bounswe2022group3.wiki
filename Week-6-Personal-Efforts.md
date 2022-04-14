@@ -1,7 +1,3 @@
-## Ahmet Kudu
-|Task|Duration|Type of work|
-| --- | --- | --- |
-
 ## Arif Akbaba
 |Task|Duration|Type of work|
 | --- | --- | --- |
@@ -86,3 +82,10 @@
 | Creating sequence diagrams for [Poll Actions - #117](https://github.com/bounswe/bounswe2022group3/issues/117)| 2.5 hours | Design  |
 | Keep track of [weekly (week-5) efforts - #90](https://github.com/bounswe/bounswe2022group3/issues/90) | 30 minutes | Communication, Documentation |
 | Writing weekly effort | 20 minutes | Documentation |
+
+## Ahmet Kudu
+|Task|Duration|Type of work|
+| --- | --- | --- |
+|Attended the weekly meetings|4 hours|Communication|
+|Improving a sequence diagram for the discussion ([#102](https://github.com/bounswe/bounswe2022group3/issues/102))|3 hours|Design|
+|Reviewed the sequence diagrams of the team members|30 mins|Review|
