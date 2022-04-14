@@ -35,5 +35,6 @@
 
 
 ## Edit Profile Page - Mertcan Özkan
-![son](https://user-images.githubusercontent.com/74208991/163452371-fe6d1115-c523-40ad-92a7-287506882c0c.png)
+![son](https://user-images.githubusercontent.com/74208991/163452778-b1cf34d5-79ae-4393-9005-64d9ce8c427d.png)
+
 
