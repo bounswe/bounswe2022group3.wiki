@@ -52,7 +52,9 @@
 ## Muhammet Şen
 |Task|Duration|Type of work|
 | --- | --- | --- |
-
+|Attended team meetings | 4 hours | Communication |
+|[#131](https://github.com/bounswe/bounswe2022group3/issues/131) Tracking statuses of Sequence Diagrams | 1 hour | Tracking, Documentation|
+|[#119](https://github.com/bounswe/bounswe2022group3/issues/119) Sequence Diagram of Managing Notes | 2 hours | Design|   
 ## Bengisu Takkin
 |Task|Duration|Type of work|
 | --- | --- | --- |
