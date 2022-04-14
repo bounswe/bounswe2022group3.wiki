@@ -19,3 +19,6 @@
 
 ## Modify a Badge - Hatice Şule Erkul
 ![modifybadge](https://user-images.githubusercontent.com/56507424/163275562-9903c9e7-3a36-40f6-98f4-744444b45cf7.png)
+
+## Create Event - Nurlan Dadashov
+![image](https://user-images.githubusercontent.com/45170430/163423505-9c2f96c9-66a7-434b-840c-915c34adbf80.png)
