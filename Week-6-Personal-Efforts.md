@@ -60,6 +60,8 @@
 ## Salim Kemal Tirit
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attending team meetings on 09.04.2022 and 10.04.2022 | 4 hours | Communication |
+|Created sequence diagrams of login [#124](https://boun-edu-tr.zoom.us/j/95883462590?pwd=RGxmUDlZcnR5ZXZlWEVCWmZmeWNmZz09) |2 hours|Design|
 
 ## Burak Yılmaz
 |Task|Duration|Type of work|
