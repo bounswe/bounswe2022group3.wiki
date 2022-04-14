@@ -39,6 +39,8 @@
 
 ## Registration/Sign-up - Kadir Ersoy
 ![seq-reg1](https://user-images.githubusercontent.com/49765256/163419714-901a8749-1ce3-4f3e-a7d1-06506bb7536c.png)
+
+## Registration/Sign-up via Google Account - Kadir Ersoy
 ![seq-reg-google1](https://user-images.githubusercontent.com/49765256/163351584-d1ababcb-8cfe-495f-9439-f00e16d3d63c.png)
 
 ## Search & Filter - Bilal Aytekin
