@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/74207333/163454772-01b36e7f-e166-4d56-a106-d57262eecc72.png)
+
 # About
 Hello, my name is Gökberk and i am a junior computer engineering student at Boğaziçi University.
 # Contact
