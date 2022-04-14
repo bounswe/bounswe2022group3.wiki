@@ -64,6 +64,7 @@
 | --- | --- | --- |
 |Attending team meetings on 09.04.2022 and 10.04.2022 | 4 hours | Communication |
 |Created sequence diagrams of login [#124](https://boun-edu-tr.zoom.us/j/95883462590?pwd=RGxmUDlZcnR5ZXZlWEVCWmZmeWNmZz09) |2 hours|Design|
+|Reviewing Issue [#104](https://github.com/bounswe/bounswe2022group3/issues/104)| 30 mins | Review | 
 
 ## Burak Yılmaz
 |Task|Duration|Type of work|
