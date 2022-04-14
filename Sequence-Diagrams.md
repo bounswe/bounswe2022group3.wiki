@@ -2,6 +2,10 @@
 ## View Feedback Section - Hatice Şule Erkul
 ![view feedbacks](https://user-images.githubusercontent.com/56507424/163275740-ae18e7ac-356c-4140-8667-4acbd65e2e9f.png)
 
+# Create Discussions with Comments
+<img width="496" alt="Ekran Resmi 2022-04-13 21 45 43" src="https://user-images.githubusercontent.com/74921213/163432566-c88eea6e-caf2-45d2-9f98-2fdd7f535a44.png">
+
+
 ## Give Feedback to a Course - Hatice Şule Erkul
 ![givefeedback](https://user-images.githubusercontent.com/56507424/163273158-64c6225e-3d0b-4da4-8ecc-82252fc371a5.PNG)
 
