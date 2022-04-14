@@ -33,5 +33,5 @@
 # Action Items
 |Action|Assignee|Deadline|Issues|
 | --- | --- | --- | ---- | 
-| Creating Sequence Diagrams wiki page and tracking sequence diagrams | Muhammet Şen | 13.04.2022 @17.00 | | 
+| Creating Sequence Diagrams wiki page and tracking sequence diagrams | Muhammet Şen | 13.04.2022 @17.00 | [#131](https://github.com/bounswe/bounswe2022group3/issues/131)| 
 | Personal effort tracking | Bengisu Takkin | 13.04.2022 @17.00 | | 
