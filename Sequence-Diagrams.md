@@ -34,4 +34,6 @@
 ![image](https://user-images.githubusercontent.com/74207333/163450273-d280d127-7dba-4611-82c7-f6a386663074.png)
 
 
+## Edit Profile Page - Mertcan Özkan
+![son](https://user-images.githubusercontent.com/74208991/163452371-fe6d1115-c523-40ad-92a7-287506882c0c.png)
 
