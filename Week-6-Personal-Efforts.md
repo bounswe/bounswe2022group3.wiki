@@ -46,12 +46,13 @@
 |Task|Duration|Type of work|
 | --- | --- | --- |
 |Attended team meetings on 09.04, 10.04| 4 hours | Communication |
-|Revised sequence diagram for "Register/Sign-up" | 1 hour | Design | 
-|Revised use case and class diagrams for Register| 1 hour | Design |
+|Revised sequence diagram for "Register/Sign-up" [#107](https://github.com/bounswe/bounswe2022group3/issues/107)| 1 hour | Design | 
 |Reviewed other team members work | 1 hour | Review |
-| Updated User requirements | 30 mins | Documentation |
-| Updated UserService requirements | 30 mins | Documentation |
-|Reviewing class diagram relations and correcting them | 2 hour | Design |
+|Updated Acceptance Criteria part of [Scenario 1](https://github.com/bounswe/bounswe2022group3/wiki/Scenario-1#acceptance-criteria) [#103](https://github.com/bounswe/bounswe2022group3/issues/103)|10 mins|Documentation| 
+| Updated User class requirements [#100](https://github.com/bounswe/bounswe2022group3/issues/100) | 30 mins | Documentation |
+| Updated UserService requirements [#104](https://github.com/bounswe/bounswe2022group3/issues/104)| 30 mins | Documentation |
+|Reviewing class diagram relations and correcting them [#126](https://github.com/bounswe/bounswe2022group3/issues/126)| 2 hour | Design |
+|Use Case diagram Follow/Block User [#127](https://github.com/bounswe/bounswe2022group3/issues/127)| 10 mins | Design | 
 
 ## Mertcan Özkan
 |Task|Duration|Type of work|
