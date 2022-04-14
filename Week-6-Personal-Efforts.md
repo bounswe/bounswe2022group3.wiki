@@ -80,3 +80,9 @@
 ## Burak Yılmaz
 |Task|Duration|Type of work|
 | --- | --- | --- |
+| Attend weekly team meeting | 4 hours | Communication |
+| Designing and creating class diagram for [Poll Actions - #67](https://github.com/bounswe/bounswe2022group3/issues/67)  | 2 hours | Design |
+| Creating sequence diagrams for [Admin Actions - #118](https://github.com/bounswe/bounswe2022group3/issues/118)| 2 hours | Design |
+| Creating sequence diagrams for [Poll Actions - #117](https://github.com/bounswe/bounswe2022group3/issues/117)| 2.5 hours | Design  |
+| Keep track of [weekly (week-5) efforts - #90](https://github.com/bounswe/bounswe2022group3/issues/90) | 30 minutes | Communication, Documentation |
+| Writing weekly effort | 20 minutes | Documentation |
