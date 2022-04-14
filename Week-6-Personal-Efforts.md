@@ -70,9 +70,14 @@
 |Attended team meetings | 4 hours | Communication |
 |[#131](https://github.com/bounswe/bounswe2022group3/issues/131) Tracking statuses of Sequence Diagrams | 1 hour | Tracking, Documentation|
 |[#119](https://github.com/bounswe/bounswe2022group3/issues/119) Sequence Diagram of Managing Notes | 2 hours | Design|   
+
 ## Bengisu Takkin
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended team meetings | 4 hours | Communication |
+|[#121](https://github.com/bounswe/bounswe2022group3/issues/121) Tracking the Revision of Use Case Diagram Relations | 1 hour | Tracking, Documentation|
+|[#125](https://github.com/bounswe/bounswe2022group3/issues/125) Writing the Sequence Diagram for Create Content  | 2 hours |Design | 
+|[#128](https://github.com/bounswe/bounswe2022group3/issues/128) Keep track of weekly (week-6) efforts | 30 minutes | Communication, Documentation |  
 
 ## Salim Kemal Tirit
 |Task|Duration|Type of work|
