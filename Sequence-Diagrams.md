@@ -45,3 +45,12 @@
 
 ## Search & Filter - Bilal Aytekin
 ![uml](https://user-images.githubusercontent.com/44259352/163341767-125ba2e4-e8f5-4199-ba73-8d08376aa63c.png)
+
+## Create Chapter - Bengisu Takkin
+![image](https://user-images.githubusercontent.com/63921045/163489196-5f71a69b-4242-46cd-87d1-569b1b5a641d.png)
+
+## Add Badge - Bengisu Takkin
+![image](https://user-images.githubusercontent.com/63921045/163489225-12067c15-10da-4dfa-97b3-80629a883574.png)
+
+## Delete Content - Bengisu Takkin
+![image](https://user-images.githubusercontent.com/63921045/163489256-5da2335e-8b7f-455f-b53e-a67d3530577a.png)
