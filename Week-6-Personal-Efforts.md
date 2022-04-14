@@ -45,6 +45,13 @@
 ## Kadir Ersoy
 |Task|Duration|Type of work|
 | --- | --- | --- |
+|Attended team meetings on 09.04, 10.04| 4 hours | Communication |
+|Revised sequence diagram for "Register/Sign-up" | 1 hour | Design | 
+|Revised use case and class diagrams for Register| 1 hour | Design |
+|Reviewed other team members work | 1 hour | Review |
+| Updated User requirements | 30 mins | Documentation |
+| Updated UserService requirements | 30 mins | Documentation |
+|Reviewing class diagram relations and correcting them | 2 hour | Design |
 
 ## Mertcan Özkan
 |Task|Duration|Type of work|
