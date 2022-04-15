@@ -79,7 +79,7 @@
 
 
 ## Ban User - Burak Yılmaz
-![image](https://user-images.githubusercontent.com/46003469/163588804-e2b181d9-ae55-46b8-9b1e-1725455250b5.png)
+![image](https://user-images.githubusercontent.com/46003469/163594407-ca404ba1-c556-4480-8711-7d917954f8f3.png)
 
 ## Delete a Comment - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163588888-cf94945c-c4c4-4e97-a521-0693243f0561.png)
