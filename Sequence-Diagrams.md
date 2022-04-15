@@ -54,3 +54,25 @@
 
 ## Delete Content - Bengisu Takkin
 ![image](https://user-images.githubusercontent.com/63921045/163489256-5da2335e-8b7f-455f-b53e-a67d3530577a.png)
+
+## Create note - Muhammet Şen
+<img width="500" alt="image" src="http://www.plantuml.com/plantuml/png/bP1FIyD04CNlyoc6zjA25LHGZ20jjWUHLl3FMIQxGrnC9dLtukTtTmEwfQVcaEpClDzxarq69Qz3rqBuSh8dJnq6_XvO36yv16furRf6qB0e-piWext7yNaFx9423l4BaLLdt9v4SSBLHdpVjbsa9ad2V-MXKAfThvmb4WzWIQccmCb-NPpZtDRmoMHZv9Q46YSD9ZQ0EcqP7poJScv1MWWNzqLgXIRFqtYMWGg3-cXoXgONpPAnCOULKVSJnGMFqwlh6tDv0V-jw9zMhl0qpyJWr3BLT0kvM1nkEhhc_rWpbLWHZf6nTOMFkzVDoziigUTWwoElvwSIIjDqDsF6UNfzE5l452p0KVoInGvT-mi0">
+
+## Edit note - Muhammet Şen
+<img width="500" alt="image" src="http://www.plantuml.com/plantuml/png/PKz1J_Cm3BtxLrZRPPE-VH8WWIWIsaHxG310OZiZDx5AH9kMnENtasJL5Y2Ns7xl-JsllP2JiMl1VnWxaACEFN-ER1LlsNjgUDEQng9YA-nkW9Jq3WzlxzaXUHp33q4hHfc1hE2CYygwlcsxe9f52X_RdqHRFFN2YM930Pg4QlACuPLP7N1TmpkJ3fPRijGOss3KUX0ZBMEbZQG1GCo3gzlCjC269OABwF9cT96e_wTk2Hibvek4CmtEBowlrFaPPAEmLDS5lbQFrTtkj6j_Nov1rxZwPHezSdd4OxW9APd-si8fVznVu3Zem4ZXqwN1Nbou_X-gtahqcGRP5L69SyrKqpMaPag-VoatkseHjnqJ7soU7n8nonWcMS88mfgj7hls6m00">
+
+## Link Another note - Muhammet Şen
+<img width="500" alt="image" src="http://www.plantuml.com/plantuml/png/RK_DJiCm3BxxAQpjiXs614WWYeHMqHuG6o2ndIUtiRfeQJeQb-SdrWg4drnY-_FtusKGwcLe7OI3zKVggSN0RmFxcjSS0ZMSEzjuhDaBzxT0jNGzdjusS8yKS8W_HAxOsXx92quuAttVETT6raHN-AlzkUYpfqvOLz370Wm9LHHOvOkaZhYfOCzaekMQF3NMDwZS06B5CQwiFs0UHVPnGm40q62uk4lSCsnO59sftSwQ3BKx6xivvBNOTn9EE3YzlBgkByuX6KLHKsNuMgxA-ystrlQXc8EfSF7BL3rIkk8QRaGAfh-sINxLpz352yS3bJMZKxrBtPC3T8nJmrJH3MZp6NhxKkIRyj_GezFpuqWOO-ea3QaWBDcReNKV">
+
+## Share note - Muhammet Şen
+<img width="500" alt="image" src="http://www.plantuml.com/plantuml/png/PL5DJyCm3BtxLrZRXHs614WWWeGsiHwGDWwCdf6RM5r4cux4vVSJbma2zD8ux-CzAwia56NiEqXlFXmfKe-9tqSEbdUS4hMyxdmRq78GZdT0LeQ8Nr-TE28b7FCVibQyzKSAWZCsLOX3r_LPDLCAVu-_YS4y3S8J9UG3E19gAB7QRufpnbq31oQN8tSKgFMXHTKc42yTu_v0aQSR0D16kBmlOWssB8gUQSwhTsRYdf-c1Qoj-0yIBZGulxg-iPSNK5nbKzSOt5VRwk7bnwj-t2p0DRZy4wePfLnnBNT2Dap_Ow5OG0CC9jrjAb_qL0ZdZgcXMz2XCA-VjwMteh3YuF93Vm80">
+
+## Delete note - Muhammet Şen
+<img width="500" alt="image" src="http://www.plantuml.com/plantuml/png/ROzFJyCm3CNl_XJMTc678G4IY2AXJRG718C3sncvZLKYqcmaBf-Vk4GG_kIIsC_FxvTL50eo3WxYg_K72ZHWvBUHVSSRZf5wNZlRU-pO2uShe4xs0J_FBd90YZYc6v9NR6SFv0LdN3K-x9qRackc8_nL_XpqrSDUU1hnwG66X5gAZEdKnJlffeKN9fCYD-Ifjxv7zKOGAuwnPiV2Kmi050cNrqLkXJsBgaSQz6nDXLeTvse1wqxiEmaN7foVdLzqfoTGjD9IqrRurDmtDzllNRlRUW6cnUMlKCqexQehN5Pgfh-nK7n00oeqq-Sc-W9KDPmRffOkOIeoN9tWjis_S7dXurqsP1pjb30gmegz6GVt0G00">
+
+
+
+
+
+
+
