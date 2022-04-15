@@ -1,4 +1,4 @@
-# Scenario
+# Scenario 2
 ## The User - Persona
 <figure>
 <img src = "https://user-images.githubusercontent.com/15876225/159442236-f7583338-e971-4b53-829e-f432a128e049.jpg">
