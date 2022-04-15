@@ -34,6 +34,7 @@
 * [Week 5 - 05.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%238-05.04.2022)
 * [Week 6 - 09.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%239-09.04.2022)
 * [Week 6 - 10.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2310-10.04.2022)
+* [Week 7 - 14.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2311-14.04.2022)
 
 ## Research
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories)
