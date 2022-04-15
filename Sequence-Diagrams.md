@@ -70,6 +70,12 @@
 ## Delete note - Muhammet Şen
 <img width="500" alt="image" src="http://www.plantuml.com/plantuml/png/ROzFJyCm3CNl_XJMTc678G4IY2AXJRG718C3sncvZLKYqcmaBf-Vk4GG_kIIsC_FxvTL50eo3WxYg_K72ZHWvBUHVSSRZf5wNZlRU-pO2uShe4xs0J_FBd90YZYc6v9NR6SFv0LdN3K-x9qRackc8_nL_XpqrSDUU1hnwG66X5gAZEdKnJlffeKN9fCYD-Ifjxv7zKOGAuwnPiV2Kmi050cNrqLkXJsBgaSQz6nDXLeTvse1wqxiEmaN7foVdLzqfoTGjD9IqrRurDmtDzllNRlRUW6cnUMlKCqexQehN5Pgfh-nK7n00oeqq-Sc-W9KDPmRffOkOIeoN9tWjis_S7dXurqsP1pjb30gmegz6GVt0G00">
 
+## Login / Sign In - Salim Kemal Tirit
+![image](https://user-images.githubusercontent.com/64011660/163356428-fac58252-6970-4444-b6f2-bc3ab9d950f2.png)
+
+## Login / Sign In via Google Account - Salim Kemal Tirit
+
+![image](https://user-images.githubusercontent.com/64011660/163470272-75503dcd-4f70-4fdc-97be-53ab95b77773.png)
 
 
 
