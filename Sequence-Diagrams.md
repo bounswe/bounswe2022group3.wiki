@@ -44,7 +44,7 @@
 ![seq-reg-google1](https://user-images.githubusercontent.com/49765256/163473646-bf7f5251-9285-4d52-b9c0-6228c5e6c037.png)
 
 ## Search & Filter - Bilal Aytekin
-![uml](https://user-images.githubusercontent.com/44259352/163341767-125ba2e4-e8f5-4199-ba73-8d08376aa63c.png)
+![uml](https://user-images.githubusercontent.com/44259352/163594586-f5dd8dbf-857e-44b4-bbd6-d11e6fc54724.png)
 
 ## Create Chapter - Bengisu Takkin
 ![image](https://user-images.githubusercontent.com/63921045/163489196-5f71a69b-4242-46cd-87d1-569b1b5a641d.png)
@@ -96,8 +96,3 @@
 
 ## Delete Poll - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163589094-1e1aec3c-80a2-407f-aa97-9e2643072baa.png)
-
-
-
-
-
