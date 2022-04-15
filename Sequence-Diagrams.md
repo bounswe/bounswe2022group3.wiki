@@ -78,26 +78,23 @@
 ![image](https://user-images.githubusercontent.com/64011660/163470272-75503dcd-4f70-4fdc-97be-53ab95b77773.png)
 
 
-
-## Admin Actions - Burak Yılmaz
-### Ban User
+## Ban User - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163588804-e2b181d9-ae55-46b8-9b1e-1725455250b5.png)
 
-### Delete a Comment
+## Delete a Comment - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163588888-cf94945c-c4c4-4e97-a521-0693243f0561.png)
 
-### Delete Course Content
+## Delete Course Content - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163588966-2e755909-87ef-44fa-93d3-5f9429951368.png)
 
 
-## Poll Actions - Burak Yılmaz
-### Create a Poll
+## Create a Poll - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163589035-48dc44f0-7f4a-4d85-8b27-75b28c7dc6a8.png)
 
-### Get Poll Results
+## Get Poll Results - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163589075-93cdd21d-e57e-4f14-81b6-a3e994aedd68.png)
 
-### Delete Poll
+## Delete Poll - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/163589094-1e1aec3c-80a2-407f-aa97-9e2643072baa.png)
 
 
