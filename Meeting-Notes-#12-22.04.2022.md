@@ -5,7 +5,6 @@
 
 **Participants**: 
 - Arif Akbaba
-- Mehmet Gökberk Arslan
 - Bilal Aytekin
 - Nurlan Dadashov
 - Hatice Şule Erkul
@@ -14,6 +13,7 @@
 - Bengisu Takkin
 - Burak Yılmaz
 - Salim Kemal Tirit
+- Mertcan Özkan
 
 # Agenda:
 
