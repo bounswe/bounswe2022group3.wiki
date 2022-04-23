@@ -26,3 +26,13 @@
 | Filled RAM for Milestone 1 [#134](https://github.com/bounswe/bounswe2022group3/issues/134)| 20 mins | Documentation |
 | Wrote personal effort for Milestone 1 [#146](https://github.com/bounswe/bounswe2022group3/issues/146)| 30 mins | Documentation |
 | Contributed on making of Project Plan | 1 hour | Documentation |
+## Ahmet Kudu
+|Task|Duration|Type of work|
+|---|---|---|
+| Attended milestone 1 meetings ([meeting_11](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2311-14.04.2022), [#132](https://github.com/bounswe/bounswe2022group3/issues/132))| 4 hours | Communication |
+| Wrote Evaluation of Scenarios & Mockups for Milestone 1 [#139](https://github.com/bounswe/bounswe2022group3/issues/138)| 30 mins | Documentation |
+| Filled RAM for Milestone 1 [#134](https://github.com/bounswe/bounswe2022group3/issues/134)| 20 mins | Documentation |
+| Wrote personal effort for Milestone 1 [#146](https://github.com/bounswe/bounswe2022group3/issues/146)| 30 mins | Documentation |
+| Reviewed evaluations of deliverables for Milestone 1| 30 mins | Documentation |
+| Contributed on making of Project Plan | 1 hour | Documentation |
+| Contributed on composal of Milestone 1 | 1 hour | Documentation |
