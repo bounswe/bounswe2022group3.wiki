@@ -27,6 +27,7 @@
 * Implementing the email sending functionality was another idea. We could add an customize functionality and it would become a different API. 
 * We decided that the API we will implement needs to process the data it has taken from the API we use. Otherwise, it is just an intermediate thing. We decided we should not only be the user.
 * We kept on discussing different APIs one of them was a poll API. And it was the one most people liked. But we could not decide so we decided to end the meeting and plan another meeting on Sunday or Monday.
+* We may use the project functionality of GitHub. 
 * We decided on the action items.
 
 # Action Items
