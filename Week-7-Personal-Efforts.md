@@ -55,3 +55,14 @@
 | Reviewed evaluations of deliverables for Milestone 1| 30 mins | Documentation |
 | Led making of Project Plan | 6 hour | Documentation |
 | Contributed on composal of Milestone 1 | 1 hour | Documentation |
+
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+| Attended milestone 1 meetings ([meeting_11](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2311-14.04.2022), [#132](https://github.com/bounswe/bounswe2022group3/issues/132))| 4 hours | Communication |
+| Wrote Executive Summary for Milestone 1  [#135](https://github.com/bounswe/bounswe2022group3/issues/140)| 2 hours | Documentation |
+| Filled RAM for Milestone 1 [#134](https://github.com/bounswe/bounswe2022group3/issues/134)| 20 mins | Documentation |
+| Wrote personal effort for Milestone 1 [#146](https://github.com/bounswe/bounswe2022group3/issues/146)| 30 mins | Documentation |
+| Reviewed evaluations of deliverables for Milestone 1| 30 mins | Documentation |
+| Contributed on making of Project Plan | 1 hour | Documentation |
+| Contributed on composal of Milestone 1 | 1 hour | Documentation |
