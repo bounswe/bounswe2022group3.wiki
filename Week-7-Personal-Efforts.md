@@ -92,7 +92,7 @@
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
 | --- | --- | --- |
-|Attended milestone [13.04](https://github.com/bounswe/bounswe2022group3/issues/132) and [14.04](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2311-14.04.2022)| 9.5 hours | Communication |
+|Attended milestone [13.04](https://github.com/bounswe/bounswe2022group3/issues/132) and [14.04](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2311-14.04.2022)| 4 hours | Communication |
 |Issue [#132](https://github.com/bounswe/bounswe2022group3/issues/132) : Prepared table of milestone tasks & tracked the related issues | 1 hour |Documentation| 
 |Issue [#134](https://github.com/bounswe/bounswe2022group3/issues/134) : Filled in the RAM diagram tasks from past issues / Filled in my column | 2.5 hours| Documentation| 
 |Issue [#136](https://github.com/bounswe/bounswe2022group3/issues/136) : Wrote an evaluation about RAM |1 hour|Review, Design|
