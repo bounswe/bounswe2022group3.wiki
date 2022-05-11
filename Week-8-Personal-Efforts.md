@@ -15,3 +15,9 @@
 |---|---|---|
 |Attended team meetings|3 hours|Communication|
 |Researched public APIs|1 hour|Research|
+
+## Bengisu Takkin
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|1 hour|Communication|
+|Researched public APIs|1 hour|Research|
