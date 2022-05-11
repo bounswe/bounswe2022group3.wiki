@@ -102,3 +102,12 @@
 |Reviewed other team members' work | 1 hour | Review | 
 |Wrote my weekly personal effort|15 min|Documentation|
 
+## Bengisu Takkin
+|Task|Duration|Type of work|
+|---|---|---|
+| Attended Milestone 1 Meetings [#132](https://github.com/bounswe/bounswe2022group3/issues/132))| 4 hours | Communication |
+| Writing the Deliverables in a Table with Statuses [#144](https://github.com/bounswe/bounswe2022group3/issues/144) | 1 hour | Documentation |
+| Filled RAM for Milestone 1 [#134](https://github.com/bounswe/bounswe2022group3/issues/134)| 30 mins | Documentation |
+| Contributed on making of Project Plan | 1 hour | Documentation |
+|Wrote weekly personal effort|15 min|Documentation|
+
