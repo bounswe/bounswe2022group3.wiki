@@ -13,3 +13,8 @@
 ## Bengisu Takkin
 |Task|Duration|Type of work|
 |---|---|---|
+
+## Bilal Aytekin
+|Task|Duration|Type of work|
+|---|---|---|
+| Try to catch up | ∞ | Failing |
