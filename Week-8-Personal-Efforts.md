@@ -27,3 +27,9 @@
 |---|---|---|
 |Attended team meetings|3 hour|Communication|
 |Researched public APIs|1 hour|Research|
+
+## Salim Kemal Tirit
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|1 hour|Communication|
+|Researched public APIs|1 hour|Research|
