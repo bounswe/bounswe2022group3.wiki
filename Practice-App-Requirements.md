@@ -21,6 +21,20 @@
    * 1.2.7.1. The user should be able to undo moves as well as go to the next move.
 </details>
 
+
+<details>
+    <summary><b>1.3. Currency</b></summary>
+
+* 1.3.1. The user shall be able to fetch currency exchange rates from USD.
+   * 1.3.1.1. The user shall be able to get a list of [USD, EUR, TRY, AZN] currency conversions from USD from the UI of the project.
+   * 1.3.1.2. The user shall be able to get a list of currency conversions from USD by providing a list of currencies for the endpoint relevant to the process of currency conversion via post request.
+* 1.3.2 The user shall be able to convert a unit of currency to some other unit of currency.
+   * 1.3.2.1 User shall be able to either use UI or the endpoint of the system by providing `from`, `to` currency strings and `amount` number to convert `number` amount of `from` currency to some unit of `to` currency depending on the exchange rate.
+
+
+
+</details>
+
 ## System Requirements
 
 <details>
@@ -36,6 +50,13 @@
 * 2.2.8. The system should verify if a move made by a user is legal in a game.
 </details>
 
+<details>
+    <summary><b>2.3. Currency</b></summary>
+
+* 2.3.1. The system shall provide a UI to fetch conversion rates from USD to [USD, EUR, TRY, AZN].
+* 2.3.2. The system shall provide the endpoint for fetching rates from USD to given array of currencies in a post request.
+* 2.3.3. The system shall provide an interface enabling for conversion of currencies from and to on given amount.
+</details>
 
 # Non-Functional Requirements
 <details>
