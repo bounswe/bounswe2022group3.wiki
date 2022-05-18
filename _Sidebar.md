@@ -7,6 +7,8 @@
   * [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Class-Diagrams)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Sequence-Diagrams)
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
+## Practice App
+* [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements)
 ## Team Members
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
 * [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
