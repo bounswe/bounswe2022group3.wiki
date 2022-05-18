@@ -4,7 +4,37 @@
 # Functional Requirements
 ## User Requirements
 
+<details>
+    <summary><b>1.2. Chess</b></summary>
+
+* 1.2.1. The user shall be able to create a chess game against the Lichess AI.
+   * 1.2.1.1. The user shall be able to choose AI Strength, and color.
+   * 1.2.1.2. There should be three choices for color: "white", "black", "random". If the user chooses "random", the server should decide the color.
+   * 1.2.1.3. There should be eight AI Strength levels.
+* 1.2.2. The user shall be able to make moves on the chessboard.
+* 1.2.3. The user shall be able to observe moves made by the AI.
+* 1.2.4. The user shall be notified when state of the game changes, namely when the game results in either mate, draw, or stalemate.
+* 1.2.5. The user shall be able to list all their previous games.
+* 1.2.6. The user shall be able to resume their unfinished games.
+   * 1.2.6.1. The user shall be able to resume from the latest state of the game.
+* 1.2.7. The user shall be able to view moves of finished games.
+   * 1.2.7.1. The user should be able to undo moves as well as go to the next move.
+</details>
+
 ## System Requirements
+
+<details>
+    <summary><b>2.2. Chess</b></summary>
+
+* 2.2.1. The system shall provide an interface between the client and the Lichess API. So that Lichess API token will not be visible in the client.
+* 2.2.2. The system shall save all the games created by the users in the database.
+* 2.2.3. The system shall save all the moves made in a game in the database.
+* 2.2.4. The system shall save the current status of the game in the database as the game is being played.
+* 2.2.5. The system shall ensure that a game is visible to only the user who created it.
+* 2.2.6. The system shall ensure that a game can only be played by the user who created it.
+* 2.2.7. The system shall ensure that a game can only be streamed by the user who created it.
+* 2.2.8. The system should verify if a move made by a user is legal in a game.
+</details>
 
 
 # Non-Functional Requirements
