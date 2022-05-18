@@ -39,3 +39,7 @@ Weekly meetings are held at PS hours on Wednesdays and at 20:00 on Fridays.
 * [Week 5 - 05.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%238-05.04.2022)
 * [Week 6 - 09.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%239-09.04.2022)
 * [Week 6 - 10.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2310-10.04.2022)
+* [Week 7 - 14.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2311-14.04.2022)
+* [Week 8 - 22.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2312-22.04.2022)
+* [Week 10 - 09.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2313-09.05.2022)
+* [Week 11 - 17.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2314-17.05.2022)
