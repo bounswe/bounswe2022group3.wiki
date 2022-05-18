@@ -33,7 +33,7 @@
 </details>
 
 <details>
-  <summary><b>3.4. Performance and Reliability</b></summary>
+  <summary><b>3.3. Performance and Reliability</b></summary>
 
 * 3.4.1. The platform shall respond in at most 5 seconds.
 * 3.4.2. The platform shall support at least 100 simultaneous user actions. 
