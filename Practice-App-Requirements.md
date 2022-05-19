@@ -51,6 +51,17 @@
 
 </details>
 
+<details>
+    <summary><b>1.5. Cryptocurrency </b></summary>
+
+* 1.5.1 The user shall be able to obtain the price of a cryptocurrency.
+   * 1.5.1.1 The user shall be able to view the unit price of a cryptocurrency relative to the given currency type.
+   * 1.5.1.2 The user shall be able to insert the cryptocurrency id, currency type and the unit price of the cryptocurrency into the database.
+* 1.5.2 The user shall be able to get a list view from the UI which shows the 5 most recent database insertions.
+
+</details>
+
+
 ## System Requirements
 
 <details>
@@ -85,9 +96,17 @@
 <details>
     <summary><b>2.4. Verify</b></summary>
 
-* 2.5.1. The system shall check whether the provided email is valid or not via using an external API.
-* 2.5.2. The system shall save the provided email to the database.
-* 2.5.3. The system shall list the previously saved emails to the screen.
+* 2.4.1. The system shall check whether the provided email is valid or not via using an external API.
+* 2.4.2. The system shall save the provided email to the database.
+* 2.4.3. The system shall list the previously saved emails to the screen.
+
+</details>
+
+<details>
+    <summary><b>2.5. Cryptocurrency</b></summary>
+
+* 2.5.1. The system shall provide an interface that allows choosing a cryptocurrency type and a currency type.
+* 2.5.2 The system shall provide an interface to get the price of the chosen cryptocurrency relative to the chosen currency; to insert the price of a cryptocurrency, currency type and the price of that cryptocurrency relative to the currency type to the database; to view the 5 most recent additions into the database.
 
 </details>
 
