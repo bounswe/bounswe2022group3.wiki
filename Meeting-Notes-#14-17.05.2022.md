@@ -39,8 +39,8 @@
 # Action Items
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
-| Writing Non-Functional Requirements  | Nurlan Dadashov | 19.05.2022 | |
-| Writing User and System Requirements | Everyone lead: Muhammet Şen |19.05.2022| |
+| Writing Non-Functional Requirements  | Nurlan Dadashov | 19.05.2022 | [#185](https://github.com/bounswe/bounswe2022group3/issues/185)|
+| Writing User and System Requirements | Everyone lead: Muhammet Şen |19.05.2022| [#224](https://github.com/bounswe/bounswe2022group3/issues/224)|
 | Writing Executive Summary | Muhammet Şen |19.05.2022| |
 | Preparing Project Plan | Kadir Ersoy |19.05.2022| |
 | Evaluation of tools | Salim Kemal Tirit |19.05.2022| |
