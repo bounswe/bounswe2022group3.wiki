@@ -5,6 +5,18 @@
 ## User Requirements
 
 <details>
+    <summary><b>1.1. Users</b></summary>
+
+* 1.1.1. Login
+   * 1.1.1.1. Users shall login to the system to use any feauture.
+   * 1.1.1.2. Users shall be able to log into their account using their email and password combination.
+   * 1.1.1.3. Login provides an access token that allows users to be authorized to see other pages.
+* 1.1.2. Registration
+   * 1.2.2.1 Users shall be able to register using a valid and unique email address, name, surname, and a password.
+     * 1.2.2.1.1.    - The system shall encrypt passwords with SHA-256 algorithm.
+</details>
+
+<details>
     <summary><b>1.2. Chess</b></summary>
 
 * 1.2.1. The user shall be able to create a chess game against the Lichess AI.
