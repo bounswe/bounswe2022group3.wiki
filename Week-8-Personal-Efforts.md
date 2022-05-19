@@ -28,6 +28,12 @@
 |Attended team meetings|3 hour|Communication|
 |Researched public APIs|1 hour|Research|
 
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|3 hours|Communication|
+|Researched public APIs|1 hours|Research|
+
 ## Salim Kemal Tirit
 |Task|Duration|Type of work|
 |---|---|---|
