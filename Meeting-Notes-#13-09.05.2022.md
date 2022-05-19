@@ -7,6 +7,7 @@
 - Arif Akbaba
 - Bilal Aytekin
 - Nurlan Dadashov
+- Mehmet Gökberk Arslan
 - Hatice Şule Erkul
 - Kadir Ersoy
 - Ahmet Kudu
