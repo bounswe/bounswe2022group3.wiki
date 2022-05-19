@@ -43,7 +43,13 @@
 * 1.3.2 The user shall be able to convert a unit of currency to some other unit of currency.
    * 1.3.2.1 User shall be able to either use UI or the endpoint of the system by providing `from`, `to` currency strings and `amount` number to convert `number` amount of `from` currency to some unit of `to` currency depending on the exchange rate.
 
+</details>
+<details>
+    <summary><b>1.4. Verify </b></summary>
 
+* 1.4.1 The user shall be able to verify an email via providing an email address.
+* 1.4.2 The user shall be able to save an email via providing an email address.
+* 1.4.3 The user shall be able to view email addresses that is previously saved.
 
 </details>
 
@@ -69,6 +75,16 @@
 * 2.3.2. The system shall provide the endpoint for fetching rates from USD to given array of currencies in a post request.
 * 2.3.3. The system shall provide an interface enabling for conversion of currencies from and to on given amount.
 </details>
+
+<details>
+    <summary><b>2.4. Verify</b></summary>
+
+* 2.5.1. The system shall check whether the provided email is valid or not via using an external API.
+* 2.5.2. The system shall save the provided email to the database.
+* 2.5.3. The system shall list the previously saved emails to the screen.
+
+</details>
+
 
 # Non-Functional Requirements
 <details>
