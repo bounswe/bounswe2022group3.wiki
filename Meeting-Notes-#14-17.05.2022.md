@@ -40,14 +40,14 @@
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
 | Writing Non-Functional Requirements  | Nurlan Dadashov | 19.05.2022 | |
-| Writing User and System Requirements | Everyone lead: Muhamemt Şen |19.05.2022| |
+| Writing User and System Requirements | Everyone lead: Muhammet Şen |19.05.2022| |
 | Writing Executive Summary | Muhammet Şen |19.05.2022| |
 | Preparing Project Plan | Kadir Ersoy |19.05.2022| |
 | Evaluation of tools | Salim Kemal Tirit |19.05.2022| |
 | Summary | Everyone - Lead: Bilal Aytekin |19.05.2022| |
 | Documenting how to build and run the app | Muhammet Şen | 19.05.2022| |
-| Preparing use case diagrams | Everyone - lead: Burak Yilmaz | 19.05.2022| |
-| Preparing class diagrams | Everyone - lead: Muhammet Şen | 19.05.2022| |
-| Preparing sequence diagrams | Everyone - lead: Bengisu Takkin | 19.05.2022| |
+| Preparing use case diagrams | Everyone - lead: Burak Yilmaz | 19.05.2022| [#195](https://github.com/bounswe/bounswe2022group3/issues/195)|
+| Preparing class diagrams | Everyone - lead: Muhammet Şen | 19.05.2022| [#188](https://github.com/bounswe/bounswe2022group3/issues/188)|
+| Preparing sequence diagrams | Everyone - lead: Bengisu Takkin | 19.05.2022|[#189](https://github.com/bounswe/bounswe2022group3/issues/189) |
 | Creating a release in Github Releases | Burak Yilmaz | 20.05.2022| |
 
