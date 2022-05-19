@@ -1,3 +1,9 @@
+## Mehmet Gökberk Arslan
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|3 hours|Communication|
+|Researched public APIs|1.5 hours|Research|
+
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
 |---|---|---|
