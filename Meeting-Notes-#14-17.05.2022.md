@@ -41,7 +41,7 @@
 | --- | --- | --- | --- |
 | Writing Non-Functional Requirements  | Nurlan Dadashov | 19.05.2022 | [#185](https://github.com/bounswe/bounswe2022group3/issues/185)|
 | Writing User and System Requirements | Everyone lead: Muhammet Şen |19.05.2022| [#224](https://github.com/bounswe/bounswe2022group3/issues/224)|
-| Writing Executive Summary | Muhammet Şen |19.05.2022| |
+| Writing Executive Summary | Muhammet Şen |19.05.2022| [#234](https://github.com/bounswe/bounswe2022group3/issues/234)|
 | Preparing Project Plan | Kadir Ersoy |19.05.2022|[#215](https://github.com/bounswe/bounswe2022group3/issues/215) |
 | Evaluation of tools | Salim Kemal Tirit |19.05.2022| |
 | Summary | Everyone - Lead: Bilal Aytekin |19.05.2022|[#228](https://github.com/bounswe/bounswe2022group3/issues/228)|
