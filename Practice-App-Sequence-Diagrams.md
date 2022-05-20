@@ -46,3 +46,14 @@
 
 ### Search a Movie and Add It to the Watchlist - Bilal Aytekin
 ![uml](https://user-images.githubusercontent.com/44259352/169585776-4dd4099d-5b4c-4977-9693-e81892564178.png)
+
+
+### Verify Email - Bengisu Takkin
+![image](https://user-images.githubusercontent.com/63921045/169592962-2daec81b-4d4f-4882-8a98-51b7d1cb3ccc.png)
+
+
+### Save Email - Bengisu Takkin
+![image](https://user-images.githubusercontent.com/63921045/169593064-7306db98-5530-4739-9713-38585630b2da.png)
+
+### List Emails - Bengisu Takkin
+![image](https://user-images.githubusercontent.com/63921045/169593138-f058ac06-f341-4d40-b8c6-faaa2a499e66.png)
