@@ -197,6 +197,17 @@
 
 <details>
     <summary><b>2.9. Quiz</b></summary>
+
+* 2.9.1. System shall save all quizzes created by a user into database. 
+* 2.9.2. System shall ensure that a quiz is only visible to the user created it. 
+* 2.9.3. System shall provide an interface to view the users' saved quizzes.
+* 2.9.4. System shall provide an interface to view a quiz given its id.
+* 2.9.5. System shall provide an interface to choose multiple category, question amount and difficulty for a quiz.
+* 2.9.6. System shall provide an endpoint to create a quiz.
+* 2.9.7. System shall provide an endpoint to get a quiz.
+* 2.9.8. System shall provide an endpoint to get all quizzes of a user.
+* 2.9.9. System shall provide an endpoint to get available categories. 
+
 </details>
 
 <details>
