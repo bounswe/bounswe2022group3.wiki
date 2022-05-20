@@ -102,6 +102,13 @@
 
 <details>
     <summary><b>1.10. Quiz</b></summary>
+
+* 1.10.1. The user shall be able to create a quiz, choosing following properties of a quiz: number of questions, categories of questions, difficulty of questions.
+* 1.10.2. The user shall be able to view all of the quizzes that he/she created.
+* 1.10.3. The user shall be able to view questions of a quiz that he/she created.
+* 1.10.4. The user shall be able to view all of the quizzes that he/she created.
+* 1.10.5. The user shall be able to view available question categories.
+
 </details>
 
 <details>
