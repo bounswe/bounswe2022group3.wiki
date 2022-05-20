@@ -93,7 +93,7 @@
 <details>
     <summary><b>1.9. Articles</b></summary>
 
-* 1.9.1. The user shall be able to search artcicles by providing a keyword and clicking `Search` button.
+* 1.9.1. The user shall be able to search articles by providing a keyword and clicking `Search` button.
 * 1.9.2. The user shall be able to view the results of the articles found by the keyword.
 * 1.9.3. The user shall be able to see to see heading and url of the arcticle found. User shall be able to go to the page of the artcile by using the url provided.
 * 1.9.4.User shall be able to provide a start date and an end date to filter the results of articles published between given dates.
@@ -102,6 +102,13 @@
 
 <details>
     <summary><b>1.10. Quiz</b></summary>
+</details>
+
+<details>
+    <summary><b>1.11. Movies</b></summary>
+* 1.11.1. The user shall be able to search the [TheMovieDB](https://www.themoviedb.org) Database by providing a keyword.
+* 1.11.2. The user shall be able to add a movie to his/her watchlist by providing the full title of a movie.
+* 1.11.3. The user shall be able to view his/her current watchlist.
 </details>
 
 ## System Requirements
@@ -195,6 +202,12 @@
 * 2.8.5. The system shall provide endpoints to show saved keywords.
 </details> 
 
+<details>
+    <summary><b>2.11. Movies </b></summary>
+* 2.11.1. The system shall return the matching results after the user makes a search.
+* 2.11.2. The system shall add a movie to a user's watchlist when the user provides the movie's title.
+* 2.11.3. The system shall return the user's watchlist to the user on demand.
+</details> 
 
 # Non-Functional Requirements
 <details>
