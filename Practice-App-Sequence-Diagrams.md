@@ -43,3 +43,6 @@
 
 ### View Saved Quizzes - Hatice Şule Erkul
 ![viewallsequence](https://user-images.githubusercontent.com/56507424/169558087-1151f972-3766-41c4-b0cf-fa2f701d519e.png)
+
+### Search a Movie and Add It to the Watchlist - Bilal Aytekin
+![uml](https://user-images.githubusercontent.com/44259352/169585776-4dd4099d-5b4c-4977-9693-e81892564178.png)
