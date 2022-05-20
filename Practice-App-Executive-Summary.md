@@ -8,9 +8,14 @@ We prepared a practice-app that provides many different functionalities. Essenti
 We have many different sub-applications you can visit.
 - Playing chess
 - Analyzing Tweets
-- Checking currencies
+- Currency Converter
 - Listing cryptocurrency prices
-- **WIP**
+- Quiz Creator
+- Lyrics search
+- Posts 
+- Email verification
+- Watchlist
+- User Authentication
 
 ## Challenges we met
 - Free tier EC2 instances are not powerful enough to serve, even to build, modern server side rendered frameworks. We could not build our frontend since EC2 instance do not have enough ram and CPU credits to complete the process. We had to restart the instance via AWS console. Hence, we had to serve our application in development mode, without getting an optimized build.
@@ -18,7 +23,7 @@ We have many different sub-applications you can visit.
 - Using HTTP streams was required for `Chess` and `Twitter` sub-projects. We had a lot of truble to set up, use, and remove streams.
 - Some of the external APIs we used were not stable and caused a lot of debug sessions only to realize the problem was not in our project.
 ## Status of deliverables
-- Milestone Report:
+- Milestone Report: Done
 - Requirements:
   - [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements) - Done
 - Design:
@@ -26,6 +31,6 @@ We have many different sub-applications you can visit.
   - [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Class-Diagrams) - Done
   - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams) - Done
 - Release from Github: 
-- Code:
+- Code: Ready
 - Wiki: Up to date
 - Meeting Notes: Up to date
