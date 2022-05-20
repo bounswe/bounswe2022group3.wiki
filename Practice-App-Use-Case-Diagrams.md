@@ -6,3 +6,9 @@
 
 ### Currency Converter - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/169581170-6f8167da-9eb8-420b-aed5-6652106c810f.png)
+
+
+
+### Search Articles - Mertcan Özkan
+![Blank diagram (4)](https://user-images.githubusercontent.com/74208991/169581969-66cb98da-cce2-421a-b8bc-28661e4ac8bf.png)
+
