@@ -57,3 +57,14 @@
 
 ### List Emails - Bengisu Takkin
 ![image](https://user-images.githubusercontent.com/63921045/169593138-f058ac06-f341-4d40-b8c6-faaa2a499e66.png)
+
+### Search Lyrics - Salim Kemal Tirit
+![image](https://user-images.githubusercontent.com/64011660/169594917-dce4c4f8-1d1b-42f9-af11-3ff0430e2be4.png)
+
+### Save Lyrics - Salim Kemal Tirit
+![image](https://user-images.githubusercontent.com/64011660/169595011-1122b513-6122-47ae-aa9e-7bbfb4d58f66.png)
+
+### Show Saved Lyrics - Salim Kemal Tirit
+![image](https://user-images.githubusercontent.com/64011660/169595133-d4af0955-df39-4976-81da-83cc1d4063fa.png)
+
+
