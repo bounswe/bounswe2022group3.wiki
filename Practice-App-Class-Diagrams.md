@@ -9,3 +9,6 @@
 
 ### Currency Converter - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/169582039-3d3bd33a-35db-46d4-8404-af3477d49565.png)
+
+### Movie Class - Bilal Aytekin
+<img width="665" alt="Screen Shot 2022-05-20 at 20 55 15" src="https://user-images.githubusercontent.com/44259352/169585017-8e68fa47-3ab0-4254-b3ea-c058299d7a84.png">
