@@ -4,6 +4,11 @@
 |Setup the initial Frontend of Practice App |2 hours|Research, Implementation, Documentation|
 |Setup the initial Backend of Practice App |2 hours|Research, Implementation, Documentation|
 
+## Mehmet Gökberk Arslan
+|Task|Duration|Type of work|
+|---|---|---|
+| Holiday Week! | - | Relaxing |
+
 ## Hatice Şule Erkul
 
 |Task|Duration|Type of work|
