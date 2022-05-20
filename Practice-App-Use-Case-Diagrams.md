@@ -13,5 +13,9 @@
 ### Movies - Bilal Aytekin
 ![use-case](https://user-images.githubusercontent.com/44259352/169584978-b69baa8b-b827-4ae8-ba48-26508b2492b2.png)
 
+### Posts - Arif Akbaba
+![image](https://user-images.githubusercontent.com/66492431/169598085-496d0b18-8be5-4d94-8efd-68b6a18393a4.png)
+
+
 ### Quiz - Hatice Şule Erkul
 ![quiz usecase](https://user-images.githubusercontent.com/56507424/169558163-277872f0-2c92-4f44-80ca-82df6af59c80.PNG)
