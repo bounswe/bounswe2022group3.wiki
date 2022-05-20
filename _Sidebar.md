@@ -10,6 +10,9 @@
 ## Practice App
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements)
 * [Executive Summary](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Executive-Summary)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Use-Case-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams)
 ## Team Members
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
 * [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
