@@ -7,3 +7,5 @@
 ### Article Class - Mertcan Özkan
 ![Blank diagram (3)](https://user-images.githubusercontent.com/74208991/169576931-ba03daf8-5050-4af5-9de8-984bde11d78d.png)
 
+### Currency Converter - Burak Yılmaz
+![image](https://user-images.githubusercontent.com/46003469/169582039-3d3bd33a-35db-46d4-8404-af3477d49565.png)
