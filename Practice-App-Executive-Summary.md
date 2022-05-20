@@ -1,3 +1,4 @@
+# Executive Summary
 ## Summary of the overall project
 We prepared a practice-app that provides many different functionalities. Essentially, everyone created their endpoint, providing a separate functionality that they would like to work on. We decided on the API's we would like to use, then implemented on separate branches. Everything came together in the master branch with pull requests. 
 
@@ -30,7 +31,7 @@ We have many different sub-applications you can visit.
   - [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Use-Case-Diagrams) - Done
   - [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Class-Diagrams) - Done
   - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams) - Done
-- Release from Github: 
+- Release from Github:  Done
 - Code: Ready
 - Wiki: Up to date
 - Meeting Notes: Up to date
