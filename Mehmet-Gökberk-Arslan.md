@@ -28,4 +28,5 @@ Hello, my name is GÃ¶kberk and i am a junior computer engineering student at BoÄ
 * Implemented the required frontend and backend for the cryptocurrency API ([Issue#169](https://github.com/bounswe/bounswe2022group3/issues/169))
 * Implemented unit tests and prepared API documentation using swagger for the cryptocurrency API and then added them to my code ([Issue#209](https://github.com/bounswe/bounswe2022group3/issues/209))
 * Created a pull request to merge my code into master ([Pull#225](https://github.com/bounswe/bounswe2022group3/pull/225))
+* Attended all group meetings related to practice-app except one.
 
