@@ -20,3 +20,12 @@ Hello, my name is GÃ¶kberk and i am a junior computer engineering student at BoÄ
 * Wrote the evaluation of UML diagrams in the milestone report ([Issue#142](https://github.com/bounswe/bounswe2022group3/issues/142))
 * Filled in my part of the RAM ([Issue#134](https://github.com/bounswe/bounswe2022group3/issues/134))
 
+# The second list
+* Done research to learn and better understand the tools we are going to use for our implementation such as swagger, mongoDB and postman. The issue for the tools we have used: ([Issue#236](https://github.com/bounswe/bounswe2022group3/issues/236))
+* Decided to implement a cryptocurrency conversion API and learned express.js, next.js in order to implement my part of the practice-app ([Meeting Notes 13](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2313-09.05.2022))
+* Created requirements for the cryptocurrency functionality of the app ([Issue#226](https://github.com/bounswe/bounswe2022group3/issues/226))
+* Created UML diagrams cryptocurrency part of the app (Use case, class, sequence) ([Issue#208](https://github.com/bounswe/bounswe2022group3/issues/208))
+* Implemented the required frontend and backend for the cryptocurrency API ([Issue#169](https://github.com/bounswe/bounswe2022group3/issues/169))
+* Implemented unit tests and prepared API documentation using swagger for the cryptocurrency API and then added them to my code ([Issue#209](https://github.com/bounswe/bounswe2022group3/issues/209))
+* Created a pull request to merge my code into master ([Pull#225](https://github.com/bounswe/bounswe2022group3/pull/225))
+
