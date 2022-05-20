@@ -60,6 +60,7 @@
 * 1.5.2 The user shall be able to get a list view from the UI which shows the 5 most recent database insertions.
 
 </details>
+
 <details>
     <summary><b>1.6. Post</b></summary>
 
@@ -67,6 +68,7 @@
 * 1.6.2. The user shall be able to create post with given username , title and body.
 * 1.6.3. The user shall be able to save created post with given username , title and body.
 
+</details>
 
 ## System Requirements
 
