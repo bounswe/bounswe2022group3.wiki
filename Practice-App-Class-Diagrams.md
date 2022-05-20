@@ -12,3 +12,6 @@
 
 ### Movie Class - Bilal Aytekin
 <img width="665" alt="Screen Shot 2022-05-20 at 20 55 15" src="https://user-images.githubusercontent.com/44259352/169585017-8e68fa47-3ab0-4254-b3ea-c058299d7a84.png">
+
+### Quiz Class - Hatice Şule Erkul
+![quizclass](https://user-images.githubusercontent.com/56507424/169558181-47580cdc-0b39-4cdc-89de-2989d308b05d.PNG)
