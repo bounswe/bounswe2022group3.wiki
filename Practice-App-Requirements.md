@@ -158,6 +158,16 @@
 * 2.7.5. The system shall provide endpoints to calculate tweet analytisc.
 </details> 
 
+<details>
+    <summary><b>2.8. Lyrics</b></summary>
+
+* 2.8.1. The system will provide an interface enter search parameter to search lyrics.
+* 2.8.2. The system shall provide an interface to show the results of the search.
+* 2.8.3. The system shall provide an interface to show the saved lyrics.
+* 2.8.4. The system shall provide endpoints to make the search.
+* 2.8.5. The system shall provide endpoints to save lyrics.
+* 2.8.6. The system shall provide endpoints to show saved lyrics.
+</details> 
 
 # Non-Functional Requirements
 <details>
