@@ -13,3 +13,7 @@
 ### Login - Kadir Ersoy
 
 ![seq-log-pr](https://user-images.githubusercontent.com/49765256/169414329-7a264a9d-ebd8-4a24-a11b-6e2a6ee7d79e.png)
+
+### Tweet Analytics - Muhammet Şen
+
+![image](https://user-images.githubusercontent.com/15876225/169559174-60d95b20-4f42-492e-9452-b46f06585e14.png)
