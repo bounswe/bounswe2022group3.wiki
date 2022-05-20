@@ -34,6 +34,7 @@
   * opentdb.com Random Quiz API : Şule Erkul
   * Spotify API : Arif Akbaba
   * Auth0 API : Kadir Ersoy
+  * Article API : Mertcan Özkan
 * We decided to use `MongoDB` for database.
 * First idea for the practice-app is that we will have a main index page after login which will have buttons to redirect to the pages of each member.
 * So first assignments are :
