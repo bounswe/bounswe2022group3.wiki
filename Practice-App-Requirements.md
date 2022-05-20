@@ -102,9 +102,8 @@
 
 <details>
     <summary><b>1.10. Quiz</b></summary>
-
-
 </details>
+
 ## System Requirements
 
 <details>
@@ -181,6 +180,10 @@
 * 2.8.5. The system shall provide endpoints to save lyrics.
 * 2.8.6. The system shall provide endpoints to show saved lyrics.
 </details> 
+
+<details>
+    <summary><b>2.9. Quiz</b></summary>
+</details>
 
 # Non-Functional Requirements
 <details>
