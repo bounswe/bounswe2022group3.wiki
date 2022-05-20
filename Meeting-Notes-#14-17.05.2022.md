@@ -44,7 +44,7 @@
 | Writing Executive Summary | Muhammet Şen |19.05.2022| |
 | Preparing Project Plan | Kadir Ersoy |19.05.2022|[#215](https://github.com/bounswe/bounswe2022group3/issues/215) |
 | Evaluation of tools | Salim Kemal Tirit |19.05.2022| |
-| Summary | Everyone - Lead: Bilal Aytekin |19.05.2022| |
+| Summary | Everyone - Lead: Bilal Aytekin |19.05.2022|[#228](https://github.com/bounswe/bounswe2022group3/issues/228)|
 | Documenting how to build and run the app | Muhammet Şen | 19.05.2022| |
 | Preparing use case diagrams | Everyone - lead: Burak Yilmaz | 19.05.2022| [#195](https://github.com/bounswe/bounswe2022group3/issues/195)|
 | Preparing class diagrams | Everyone - lead: Muhammet Şen | 19.05.2022| [#188](https://github.com/bounswe/bounswe2022group3/issues/188)|
