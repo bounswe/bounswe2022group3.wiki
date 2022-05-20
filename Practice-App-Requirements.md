@@ -90,6 +90,15 @@
 * 1.8.5. The user shall be able to see the saved lyrics by clicking `Saved Lyrics` button. This action will direct user to a new tab where the saved lyrics of the user can be seen.
 
 </details>
+<details>
+    <summary><b>1.9. Articles</b></summary>
+
+* 1.8.1. The user shall be able to search artcicles by providing a keyword and clicking `Search` button.
+* 1.8.2. The user shall be able to view the results of the articles found by the keyword.
+* 1.8.3. The user shall be able to see to see heading and url of the arcticle found. User shall be able to go to the page of the artcile by using the url provided.
+* 1.8.4.User shall be able to provide a start date and an end date to filter the results of articles published between given dates.
+
+</details>
 
 
 ## System Requirements
