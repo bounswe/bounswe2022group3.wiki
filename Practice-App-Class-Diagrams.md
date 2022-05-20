@@ -3,3 +3,7 @@
 
 ### Cryptocurrency Class - Mehmet Gökberk Arslan
 ![image](https://user-images.githubusercontent.com/74207333/169561217-d7016550-3647-4c4b-9269-dae7ebda892e.png)
+
+### Article Class - Mertcan Özkan
+![Blank diagram (3)](https://user-images.githubusercontent.com/74208991/169576931-ba03daf8-5050-4af5-9de8-984bde11d78d.png)
+
