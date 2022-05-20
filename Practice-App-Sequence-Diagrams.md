@@ -6,10 +6,10 @@
 
 ![image](https://user-images.githubusercontent.com/45170430/169282114-1378c64e-4ab3-42f2-92bb-579e5392dcb9.png)
 
-### Register
+### Register - Kadir Ersoy
 
 ![seq_register-pr](https://user-images.githubusercontent.com/49765256/169412744-7575ca61-3146-4966-9b24-4505243af33e.png)
 
-### Login
+### Login - Kadir Ersoy
 
 ![seq-log-pr](https://user-images.githubusercontent.com/49765256/169414329-7a264a9d-ebd8-4a24-a11b-6e2a6ee7d79e.png)
