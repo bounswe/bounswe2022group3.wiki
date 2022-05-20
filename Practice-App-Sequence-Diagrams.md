@@ -17,3 +17,16 @@
 ### Tweet Analytics - Muhammet Şen
 
 ![image](https://user-images.githubusercontent.com/15876225/169559174-60d95b20-4f42-492e-9452-b46f06585e14.png)
+
+### Get cryptocurrency price - Mehmet Gökberk Arslan
+
+![image](https://user-images.githubusercontent.com/74207333/169560718-35980267-9f90-4933-a75a-c16ad82e9a42.png)
+
+### Get cryptocurrency price and insert it to the database - Mehmet Gökberk Arslan
+
+![image](https://user-images.githubusercontent.com/74207333/169560873-69151554-d469-479b-adf4-ababff24f88c.png)
+
+### Get the 5 most recent insertions from the database - Mehmet Gökberk Arslan
+
+![image](https://user-images.githubusercontent.com/74207333/169560977-cc96b00b-8b4e-4eef-b92d-cb0acc2128bf.png)
+
