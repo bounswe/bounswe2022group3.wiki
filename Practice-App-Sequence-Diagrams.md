@@ -38,3 +38,8 @@
 ### Currency Converter - Burak Yılmaz
 ![image](https://user-images.githubusercontent.com/46003469/169582851-db706666-7ced-47c2-ba54-ff8a6643bc3d.png)
 
+### Create Quiz - Hatice Şule Erkul
+![createquizsequence](https://user-images.githubusercontent.com/56507424/169558141-c2faf2ce-93f8-49dd-be71-84ae546700ea.png)
+
+### View Saved Quizzes - Hatice Şule Erkul
+![viewallsequence](https://user-images.githubusercontent.com/56507424/169558087-1151f972-3766-41c4-b0cf-fa2f701d519e.png)
