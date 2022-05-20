@@ -185,6 +185,17 @@
     <summary><b>2.9. Quiz</b></summary>
 </details>
 
+<details>
+    <summary><b>2.10. Articles </b></summary>
+
+* 2.8.1. The system will provide an interface enter search parameter keyword and two optinal parameters end date and start date to search article.
+* 2.8.2. The system shall provide an interface to show the results of the search.
+* 2.8.3. The system shall provide endpoints to make the search.
+* 2.8.4. The system shall provide endpoints to save keywords of the search.
+* 2.8.5. The system shall provide endpoints to show saved keywords.
+</details> 
+
+
 # Non-Functional Requirements
 <details>
   <summary><b>3.1. Accessibility and Availability</b></summary>
