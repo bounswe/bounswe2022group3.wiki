@@ -1,12 +1,16 @@
 ## Summary of the overall project
-
-
-## Status of the project 
+We prepared a practice-app that provides many different functionalities. Essentially, everyone created their endpoint, providing a separate functionality that they would like to work on. We decided on the API's we would like to use, then implemented on separate branches. Everything came together in the master branch with pull requests. 
 
 ## Deployment URLs
 - We have used Swagger to document our Rest API. You can see the Swagger UI [here](http://ec2-3-70-92-135.eu-central-1.compute.amazonaws.com/api-docs/)
 - Frontend: [Deployment](http://ec2-3-73-97-77.eu-central-1.compute.amazonaws.com/user/login)
 ## Basic Functionality 
+We have many different sub-applications you can visit.
+- Playing chess
+- Analyzing Tweets
+- Checking currencies
+- Listing cryptocurrency prices
+- **WIP**
 
 ## Challenges we met
 - Free tier EC2 instances are not powerful enough to serve, even to build, modern server side rendered frameworks. We could not build our frontend since EC2 instance do not have enough ram and CPU credits to complete the process. We had to restart the instance via AWS console. Hence, we had to serve our application in development mode, without getting an optimized build.
@@ -16,8 +20,12 @@
 ## Status of deliverables
 - Milestone Report:
 - Requirements:
+  - [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements) - Done
 - Design:
-- Release from Github:
+  - [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Use-Case-Diagrams) - Done
+  - [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Class-Diagrams) - Done
+  - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams) - Done
+- Release from Github: 
 - Code:
-- Wiki:
-- Meeting Notes:
+- Wiki: Up to date
+- Meeting Notes: Up to date
