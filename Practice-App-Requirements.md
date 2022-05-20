@@ -1,4 +1,5 @@
 ## Glossary
+- **Rule**: While the system fetchs real-time tweets, it specifically queries for the hashtag that have been registered to the system. Those hashtags are called rules. Although this may look like an unnecessary naming since hashtag and rule are the same thing, it is a design choice to be consistent with the Twitter API calls.
 
 
 # Functional Requirements
@@ -69,6 +70,15 @@
 * 1.6.3. The user shall be able to save created post with given username , title and body.
 
 </details>
+<details>
+    <summary><b>1.7. Tweet</b></summary>
+
+* 1.7.1. The user shall be able to view  previously created rules that the system will listen to.
+* 1.7.2. The user shall be able to create new rules.
+* 1.7.3. The user shall be able to trigger the system to listen for real time tweets.
+* 1.7.4. The user shall be able to get analytics for tweets that are related to the rules they chose.
+
+</details>
 
 ## System Requirements
 
@@ -124,6 +134,16 @@
 * 2.6.1. The system will provide a UI in list form to get all the posts..
 * 2.6.2. The system shall provide an interface to create post with given user name, title and body.
 * 2.6.3. The system shall provide an interface to save post with given user name, title and body in database.
+</details> 
+
+<details>
+    <summary><b>2.7. Tweet</b></summary>
+
+* 2.7.1. The system will provide an interface to view and add rules.
+* 2.7.2. The system shall provide an interface to demonstrate analytics via multiple charts.
+* 2.7.3. The system shall provide endpoints to view and create rules.
+* 2.7.4. The system shall provide endpoints to trigger the system to fetch tweets.
+* 2.7.5. The system shall provide endpoints to calculate tweet analytisc.
 </details> 
 
 
