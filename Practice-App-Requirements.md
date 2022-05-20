@@ -60,6 +60,12 @@
 * 1.5.2 The user shall be able to get a list view from the UI which shows the 5 most recent database insertions.
 
 </details>
+<details>
+    <summary><b>1.6. Post</b></summary>
+
+* 1.6.1. The user shall be able to view  all posts from external API.
+* 1.6.2. The user shall be able to create post with given username , title and body.
+* 1.6.3. The user shall be able to save created post with given username , title and body.
 
 
 ## System Requirements
@@ -109,6 +115,14 @@
 * 2.5.2 The system shall provide an interface to get the price of the chosen cryptocurrency relative to the chosen currency; to insert the price of a cryptocurrency, currency type and the price of that cryptocurrency relative to the currency type to the database; to view the 5 most recent additions into the database.
 
 </details>
+
+<details>
+    <summary><b>2.6. Post</b></summary>
+
+* 2.6.1. The system will provide a UI in list form to get all the posts..
+* 2.6.2. The system shall provide an interface to create post with given user name, title and body.
+* 2.6.3. The system shall provide an interface to save post with given user name, title and body in database.
+</details> 
 
 
 # Non-Functional Requirements
