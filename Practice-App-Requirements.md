@@ -80,6 +80,18 @@
 
 </details>
 
+<details>
+    <summary><b>1.8. Lyrics</b></summary>
+
+* 1.8.1. The user shall be able to search lyrics by providing a search parameter and clicking `Search` button.
+* 1.8.2. The user shall be able to see the results of the search in the same page.
+* 1.8.3. The user shall be able to see the lyrics by clicking to the `Go >` button or by clicking on the title in the index page or in the saved lyrics page. This action will direct user to a new tab where the lyrics of the song can be seen on genius' site.
+* 1.8.4. The user shall be able to save the lyrics by clicking `Save` button.
+* 1.8.5. The user shall be able to see the saved lyrics by clicking `Saved Lyrics` button. This action will direct user to a new tab where the saved lyrics of the user can be seen.
+
+</details>
+
+
 ## System Requirements
 
 <details>
