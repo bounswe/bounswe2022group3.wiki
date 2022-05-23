@@ -66,4 +66,4 @@
 * [Week 8 - 19.04.22 - 26.04.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-8-Personal-Efforts)
 * [Week 9 - 26.04.22 - 03.05.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-9-Personal-Efforts)
 * [Week 10 - 09.05.22 - 18.05.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-10-Personal-Efforts)
-* [Week 10 - 18.05.22 - 24.05.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-11-Personal-Efforts)
+* [Week 11 - 18.05.22 - 24.05.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-11-Personal-Efforts)
