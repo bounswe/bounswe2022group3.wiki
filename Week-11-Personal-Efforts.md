@@ -9,3 +9,4 @@
 |Swagger API Documentation [#222](https://github.com/bounswe/bounswe2022group3/issues/222)|1 hour|Documentation|
 |Use Case, Class, Sequence Diagrams Design for Users [#223](https://github.com/bounswe/bounswe2022group3/issues/223)|1 hour|Design|
 |Individual Report Prep [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|2 hour|Documentation|
+|Team Meetings for Milestone 2, combining all documents on github to a report |3 hours|Meeting, Documentation|
