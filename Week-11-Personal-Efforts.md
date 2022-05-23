@@ -11,6 +11,21 @@
 |Individual Report Prep [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|2 hours|Documentation|
 |Team Meetings for Milestone 2, combining all documents on github to a report |3 hours|Meeting, Documentation|
 
+## Bengisu Takkin
+|Task|Duration|Type of work|
+|---|---|---|
+|Research on NextJS and Express | 4-5 hours | Research |
+|Backend Implementation - [#175](https://github.com/bounswe/bounswe2022group3/issues/175)|8 hours|Implementation|
+|Frontend Implementation - [#175](https://github.com/bounswe/bounswe2022group3/issues/175)|8 hours|Implementation|
+|Writing Unit Tests [#216](https://github.com/bounswe/bounswe2022group3/issues/205)|6 hours|Implementation|
+|Pull Request Review [#199](https://github.com/bounswe/bounswe2022group3/pull/199)|2 hours|Review|
+|Handling github issues |2 hours|Documentation|
+|Documenting Requirements for users [#206](https://github.com/bounswe/bounswe2022group3/issues/206)|1 hour|Documentation|
+|Swagger API Documentation [#204](https://github.com/bounswe/bounswe2022group3/issues/204)|1 hour|Documentation|
+|Use Case, Class, Sequence Diagrams Design for Users [#251](https://github.com/bounswe/bounswe2022group3/issues/251)|2 hours|Design|
+|Individual Report Prep [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|3 hours|Documentation|
+|Team Meetings for Milestone 2, combining all documents on github to a report |3 hours|Meeting, Documentation|
+
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
 |---|---|---|
