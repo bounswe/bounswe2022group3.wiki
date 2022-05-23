@@ -8,5 +8,16 @@
 |Documenting Requirements for users [#217](https://github.com/bounswe/bounswe2022group3/issues/217)|1 hour|Documentation|
 |Swagger API Documentation [#222](https://github.com/bounswe/bounswe2022group3/issues/222)|1 hour|Documentation|
 |Use Case, Class, Sequence Diagrams Design for Users [#223](https://github.com/bounswe/bounswe2022group3/issues/223)|1 hour|Design|
-|Individual Report Prep [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|2 hour|Documentation|
+|Individual Report Prep [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|2 hours|Documentation|
 |Team Meetings for Milestone 2, combining all documents on github to a report |3 hours|Meeting, Documentation|
+
+## Mehmet Gökberk Arslan
+|Task|Duration|Type of work|
+|---|---|---|
+| Unit Tests for /Coin [#209](https://github.com/bounswe/bounswe2022group3/issues/209) | 5 hours | Implementation, Research |
+| Learning and using swagger for API documentation [#209](https://github.com/bounswe/bounswe2022group3/issues/209) | 3 hours | Research |
+| Documenting requirements for Cryptocurrency [#226](https://github.com/bounswe/bounswe2022group3/issues/226) | 30 mins | Documentation |
+| Use Case, Class, Sequence Diagrams Design for Cryptocurrency [#208](https://github.com/bounswe/bounswe2022group3/issues/208) | 1.5 hours | Design |
+| Individual Report Prep | 3 hours | Documentation |
+| Writing the Summary of My Own Work for the Group Submission [#228](https://github.com/bounswe/bounswe2022group3/issues/228) | 20 mins | Documentation |
+| Team Meetings for Milestone 2 | 3 hours | Meeting, Documentation |
