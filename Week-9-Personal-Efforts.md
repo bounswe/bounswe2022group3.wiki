@@ -29,3 +29,8 @@
 |Task|Duration|Type of work|
 |---|---|---|
 | Try to catch up | ∞ | Failing |
+
+## Muhammet Şen
+|Task|Duration|Type of work|
+|---|---|---|
+|Deploying a MongoDB instance in AWS EC2 |2 hours|Deployment|
