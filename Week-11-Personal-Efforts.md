@@ -79,3 +79,13 @@
 |Deciding on an external API to use in Practice App, Researched about different free APIs, after that I chose [Open Trivia DB API](https://opentdb.com/api_config.php). Brief explanation can be seen [here](https://github.com/bounswe/bounswe2022group3/issues/170)  |2.5 hours|Meeting, Documentation|
 |Studied Node.js and React (not yet documented. Crash courses I followed for node.js is [here](https://youtu.be/Oe421EPjeBE) and for React and Formik is [here](https://youtu.be/bU_eq8qyjic), [here](https://youtu.be/hQAHSlTtcmY), and [here](https://youtu.be/wOxP4k9f5rk) |10 hours|Meeting, Documentation|
 |Attended team meetings |4.5 hours|Meeting, Documentation|
+
+## Kadir Ersoy
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings |4.5 hours| Communication |
+|Researched Express unit testing and Developed unit tests for the server code [#177](https://github.com/bounswe/bounswe2022group3/issues/177)| 6 hours | Research, Implementation |
+|Documented endpoints using Swagger [#201](https://github.com/bounswe/bounswe2022group3/issues/201)| 2 hours | Implementation |
+|Documented User and System requirements for Chess [#186](https://github.com/bounswe/bounswe2022group3/issues/186) | 1 hours | Documentation |
+|Documented Non-functional requirements [#185](https://github.com/bounswe/bounswe2022group3/issues/185)| 30 mins | Implementation |
+|Designed Use case/Class/Sequence Diagrams for Chess feature [#202](https://github.com/bounswe/bounswe2022group3/issues/202)| 1.5 hours | Design |
