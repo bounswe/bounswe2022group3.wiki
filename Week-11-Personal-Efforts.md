@@ -111,3 +111,16 @@
 | Reviewed the pr [Practice App/Lyrics #253.](https://github.com/bounswe/bounswe2022group3/issues/253)| 30 minutes | Review, Communication |
 |Individual Report Prep [#255](https://github.com/bounswe/bounswe2022group3/issues/255)|2 hours|Documentation|
 | Attended all team meetings | 4.5 hours | Communication |
+
+
+## Mertcan Özkan
+|Task|Duration|Type of work|
+|---|---|---|
+|Research on NextJS and Express | 7-8 hours | Research |
+|Backend Implementation - [#227](https://github.com/bounswe/bounswe2022group3/issues/227)|8 hours|Implementation|
+|Frontend Implementation - [#227](https://github.com/bounswe/bounswe2022group3/issues/227)|8 hours|Implementation|
+|Handling github issues |2 hours|Documentation|
+|Documenting Requirements[#240](https://github.com/bounswe/bounswe2022group3/issues/240)|1 hour|Documentation|
+|Craeting use Case, Class, Sequence Diagrams  [#243](https://github.com/bounswe/bounswe2022group3/issues/243)|2 hours|Design|
+|Individual Report Preparation |3 hours|Documentation|
+|Team Meetings for Milestone 2, combining all documents on github to a report |4.5 hours|Meeting, Documentation|
