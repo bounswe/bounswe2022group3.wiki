@@ -64,3 +64,17 @@
 |Writing Executive Summary [#234](https://github.com/bounswe/bounswe2022group3/issues/234)|2 hours|Documentation|
 |Deployment of the practice-app, leading the process| 4 hours| Deployment|
 |Team Meetings for Milestone 2 |4.5 hours|Meeting, Documentation|
+
+## Hatice Şule Erkul
+|Task|Duration|Type of work|
+|---|---|---|
+|Issue[[#170]](https://github.com/bounswe/bounswe2022group3/issues/170) Implemented backend and fronent of quiz feature in practice app | 15  hours|Implementation|
+|Issue[[#210]](https://github.com/bounswe/bounswe2022group3/issues/210) Writing unit tests for backend |2 hours|Implementation, Testing|
+|Issue[[#211]](https://github.com/bounswe/bounswe2022group3/issues/211) Done API documentation on Swagger|2.5 hour|Documentation|
+|Issue[[#242]](https://github.com/bounswe/bounswe2022group3/issues/242) Wrote user and system requirements|1 hour|Documentation|
+|Issue[[#235]](https://github.com/bounswe/bounswe2022group3/issues/235) Created class, use case and sequence diagram|2 hours|Documentation, Design|
+|Issue[[#242]](https://github.com/bounswe/bounswe2022group3/issues/242) Wrote user and system requirements|1 hour|Documentation|
+|PR[[#200]](https://github.com/bounswe/bounswe2022group3/pull/200) Reviewed  @arfakbaba's pull request, tracked changes. |1 hour|Review|
+|PR[[#230]](https://github.com/bounswe/bounswe2022group3/pull/230#partial-pull-merging) Created pull request to merge my code into master & resolved conflicts |30 mins|Implementation|
+|Deciding on an external API to use in Practice App, Researched about different free APIs, after that I chose [Open Trivia DB API](https://opentdb.com/api_config.php). Brief explanation can be seen [here](https://github.com/bounswe/bounswe2022group3/issues/170)  |4.5 hours|Meeting, Documentation|
+|Attended team meetings |4.5 hours|Meeting, Documentation|
