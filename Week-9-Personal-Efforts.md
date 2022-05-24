@@ -34,3 +34,8 @@
 |Task|Duration|Type of work|
 |---|---|---|
 |Deploying a MongoDB instance in AWS EC2 |2 hours|Deployment|
+
+## Burak Yılmaz
+|Task|Duration|Type of work|
+|---|---|---|
+| Holiday Week! | - | Relaxing |
