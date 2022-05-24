@@ -41,3 +41,12 @@
 |Attended team meetings|2 hours|Communication|
 |Research on which API to use and acquiring Api Key--> [free currency converter](https://free.currencyconverterapi.com/) |1 hour| Research |
 |Research on React, NextJs, Express, NodeJs, Jest, Mocha and Supertest various documentation and Youtube tutorials | 15 hours | Research |
+
+
+
+## Mertcan Özkan
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|2 hours|Communication|
+|Research on which API to use and acquiring Api Key |1 hour| Research |
+|Research on React, NextJs, Express, NodeJs, Jest, read various documentations | 15 hours | Research |
