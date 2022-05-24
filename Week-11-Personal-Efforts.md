@@ -89,3 +89,25 @@
 |Documented User and System requirements for Chess [#186](https://github.com/bounswe/bounswe2022group3/issues/186) | 1 hours | Documentation |
 |Documented Non-functional requirements [#185](https://github.com/bounswe/bounswe2022group3/issues/185)| 30 mins | Implementation |
 |Designed Use case/Class/Sequence Diagrams for Chess feature [#202](https://github.com/bounswe/bounswe2022group3/issues/202)| 1.5 hours | Design |
+
+
+
+
+
+## Burak Yilmaz
+|Task|Duration|Type of work|
+|---|---|---|
+|Created a release for the practice-app [here #248.](https://github.com/bounswe/bounswe2022group3/issues/248) | 15 mins | Release |
+|Created class diagrams for currency [here #246.](https://github.com/bounswe/bounswe2022group3/issues/246) | 30 mins| Design, Documentation |
+|Created use case diagrams for currency [here #245.](https://github.com/bounswe/bounswe2022group3/issues/245) | 15mins | Design, Documentation |
+|Created sequence diagrams for currency [here #198.](https://github.com/bounswe/bounswe2022group3/issues/198) | 15 mins | Design, Documentation |
+|Documented user and system requirements for currency [here #197.](https://github.com/bounswe/bounswe2022group3/issues/197) | 30 mins | Documentation |
+|Documented API by Swagger for currency [here #194.](https://github.com/bounswe/bounswe2022group3/issues/194) | 1 hour | Documentation |
+|Created unit tests for currency [here #192.](https://github.com/bounswe/bounswe2022group3/issues/192) | 3 hours | Implementation |
+|Created backend for currency [here #191.](https://github.com/bounswe/bounswe2022group3/issues/191) | 4 hours | Implementation |
+|Created frontend for currency [here #190.](https://github.com/bounswe/bounswe2022group3/issues/190) | 2 hours | Implementation |
+| Reviewed the pr [Swagger Integration for Express #180.](https://github.com/bounswe/bounswe2022group3/issues/180) | 30 minutes | Review, Communication |
+| Reviewed the pr [Containerization #221.](https://github.com/bounswe/bounswe2022group3/issues/221) | 30 minutes | Review, Communication |
+| Reviewed the pr [Practice App/Lyrics #253.](https://github.com/bounswe/bounswe2022group3/issues/253)| 30 minutes | Review, Communication |
+|Individual Report Prep [#255](https://github.com/bounswe/bounswe2022group3/issues/255)|2 hours|Documentation|
+| Attended all team meetings | 4.5 hours | Communication |
