@@ -80,7 +80,7 @@
 |Studied Node.js and React (not yet documented. Crash courses I followed for node.js is [here](https://youtu.be/Oe421EPjeBE) and for React and Formik is [here](https://youtu.be/bU_eq8qyjic), [here](https://youtu.be/hQAHSlTtcmY), and [here](https://youtu.be/wOxP4k9f5rk) |10 hours|Meeting, Documentation|
 |Attended team meetings |4.5 hours|Meeting, Documentation|
 
-## Kadir Ersoy
+## Nurlan Dadashov
 |Task|Duration|Type of work|
 |---|---|---|
 |Attended team meetings |4.5 hours| Communication |
