@@ -121,3 +121,4 @@
 | Reviewed evaluations of deliverables for Milestone 1| 30 mins | Documentation |
 | Contributed to the making of Project Plan | 1 hour | Documentation |
 | Contributed to the composing of Milestone 1 | 1 hour | Documentation |
+|Wrote my weekly personal effort|15 min|Documentation|
