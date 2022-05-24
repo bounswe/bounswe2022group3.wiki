@@ -36,3 +36,17 @@
 | Individual Report Prep | 3 hours | Documentation |
 | Writing the Summary of My Own Work for the Group Submission [#228](https://github.com/bounswe/bounswe2022group3/issues/228) | 20 mins | Documentation |
 | Team Meetings for Milestone 2 | 3 hours | Meeting, Documentation |
+
+## Bilal Hamdi Aytekin
+|Task|Duration|Type of work|
+|---|---|---|
+|Learning the Framework| 2 Hours | Research |
+|Backend Implementation - /Movies [#174](https://github.com/bounswe/bounswe2022group3/issues/174)|10 hours|Implementation|
+|Frontend Implementation - /Movies [#174](https://github.com/bounswe/bounswe2022group3/issues/174)|6 hours|Implementation|
+|Unit Tests for /Movies [#174](https://github.com/bounswe/bounswe2022group3/issues/174)|1 hour|Implementation|
+|Pull Request Review [#193](https://github.com/bounswe/bounswe2022group3/pull/193)|1 hour|Review|
+|Documenting Requirements for watchlist [#207](https://github.com/bounswe/bounswe2022group3/issues/207)|1 hour|Documentation|
+|Swagger API Documentation [#174](https://github.com/bounswe/bounswe2022group3/issues/174)|1 hour|Documentation|
+|Drawing movies diagrams [#247](https://github.com/bounswe/bounswe2022group3/issues/247)|1 hour|Design|
+|Individual Report Preparation based on [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|3 hours|Documentation|
+|Team Meetings for Milestone 2 |3 hours|Meeting, Documentation|
