@@ -26,7 +26,7 @@
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
 |---|---|---|
-|Attended team meetings|4.5 hours|Communication|
+|Attended team meetings|2 hours|Communication|
 |Researched public chess APIs - Lichess API [#156](https://github.com/bounswe/bounswe2022group3/issues/156)|2 hours|Research |
 |Developed backend for game creation [#157](https://github.com/bounswe/bounswe2022group3/issues/157)|1 hour|Research, Implementation|
 |Developed frontend for game creation [#158](https://github.com/bounswe/bounswe2022group3/issues/158)|1 hour|Implementation|
