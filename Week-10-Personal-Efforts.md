@@ -23,4 +23,15 @@
 |Implementing endpoints for fetching and storing Tweets [#172](https://github.com/bounswe/bounswe2022group3/issues/172)  | 2 hours | Implementation|
 |Implementing mongo aggregation pipeline to analyze tweets [#173](https://github.com/bounswe/bounswe2022group3/issues/173)  | 2 hours | Implementation|
 
+## Nurlan Dadashov
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|4.5 hours|Communication|
+|Researched public chess APIs - Lichess API [#156](https://github.com/bounswe/bounswe2022group3/issues/156)|2 hours|Research |
+|Developed backend for game creation [#157](https://github.com/bounswe/bounswe2022group3/issues/157)|1 hour|Research, Implementation|
+|Developed frontend for game creation [#158](https://github.com/bounswe/bounswe2022group3/issues/158)|1 hour|Implementation|
+|Developed backend for playing chess game [#161](https://github.com/bounswe/bounswe2022group3/issues/161)|4 hours|Implementation|
+|Developed frontend for playing chess game [#162](https://github.com/bounswe/bounswe2022group3/issues/162)|2 hours|Implementation|
+|Developed backend for previous chess game [#163](https://github.com/bounswe/bounswe2022group3/issues/163)|4 hours|Implementation|
+|Developed frontend for previous chess game [#164](https://github.com/bounswe/bounswe2022group3/issues/164)|3 hours|Implementation|
 
