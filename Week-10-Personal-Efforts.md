@@ -39,4 +39,5 @@
 |Task|Duration|Type of work|
 |---|---|---|
 |Attended team meetings|2 hours|Communication|
+|Resarch on which API to use --> [free currency converter](https://free.currencyconverterapi.com/) |1 hour| Research |
 |Research on React, NextJs, Express, NodeJs, Jest, Mocha and Supertest various documentation and Youtube tutorials | 15 hours | Research |
