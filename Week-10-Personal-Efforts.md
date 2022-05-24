@@ -35,3 +35,8 @@
 |Developed backend for previous chess game [#163](https://github.com/bounswe/bounswe2022group3/issues/163)|4 hours|Implementation|
 |Developed frontend for previous chess game [#164](https://github.com/bounswe/bounswe2022group3/issues/164)|3 hours|Implementation|
 
+## Burak Yılmaz
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|2 hours|Communication|
+|Research on React, NextJs, Express, NodeJs, Jest, Mocha and Supertest various documentation and Youtube tutorials | 15 hours | Research |
