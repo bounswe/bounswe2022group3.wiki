@@ -76,5 +76,6 @@
 |Issue[[#242]](https://github.com/bounswe/bounswe2022group3/issues/242) Wrote user and system requirements|1 hour|Documentation|
 |PR[[#200]](https://github.com/bounswe/bounswe2022group3/pull/200) Reviewed  @arfakbaba's pull request, tracked changes. |1 hour|Review|
 |PR[[#230]](https://github.com/bounswe/bounswe2022group3/pull/230#partial-pull-merging) Created pull request to merge my code into master & resolved conflicts |30 mins|Implementation|
-|Deciding on an external API to use in Practice App, Researched about different free APIs, after that I chose [Open Trivia DB API](https://opentdb.com/api_config.php). Brief explanation can be seen [here](https://github.com/bounswe/bounswe2022group3/issues/170)  |4.5 hours|Meeting, Documentation|
+|Deciding on an external API to use in Practice App, Researched about different free APIs, after that I chose [Open Trivia DB API](https://opentdb.com/api_config.php). Brief explanation can be seen [here](https://github.com/bounswe/bounswe2022group3/issues/170)  |2.5 hours|Meeting, Documentation|
+|Studied Node.js and React (not yet documented. Crash courses I followed for node.js is [here](https://youtu.be/Oe421EPjeBE) and for React and Formik is [here](https://youtu.be/bU_eq8qyjic), [here](https://youtu.be/hQAHSlTtcmY), and [here](https://youtu.be/wOxP4k9f5rk) |10 hours|Meeting, Documentation|
 |Attended team meetings |4.5 hours|Meeting, Documentation|
