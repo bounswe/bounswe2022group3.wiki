@@ -50,3 +50,17 @@
 |Drawing movies diagrams [#247](https://github.com/bounswe/bounswe2022group3/issues/247)|1 hour|Design|
 |Individual Report Preparation based on [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|3 hours|Documentation|
 |Team Meetings for Milestone 2 |4.5 hours|Meeting, Documentation|
+
+## Muhammet Şen
+|Task|Duration|Type of work|
+|---|---|---|
+|Integrating Swagger for Express [#178](https://github.com/bounswe/bounswe2022group3/issues/178)|2 hours|Implementation|
+|Writing unit tests for backend [#183](https://github.com/bounswe/bounswe2022group3/issues/183)|3 hours|Implementation, Testing|
+|Following and reviewing statuses of class diagrams [#188](https://github.com/bounswe/bounswe2022group3/issues/188)|30 mins|Review|
+|Designing diagrams for Tweet [#203](https://github.com/bounswe/bounswe2022group3/issues/203)|30 mins|Design|
+|Containerization of the application [#220](https://github.com/bounswe/bounswe2022group3/issues/220)|3 hours|Deployment|
+|Following and reviewing statuses of requirements [#224](https://github.com/bounswe/bounswe2022group3/issues/224)|30 mins|Review|
+|Documenting User and System Requirements for Tweets [#233](https://github.com/bounswe/bounswe2022group3/issues/233)|30 mins|Documentation|
+|Writing Executive Summary [#234](https://github.com/bounswe/bounswe2022group3/issues/234)|2 hours|Documentation|
+|Deployment of the practice-app, leading the process| 4 hours| Deployment|
+|Team Meetings for Milestone 2 |4.5 hours|Meeting, Documentation|
