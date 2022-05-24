@@ -117,8 +117,7 @@
 | Attended milestone 1 meetings ([meeting_11](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2311-14.04.2022), [#132](https://github.com/bounswe/bounswe2022group3/issues/132))| 4 hours | Communication |
 | Filled RAM for Milestone 1 [#134](https://github.com/bounswe/bounswe2022group3/issues/134)| 20 mins | Documentation |
 | Wrote personal effort for Milestone 1 [#146](https://github.com/bounswe/bounswe2022group3/issues/146)| 30 mins | Documentation |
+| Wrote the evaluation of project repository [#143](https://github.com/bounswe/bounswe2022group3/issues/143)| 1 hour | Documentation |
 | Reviewed evaluations of deliverables for Milestone 1| 30 mins | Documentation |
-| Contrıbuted on makıng of Project Plan | 1 hour | Documentation |
-| Contributed on composal of Milestone 1 | 1 hour | Documentation |
-| Contributed to the composal of Milestone 1 | 1 hour | Documentation |
-
+| Contributed to the making of Project Plan | 1 hour | Documentation |
+| Contributed to the composing of Milestone 1 | 1 hour | Documentation |
