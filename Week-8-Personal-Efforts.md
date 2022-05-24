@@ -16,6 +16,12 @@
 |Attended team meetings|3 hours|Communication|
 |Researched public APIs|2 hours|Research|
 
+## Burak Yılmaz
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended team meetings|3 hours|Communication|
+|Researched public APIs|2 hours|Research|
+
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
 |---|---|---|
