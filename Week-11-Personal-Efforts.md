@@ -9,7 +9,7 @@
 |Swagger API Documentation [#222](https://github.com/bounswe/bounswe2022group3/issues/222)|1 hour|Documentation|
 |Use Case, Class, Sequence Diagrams Design for Users [#223](https://github.com/bounswe/bounswe2022group3/issues/223)|1 hour|Design|
 |Individual Report Prep [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|2 hours|Documentation|
-|Team Meetings for Milestone 2, combining all documents on github to a report |3 hours|Meeting, Documentation|
+|Team Meetings for Milestone 2, combining all documents on github to a report |4.5 hours|Meeting, Documentation|
 
 ## Bengisu Takkin
 |Task|Duration|Type of work|
@@ -24,7 +24,7 @@
 |Swagger API Documentation [#204](https://github.com/bounswe/bounswe2022group3/issues/204)|1 hour|Documentation|
 |Use Case, Class, Sequence Diagrams Design for Users [#251](https://github.com/bounswe/bounswe2022group3/issues/251)|2 hours|Design|
 |Individual Report Prep [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|3 hours|Documentation|
-|Team Meetings for Milestone 2, combining all documents on github to a report |3 hours|Meeting, Documentation|
+|Team Meetings for Milestone 2, combining all documents on github to a report |4.5 hours|Meeting, Documentation|
 
 ## Mehmet Gökberk Arslan
 |Task|Duration|Type of work|
@@ -35,7 +35,7 @@
 | Use Case, Class, Sequence Diagrams Design for Cryptocurrency [#208](https://github.com/bounswe/bounswe2022group3/issues/208) | 1.5 hours | Design |
 | Individual Report Prep | 3 hours | Documentation |
 | Writing the Summary of My Own Work for the Group Submission [#228](https://github.com/bounswe/bounswe2022group3/issues/228) | 20 mins | Documentation |
-| Team Meetings for Milestone 2 | 3 hours | Meeting, Documentation |
+| Team Meetings for Milestone 2 | 4.5 hours | Meeting, Documentation |
 
 ## Bilal Hamdi Aytekin
 |Task|Duration|Type of work|
@@ -49,4 +49,4 @@
 |Swagger API Documentation [#174](https://github.com/bounswe/bounswe2022group3/issues/174)|1 hour|Documentation|
 |Drawing movies diagrams [#247](https://github.com/bounswe/bounswe2022group3/issues/247)|1 hour|Design|
 |Individual Report Preparation based on [#241](https://github.com/bounswe/bounswe2022group3/issues/241)|3 hours|Documentation|
-|Team Meetings for Milestone 2 |3 hours|Meeting, Documentation|
+|Team Meetings for Milestone 2 |4.5 hours|Meeting, Documentation|
