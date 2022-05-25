@@ -124,3 +124,16 @@
 |Craeting use Case, Class, Sequence Diagrams  [#243](https://github.com/bounswe/bounswe2022group3/issues/243)|2 hours|Design|
 |Individual Report Preparation |3 hours|Documentation|
 |Team Meetings for Milestone 2, combining all documents on github to a report |4.5 hours|Meeting, Documentation|
+
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+|Created requirements for the post functionality of the app ([#226](https://github.com/bounswe/bounswe2022group3/issues/229)|5 hour|Research|
+|Prepared API documentation using swagger for the gorest API and then added them to my code ([#231](https://github.com/bounswe/bounswe2022group3/issues/231)|5  hour|Implementation|
+|Implemented unit tests ([#232](https://github.com/bounswe/bounswe2022group3/issues/232))|5  hour|Implementation|
+|Created a pull request to merge my code into master ([Pull#200](https://github.com/bounswe/bounswe2022group3/pull/200)| 2 hour|Research|
+| Created UML diagrams post part of the app (Use case, class, sequence) ([#218](https://github.com/bounswe/bounswe2022group3/issues/218)| 2 hour|Communication|
+|Individual Report Prep|3 hour|Documentation|
+|Team Meetings for Milestone 2|4.5 hours|Meeting, Documentation|
+|Writing the Summary of My Own Work|30 min|Documentation|
+|Attended team meetings| 4 hour|Communication|
