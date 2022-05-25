@@ -50,3 +50,12 @@
 |Attended team meetings|2 hours|Communication|
 |Research on which API to use and acquiring Api Key |1 hour| Research |
 |Research on React, NextJs, Express, NodeJs, Jest, read various documentations | 15 hours | Research |
+
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+|Done research to learn and understand the tools we are going to use for our implementation such as swagger, mongoDB and postman/|5 hour|Research|
+|Implemented the required frontend ([#187](https://github.com/bounswe/bounswe2022group3/issues/187))|5  hour|Implementation|
+|Implemented the required backend([#187](https://github.com/bounswe/bounswe2022group3/issues/187))|5  hour|Implementation|
+|Deciding on which API to use| 2 hour|Research|
+|Attended team meetings| 2 hour|Communication|
