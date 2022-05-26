@@ -39,3 +39,8 @@
 |Task|Duration|Type of work|
 |---|---|---|
 | Holiday Week! | - | Relaxing |
+
+## Salim Kemal Tirit
+|Task|Duration|Type of work|
+|---|---|---|
+| Holiday Week! | - | Relaxing |
