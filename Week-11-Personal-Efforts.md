@@ -137,3 +137,18 @@
 |Team Meetings for Milestone 2|4.5 hours|Meeting, Documentation|
 |Writing the Summary of My Own Work|30 min|Documentation|
 |Attended team meetings| 4 hour|Communication|
+
+## Salim Kemal Tirit
+|Task|Duration|Type of work|
+|---|---|---|
+|Researched about different free APIs, after that I chose [Genius](https://docs.genius.com/) | 4-5 hours | Research |
+|Created class diagrams for Lyrics |1 hour|Design|
+|Created use case diagrams for Lyrics |1 hour|Design|
+|Created sequence diagrams for Lyrics |1 hour|Design|
+|Documented user and system requirements for Lyrics |1 hour|Documentation|
+|Reviewed @Brunettow 's [API (Email Verifier)](https://github.com/bounswe/bounswe2022group3/issues/228) https://github.com/bounswe/bounswe2022group3/issues/175 | 30 mins | Review, Documentation |
+|Documented the API by Swagger for Lyrics |1 hour|Documentation|
+|Created unit tests for Lyrics |6 hours|Implementation|
+|Created backend for Lyrics |8 hours|Implementation|
+|Created frontend for Lyrics |8 hours|Implementation|
+|Attended team meetings | 4 hours | Communicition| 
