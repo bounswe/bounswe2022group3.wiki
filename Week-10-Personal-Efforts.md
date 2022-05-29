@@ -15,6 +15,13 @@
 |Backend Implementation - Cryptocurrency [#169](https://github.com/bounswe/bounswe2022group3/issues/169) | 8 hours | Implementation |
 |Frontend Implementation - Cryptocurrency [#169](https://github.com/bounswe/bounswe2022group3/issues/169) | 4 hours | Implementation |
 
+## Bengisu Takkin
+|Task|Duration|Type of work|
+|---|---|---|
+|Research on which API to use| 1 hour | Research |
+|Research on RestAPI, NextJS, Express, mongoDB, testing etc. from various Youtube videos | 10 hours | Research |
+|Designing the personal API | 2 hours | Design |
+
 ## Muhammet Şen
 |Task|Duration|Type of work|
 |---|---|---|
