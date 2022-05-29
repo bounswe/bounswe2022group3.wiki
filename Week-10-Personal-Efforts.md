@@ -66,3 +66,12 @@
 |Implemented the required backend([#187](https://github.com/bounswe/bounswe2022group3/issues/187))|5  hour|Implementation|
 |Deciding on which API to use| 2 hour|Research|
 |Attended team meetings| 2 hour|Communication|
+
+## Salim Kemal Tirit
+|Task|Duration|Type of work|
+|---|---|---|
+|Research on which API to use| 1 hour | Research |
+|Research on RestAPI, NextJS, Express, MongoDB, testing, etc. from various Youtube videos | 10 hours | Research |
+|Designing the personal API | 2 hours | Design |
+|Attended team meetings| 1 hour|Communication|
+
