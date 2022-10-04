@@ -1,4 +1,5 @@
 ## Project
+
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements)
 * [Questions about Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Questions-to-Customer)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group3/wiki/User-Scenarios-and-Mockups)
@@ -7,13 +8,17 @@
   * [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Class-Diagrams)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Sequence-Diagrams)
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
+
 ## Practice App
+
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements)
 * [Executive Summary](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Executive-Summary)
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Use-Case-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams)
+
 ## Team Members
+
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
 * [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
 * [Mehmet Gökberk Arslan](https://github.com/bounswe/bounswe2022group3/wiki/Mehmet-G%C3%B6kberk-Arslan)
@@ -26,9 +31,14 @@
 * [Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
 * [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
 * [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
+* [Furkan Akkurt](https://github.com/bounswe/bounswe2022group3/wiki/Furkan-Akkurt)
+
 ## Communication
+
 * [Communication Plan](https://github.com/bounswe/bounswe2022group3/wiki/Communication-Plan)
+
 ## Meeting Notes
+
 * [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022)
 * [Week 2 - 11.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-11.03.2022)
 * [Week 2 - 13.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-13.03.2022)
@@ -47,15 +57,18 @@
 * [Week 11 - 17.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2314-17.05.2022)
 
 ## Research
+
 * [Favorite Repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories)
 * [About Git](https://github.com/bounswe/bounswe2022group3/wiki/About-Git)
 
 ## Templates
+
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-Template)
 * [Personal Effort Template](https://github.com/bounswe/bounswe2022group3/wiki/Personal-Effort-Template)
 * [Issue Template](https://github.com/bounswe/bounswe2022group3/wiki/Issue-Template)
 
 ## Personal Effort
+
 * [Week 1 - 01.03.22 - 08.03.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-1---Personal-Efforts)
 * [Week 2 - 08.03.22 - 15.03.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-2--Personal-Efforts)
 * [Week 3 - 15.03.22 - 22.03.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-3--Personal-Efforts)
