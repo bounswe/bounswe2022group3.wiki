@@ -1,15 +1,19 @@
-## Welcome 
-We are Group 3 from BOUN CMPE 352 Software Engineering course. 
+## Welcome
 
-You can find information about our work from the sidebar. 
+We are Group 3 from BOUN CMPE 352/451 Software Engineering course. 
+
+You can find information about our work from the sidebar on the right. 
 
 ## Project
+
 This project aims to create an e-learning platform that is motivated by learning rather than getting a grade. In this project, a learner will enroll in a learning experience where s/he will utilize resources and solve problems. Communication channels will support asking and answering questions, discussing ideas, and sharing resources, [more details.](https://github.com/bounswe/bounswe2022group3/blob/master/Project1-OLP.pdf)
 
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements)
 * [Questions about Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Questions-to-Customer)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group3/wiki/User-Scenarios-and-Mockups)
+
 ## Practice App
+
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements)
 * [Executive Summary](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Executive-Summary)
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Use-Case-Diagrams)
@@ -17,6 +21,7 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams)
 
 ## Team Members
+
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
 * [Arif Akbaba](https://github.com/bounswe/bounswe2022group3/wiki/Arif-Akbaba)
 * [Mehmet Gökberk Arslan](https://github.com/bounswe/bounswe2022group3/wiki/Mehmet-G%C3%B6kberk-Arslan)
@@ -29,8 +34,10 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
 * [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
 * [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
+* [Furkan Akkurt](https://github.com/bounswe/bounswe2022group3/wiki/Furkan-Akkurt)
 
-## Meeting
+## Meetings
+
 Weekly meetings are held at PS hours on Wednesdays and at 20:00 on Fridays. 
 
 * [Week 1 - 04.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231--04.03.2022)
