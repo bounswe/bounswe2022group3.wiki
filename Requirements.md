@@ -12,13 +12,13 @@
 - **Communication channel**: A platform users can use to get in touch.
 - **Course**: Structured educational content that is uploaded by lecturers.
 - **Course Content:** A part of a course that consists of a part of the course material. It can be only text or supported with audiovisual media.
-- **Discussion:** A forum-like post inside courses that is used to ask questions, exchange information.
+- **Discussion:** A forum-like post inside courses that is used to ask questions or exchange information.
 - **Event**: Planned organization in which the attendees are users of this platform.
-- **Feedback:** A text consisting of thoughts of enrolled learners’ of a course  about that course.
+- **Feedback:** A text consisting of thoughts of enrolled learners of a course  about that course.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
-- **Interests**: A user’s preferred topics, and courses.
+- **Interests**: A user's preferred topics, and courses.
 - **Interface**: The graphical platform provided by this application to supply users with ease of use.
-- **Knowledge**: A user’s previous experience consisting of given courses if the user is a lecturer and completed courses if the user is learner.
+- **Knowledge**: A user's previous experience consisting of given courses if the user is a lecturer and completed courses if the user is learner.
 - **Learner**: The type of user that is enrolled in a course.
 - **Lecturer**: Users that can create courses, have admin privileges on the courses they created, such as; uploading content, creating events, creating polls.
 - **Note Taking**: The act of recording information.
@@ -31,7 +31,7 @@
 - **Private Profile**: A profile page that is only visible to that user's followers.
 - **Rating:**  A point from 1 to 5, of a course or a user that has created courses.
 - **Recommendation**: The component of the application that can provide suggestions according to a user's past activities, interests, and followings.
-- **Reputation**: Degree of a lecturer’s past achievements, experience and influence on others.
+- **Reputation**: Degree of a lecturer's past achievements, experience and influence on others.
 - **Users**: People who are registered to the application and using it.
 - **Semantic resources**: Resources that have correlation between their meaning.
 - **Tag**: Identification labels of topics, and courses.
@@ -75,7 +75,7 @@
 * 1.3.5. Users shall be able to use the search engine (described in 2.5.)
 * 1.3.6. Users shall be able to use the annotation features (described in 2.6.)
 * 1.3.7. Users shall enroll to any course they want to.
-* 1.3.8. Users shall be able to open a course in any subject, they don’t need to prove any document regarding their experience on the topic. The user becomes the lecturer of the course s/he opened.
+* 1.3.8. Users shall be able to open a course in any subject, they don't need to prove any document regarding their experience on the topic. The user becomes the lecturer of the course s/he opened.
     * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
     * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
          * 1.3.8.2.1. If the event is private, lecturer has to provide list of learners who can attend the event. These users shall be notified.
@@ -109,9 +109,9 @@
 		* 2.1.2.2.4. The system shall allow a lecturer to add more badges to the badge list of the course they created.
 		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
-		* 2.1.2.3.1. System shall keep an interests’ section in the profile page.
+		* 2.1.2.3.1. System shall keep an interests section in the profile page.
 		* 2.1.2.3.2. System shall keep a predefined list for the possible interests a user may have.
-			* 2.1.2.3.2.1. System shall promote users to choose from this list to define their interests' .
+			* 2.1.2.3.2.1. System shall promote users to choose from this list to define their interests.
 			* 2.1.2.3.2.2. Interests page shall be created based on the selection of user from this list.
 	* 2.1.2.4. Activities
 		* 2.1.2.4.1. System shall keep an activities section for each user .
