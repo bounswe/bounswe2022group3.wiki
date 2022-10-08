@@ -16,11 +16,11 @@
 - **Event**: Planned organization in which the attendees are users of this platform.
 - **Feedback:** A text consisting of thoughts of enrolled learners of a course  about that course.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
-- **Interests**: A user's preferred topics, and courses.
+- **Interests**: A user's preferred topics and courses.
 - **Interface**: The graphical platform provided by this application to supply users with ease of use.
 - **Knowledge**: A user's previous experience consisting of given courses if the user is a lecturer and completed courses if the user is learner.
 - **Learner**: The type of user that is enrolled in a course.
-- **Lecturer**: Users that can create courses, have admin privileges on the courses they created, such as; uploading content, creating events, creating polls.
+- **Lecturer**: Users that can create courses and have admin privileges on the courses they created, such as uploading content, creating events and creating polls.
 - **Note Taking**: The act of recording information.
 - **Meeting**: An assembly of users, created by users.
 - **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
@@ -34,7 +34,7 @@
 - **Reputation**: Degree of a lecturer's past achievements, experience and influence on others.
 - **Users**: People who are registered to the application and using it.
 - **Semantic resources**: Resources that have correlation between their meaning.
-- **Tag**: Identification labels of topics, and courses.
+- **Tag**: Identification labels of topics and courses.
 - **Topic:** A label that describes which category a course belongs to. 
 
 # Functional Requirements
