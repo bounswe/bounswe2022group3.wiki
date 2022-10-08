@@ -42,18 +42,18 @@
 <details>
   <summary><b>1.1 Account Features</b></summary>
   
-  * 1.1.1 Registration 	
+* 1.1.1 Registration 	
     *  1.1.1.1. Users shall be able to register using a valid and unique email address, a username, and a password as defined in the security section.
         *  1.1.1.1.1. Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email.
-    *  1.1.1.2. Users shall be able to register using their Facebook, Twitter, Google account.
+    *  1.1.1.2. Users shall be able to register using their Facebook, Twitter or Google account.
 * 1.1.2 Log In
     * 1.1.2.1. Users shall be able to log into their account using their email and password combination.
-    * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter, Google account (if they have previously completed 1.1.1.2.).
+    * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter or Google account (if they have previously completed 1.1.1.2.).
     * 1.1.2.3. If a user enters their password wrong three times while logging in, they shall reset their password using their email.
     * 1.1.2.4. Users shall be able to reset their password via email verification by clicking Forget Password button.
     * 1.1.2.5. Users shall be able to change their password by using the profile settings page.
 * 1.1.3 Log Out
-    * 1.1.3.1 Users shall be able to log out from their account.
+    * 1.1.3.1 Users shall be able to log out of their account.
 </details>
 
 <details>
@@ -66,32 +66,32 @@
 <details>
   <summary><b>1.3. User Actions</b></summary>
 
-* 1.3.1. Users shall be able to block other users.(described in 3.3.6)
-* 1.3.2. Users shall be able to follow other users.(described in 2.1.3)
-* 1.3.3. Users shall be able to use the communication channel (described in 2.2.)
-  * 1.3.3.1. Users shall be able to open a discussion post to ask questions.
-  * 1.3.3.2. Users shall be able to make a comment to an existing question.
-* 1.3.4. Users shall be able to use the note taking features (described in 2.3.)
+* 1.3.1. Users shall be able to block other users. (described in 3.3.6)
+* 1.3.2. Users shall be able to follow other users. (described in 2.1.3)
+* 1.3.3. Users shall be able to use the communication channel. (described in 2.2.)
+    * 1.3.3.1. Users shall be able to open a discussion post to ask questions.
+    * 1.3.3.2. Users shall be able to make a comment to an existing question.
+* 1.3.4. Users shall be able to use the note taking features. (described in 2.3.)
 * 1.3.5. Users shall be able to use the search engine (described in 2.5.)
-* 1.3.6. Users shall be able to use the annotation features (described in 2.6.)
+* 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
 * 1.3.7. Users shall enroll to any course they want to.
-* 1.3.8. Users shall be able to open a course in any subject, they don't need to prove any document regarding their experience on the topic. The user becomes the lecturer of the course s/he opened.
-    * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonimity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
-    * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, free or needs a fee to enter. 
-         * 1.3.8.2.1. If the event is private, lecturer has to provide list of learners who can attend the event. These users shall be notified.
-    * 1.3.8.3. The lecturer has the right to edit details (date/time, title, description, location, quota, list of attendees, fee) of the event.
-    * 1.3.8.4. The lecturer has the right to cancel the event.
+* 1.3.8. Users shall be able to open a course in any subject and they don't need to provide any document regarding their experience on the topic. The user shall become the lecturer of the course s/he opened.
+    * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
+    * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, and it can be free or require a fee to enroll.
+         * 1.3.8.2.1. If the event is private, the lecturer shall have to provide the list of learners who can attend the event. These users shall be notified.
+    * 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota, list of attendees, fee) of the event.
+    * 1.3.8.4. The lecturer shall have the right to cancel the event.
 * 1.3.9. Users shall be able to delete their accounts.
 * 1.3.10. Users shall be able to change their password by visiting the settings on the profile page.
 * 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
-* 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between 1-5 and an optional text explaining their thoughts, to the classes they have enrolled.
+* 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between 1-5 and an optional text explaining their thoughts, to the classes they have enrolled in.
 </details>
 
 <details>
   <summary><b>1.4. Admin User</b></summary>
 
 * 1.4.1. Admins shall be able to ban users for inconvenient behaviors.
-* 1.4.2. Admins shall be able to delete inconvenient comments and articles.
+* 1.4.2. Admins shall be able to delete inappropriate comments and articles.
 </details>
 
 ## System Requirements
