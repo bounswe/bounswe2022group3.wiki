@@ -8,7 +8,7 @@
 - **Banning a user:** Taking away a user's access to the platform.
 - **Bio**: “About me” section of a user.
 - **Chapter:** A part of a course that consists of course contents, if a user completes a chapter, that has a badge  they will receive a badge
-- **Comment**: A text that typed down by users when they reply, mention or thread messages.
+- **Comment**: A text typed down by users when they reply, mention or thread messages.
 - **Communication channel**: A platform users can use to get in touch.
 - **Course**: Structured educational content that is uploaded by lecturers.
 - **Course Content:** A part of a course that consists of a part of the course material. It can be only text or supported with audovisial media.
