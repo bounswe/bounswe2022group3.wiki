@@ -11,9 +11,9 @@
 - **Comment**: A text typed down by users when they reply, mention or thread messages.
 - **Communication channel**: A platform users can use to get in touch.
 - **Course**: Structured educational content that is uploaded by lecturers.
-- **Course Content:** A part of a course that consists of a part of the course material. It can be only text or supported with audovisial media.
+- **Course Content:** A part of a course that consists of a part of the course material. It can be only text or supported with audiovisual media.
 - **Discussion:** A forum-like post inside courses that is used to ask questions, exchange information.
-- **Event**: Planned organisation in which the attendees are users of this platform.
+- **Event**: Planned organization in which the attendees are users of this platform.
 - **Feedback:** A text consisting of thoughts of enrolled learners’ of a course  about that course.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Interests**: A user’s preferred topics, and courses.
@@ -90,7 +90,7 @@
 <details>
   <summary><b>1.4. Admin User</b></summary>
 
-* 1.4.1. Admins shall be able to ban users for inconvenient behaviours.
+* 1.4.1. Admins shall be able to ban users for inconvenient behaviors.
 * 1.4.2. Admins shall be able to delete inconvenient comments and articles.
 </details>
 
@@ -110,7 +110,7 @@
 		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
 		* 2.1.2.3.1. System shall keep an interests’ section in the profile page.
-		* 2.1.2.3.2. System shall keep a predifened list for the possible interests a user may have.
+		* 2.1.2.3.2. System shall keep a predefined list for the possible interests a user may have.
 			* 2.1.2.3.2.1. System shall promote users to choose from this list to define their interests' .
 			* 2.1.2.3.2.2. Interests page shall be created based on the selection of user from this list.
 	* 2.1.2.4. Activities
@@ -119,13 +119,13 @@
 		* 2.1.2.4.3. System shall update the activities page when at least one of the following happens: learner joins a meeting,  learner completes a course or a section of it, learner enrolls in a new course, learner drops a course, learner attends a quiz.
 		* 2.1.2.4.4. System shall update the activities page when at least one of the following happens if user is also a lecturer in a course: lecturer arranges a meeting or joins one, lecturer opens a new course, lecturer closes a course, lecturer opens a quiz for one course.
 	* 2.1.2.5. Monitoring
-		* 2.1.2.5.1. System shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course, how many quizes the learner have attended so far for each course.
+		* 2.1.2.5.1. System shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course, how many quizzes the learner have attended so far for each course.
 		* 2.1.2.5.2. System shall keep a monitoring page section for every course that the learner takes.
 		* 2.1.2.5.3. If learner drops a course, its monitoring record shall be erased.
-		* 2.1.2.5.4. If user is also a lecturer, following statistics shall be kept by the system about each course that user gives: how many users have enrolled the course, how many users have completed the course, how many users have dropped the course, how many users have attended which quizes of a course.
+		* 2.1.2.5.4. If user is also a lecturer, following statistics shall be kept by the system about each course that user gives: how many users have enrolled the course, how many users have completed the course, how many users have dropped the course, how many users have attended which quizzes of a course.
 	* 2.1.2.6. Knowledge
 		* 2.1.2.6.1. System shall keep an knowledge section in the profile page.
-		* 2.1.2.6.2. System shall keep a predifened list for the posssible knowledge a user may have.
+		* 2.1.2.6.2. System shall keep a predefined list for the possible knowledge a user may have.
 			* 2.1.2.6.2.1. System shall promote users to choose from this list to define their knowledge.
 			* 2.1.2.6.2.2. Knowledge page shall be created based on the selection of user from this list.
 	* 2.1.2.7. Rating
@@ -167,7 +167,7 @@
 
 * 2.4.1. The system shall provide a list of recommended courses to learners.
 	* 2.4.1.1  The system shall provide learners the option to mark courses in the recommendations list as "not interested".
-* 2.4.2. The system shall rank courses that are similar to recently completed courses of the learner, courses that have the learner's previously completed courses as prequisites and courses that are related to the learner's area of interests higher in the recommendations list.
+* 2.4.2. The system shall rank courses that are similar to recently completed courses of the learner, courses that have the learner's previously completed courses as prerequisites and courses that are related to the learner's area of interests higher in the recommendations list.
 * 2.4.3. The system shall rank the courses of the lecturers with high reputation and courses of the learner's previous teachers higher in the recommendations list.
 </details>
 
@@ -255,5 +255,3 @@
 * 3.5.1. Annotations shall be compliant with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and follow [W3C standards](https://www.w3.org/standards/).
 * 3.5.2. Implementation of geolocation shall obey the guidelines of [W3C GeoInfo](https://www.w3.org/wiki/GeoInfo).
 </details>
-
-
