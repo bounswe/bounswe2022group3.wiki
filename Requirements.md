@@ -84,13 +84,13 @@
 * 1.3.9. Users shall be able to delete their accounts.
 * 1.3.10. Users shall be able to change their password by visiting the settings on the profile page.
 * 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
-* 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between 1-5 and an optional text explaining their thoughts, to the classes they have enrolled in.
+* 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have enrolled in.
 </details>
 
 <details>
   <summary><b>1.4. Admin User</b></summary>
 
-* 1.4.1. Admins shall be able to ban users for inconvenient behaviors.
+* 1.4.1. Admins shall be able to ban users for inappropriate behaviors.
 * 1.4.2. Admins shall be able to delete inappropriate comments and articles.
 </details>
 
@@ -98,67 +98,67 @@
 <details>
   <summary><b>2.1. Profile Page</b></summary>
 
-* 2.1.1. System shall keep a profile page for every user registered that can also be edited by the user.
+* 2.1.1. The system shall keep a profile page for every user registered that can also be edited by the user.
 * 2.1.2. The profile page shall have the following sections:
 	* 2.1.2.1. Bio
-		* 2.1.2.1.1. System shall keep a bio section in the profile page written by the user.
+		* 2.1.2.1.1. The system shall keep a bio section in the profile page written by the user.
 	* 2.1.2.2. Achievements
-		* 2.1.2.2.1. System shall keep an achievement section for each user.
-		* 2.1.2.2.2. System shall keep a predefined list of badges that can be earned by user.
-		* 2.1.2.2.3. Users will gain a badge when one the following occurs: learner completes a course, learner completes one section of the course, lecturer opens a new course, lecturer receives a review point that is greater than 4. (see 2.1.2.7.2.)
+		* 2.1.2.2.1. The system shall keep an achievement section for each user.
+		* 2.1.2.2.2. The system shall keep a predefined list of badges that can be earned by a user.
+		* 2.1.2.2.3. Users will gain a badge when one the following occurs: a learner completes a course, a learner completes one section of the course, a lecturer opens a new course and a lecturer receives a review point that is greater than 4. (see 2.1.2.7.2.)
 		* 2.1.2.2.4. The system shall allow a lecturer to add more badges to the badge list of the course they created.
 		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
-		* 2.1.2.3.1. System shall keep an interests section in the profile page.
-		* 2.1.2.3.2. System shall keep a predefined list for the possible interests a user may have.
-			* 2.1.2.3.2.1. System shall promote users to choose from this list to define their interests.
-			* 2.1.2.3.2.2. Interests page shall be created based on the selection of user from this list.
+		* 2.1.2.3.1. The system shall keep an interests section in the profile page.
+		* 2.1.2.3.2. The system shall keep a predefined list for the possible interests a user may have.
+			* 2.1.2.3.2.1. The system shall promote users to choose from this list to define their interests.
+			* 2.1.2.3.2.2. Interests page shall be created based on the selections of a user from this list.
 	* 2.1.2.4. Activities
-		* 2.1.2.4.1. System shall keep an activities section for each user .
+		* 2.1.2.4.1. The system shall keep an activities section for each user.
 		* 2.1.2.4.2. Activities page shall be visible to the users that follow the owner of the profile page.
-		* 2.1.2.4.3. System shall update the activities page when at least one of the following happens: learner joins a meeting,  learner completes a course or a section of it, learner enrolls in a new course, learner drops a course, learner attends a quiz.
-		* 2.1.2.4.4. System shall update the activities page when at least one of the following happens if user is also a lecturer in a course: lecturer arranges a meeting or joins one, lecturer opens a new course, lecturer closes a course, lecturer opens a quiz for one course.
+		* 2.1.2.4.3. The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a course or a section of it, a learner enrolls in a new course, a learner drops a course or a learner attends a quiz.
+		* 2.1.2.4.4. The system shall update the activities page when at least one of the following happens: if a user is also a lecturer in a course, the lecturer arranges a meeting or joins one, the lecturer opens a new course, the lecturer closes a course or the lecturer opens a quiz for one course.
 	* 2.1.2.5. Monitoring
-		* 2.1.2.5.1. System shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course, how many quizzes the learner have attended so far for each course.
-		* 2.1.2.5.2. System shall keep a monitoring page section for every course that the learner takes.
-		* 2.1.2.5.3. If learner drops a course, its monitoring record shall be erased.
-		* 2.1.2.5.4. If user is also a lecturer, following statistics shall be kept by the system about each course that user gives: how many users have enrolled the course, how many users have completed the course, how many users have dropped the course, how many users have attended which quizzes of a course.
+		* 2.1.2.5.1. The system shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course and how many quizzes the learner have attended so far for each course.
+		* 2.1.2.5.2. The system shall keep a monitoring page section for every course that the learner takes.
+		* 2.1.2.5.3. If a learner drops a course, their monitoring record shall be deleted.
+		* 2.1.2.5.4. If a user is also a lecturer, the following statistics shall be kept by the system about each course that the user gives: how many users have enrolled in the course, how many users have completed the course, how many users have dropped the course and how many users have attended which quizzes of a course.
 	* 2.1.2.6. Knowledge
-		* 2.1.2.6.1. System shall keep an knowledge section in the profile page.
-		* 2.1.2.6.2. System shall keep a predefined list for the possible knowledge a user may have.
-			* 2.1.2.6.2.1. System shall promote users to choose from this list to define their knowledge.
-			* 2.1.2.6.2.2. Knowledge page shall be created based on the selection of user from this list.
+		* 2.1.2.6.1. The system shall keep a knowledge section in the profile page.
+		* 2.1.2.6.2. The system shall keep a predefined list for the possible knowledge a user may have.
+			* 2.1.2.6.2.1. The system shall promote users to choose from this list to define their knowledge.
+			* 2.1.2.6.2.2. Knowledge page shall be created based on the selections of a user from this list.
 	* 2.1.2.7. Rating
-		* 2.1.2.7.1. System shall keep a rating point between one to five for each user that is a lecturer.
-			* 2.1.2.7.2.1. The rating point shall be the average of the ratings of the courses that user gives.
+		* 2.1.2.7.1. The system shall keep a rating point between one to five for each user that is a lecturer.
+			* 2.1.2.7.2.1. The rating point shall be the average of the ratings of the courses that a user gives.
 * 2.1.3. Following
-	* 2.1.3.1. System shall keep record of the user profiles that are followed by the user.
-	* 2.1.3.2. System shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio, activities.
+	* 2.1.3.1. The system shall keep records of user profiles that are followed by the user.
+	* 2.1.3.2. The system shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio and activities.
 
 * 2.1.4. Privacy
-    * 2.1.4.1. Users shall be able to change privacy settings. User can have a public or private profile. (described in 3.3.6.)
+    * 2.1.4.1. Users shall be able to change their privacy settings. A user shall have a public or a private profile. (described in 3.3.6.)
 </details>
 
 <details>
   <summary><b>2.2. Communication Channel</b></summary>
 
-* 2.2.1. System shall provide an interface such that users can ask and answer questions.
-* 2.2.2. System shall provide a discussion section for any type of user inside a course.
-	* 2.2.2.1. System should support replying, mentioning and threaded messages to create a comment.
-* 2.2.3. System should support sharing resources and files.
+* 2.2.1. The system shall provide an interface such that users can ask and answer questions.
+* 2.2.2. The system shall provide a discussion section for any type of user inside a course.
+	* 2.2.2.1. The system should support replying, mentioning and threaded messages to create a comment.
+* 2.2.3. The system should support sharing resources and files.
 </details>
 
 <details>
   <summary><b>2.3. Note Taking</b></summary>
 
-* 2.3.1. The system shall provide learners the ability to create a note.
+* 2.3.1. The system shall provide learners the ability to create notes.
 * 2.3.2. The system shall provide learners the ability to save notes in their profile page.
-* 2.3.3. The system shall show the saved notes of the learner in their profile page.
+* 2.3.3. The system shall show the saved notes of a learner in their profile page.
 	* 2.3.3.1. The system should provide learners the option to sort notes according to date or popularity.
-	* 2.3.3.2. The system should provide learners the option to show previous notes according to filtered systems.
-		* 2.3.3.2.1. The note filtered system should enable learners to filter course name or lecturer.
-* 2.3.4. The system shall provide learners the ability delete or rearrange note taking page.
-* 2.3.5. The system shall provide registered learners the ability to connect notes, annotate and tag them.
+	* 2.3.3.2. The system should provide learners the option to show previous notes according to filters.
+		* 2.3.3.2.1. The note filters should enable learners to filter by course name or lecturer.
+* 2.3.4. The system shall provide learners the ability delete or rearrange their note taking pages.
+* 2.3.5. The system shall provide registered learners the ability to connect, annotate and tag notes.
 * 2.3.6. The system shall provide learners the ability to share their notes with others.
 </details>
 
@@ -179,11 +179,11 @@
 * 2.5.3. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
 	* 2.5.3.1. The courses that are similar to the user's previous courses should be ranked higher than other courses.
 	* 2.5.3.2. The courses that are about a topic in which the user has shown interest should be ranked higher than other courses.
-	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follow should be ranked higher than other courses.
+	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follows should be ranked higher than other courses.
 * 2.5.4. Communication channel for discussions shall be searched by entering keywords. Those results shall be ranked according to date.
-* 2.5.5. The notes belonging to and shared with the user shall be searchable.
+* 2.5.5. The notes belonging to and shared with a user shall be searchable.
 * 2.5.6. It shall be possible to sort the results from newest to oldest or oldest to newest.
-* 2.5.7. The system shall provide filtering on the results.
+* 2.5.7. The system shall provide filtering of search results.
 	* 2.5.7.1. The system shall provide filtering on the course results according to the availability of in-person meetings.
 	* 2.5.7.2. The system shall provide filtering on the discussion channel search results according to topic.
 	* 2.5.7.3. The system shall provide filtering on the results according to date.
@@ -192,10 +192,10 @@
 <details>
   <summary><b>2.6. Annotation</b></summary>
 
-* 2.6.1. System shall support annotating with text, images and URI.
-	* 2.6.1.1. System shall support external links in the case that users provide URI.
-* 2.6.2. System shall support links that relate to semantic resources about the resource.
-* 2.6.3 System shall provide a mechanism such that annotation can be applied to any context.
+* 2.6.1. The system shall support annotating with text, images and URI.
+	* 2.6.1.1. The system shall support external links in the case that users provide URI.
+* 2.6.2. The system shall support links that relate to semantic resources about the resource.
+* 2.6.3 The system shall provide a mechanism such that annotation can be applied to any context.
 </details>
 
 # Non-Functional Requirements
@@ -213,15 +213,15 @@
   <summary><b>3.2. Security</b></summary>
 
 * 3.2.1. Emails shall be valid and unique.
-* 3.2.2. Passwords should be at least 6 characters long and contain at least one uppercase letter, one lowercase letter, one number, one special character.
-* 3.2.3. The system shall encrypt passwords with [SHA-256](https://en.wikipedia.org/wiki/SHA-2) algorithm using a randomly generated salt. Passwords hashes and the respective salt shall be stored in the database.
+* 3.2.2. Passwords should be at least 6 characters long and contain at least one uppercase letter, one lowercase letter, one number and one special character.
+* 3.2.3. The system shall encrypt passwords with the [SHA-256](https://en.wikipedia.org/wiki/SHA-2) algorithm using a randomly generated salt. Passwords' hashes and their respective salts shall be stored in the database.
 * 3.2.4. Users shall not be able to perform actions that are not in the scope of their roles.
 	* 3.2.4.1 Users shall not be able to access or modify the data of other users.
 	* 3.2.4.2. API endpoints shall be protected with access tokens.
 		* 3.2.4.2.1. New access tokens shall be generated in exchange for either user credentials or an unexpired refresh token.
-* 3.2.5. Some actions, such as account activation, password change, should be allowed only via email confirmation.
-* 3.2.6. The platform shall use [HTTPS Protocol](https://en.wikipedia.org/wiki/HTTPS).
-* 3.2.7. All inputs provided by the user should be validated in order to mitigate attacks like [SQL injection](https://en.wikipedia.org/wiki/SQL_injection).
+* 3.2.5. Some actions, such as account activation or password change, should be allowed only via email confirmation.
+* 3.2.6. The platform shall use the [HTTPS Protocol](https://en.wikipedia.org/wiki/HTTPS).
+* 3.2.7. All input provided by a user should be validated in order to mitigate attacks like [SQL injection](https://en.wikipedia.org/wiki/SQL_injection).
 </details>
 
 <details>
@@ -231,10 +231,10 @@
 * 3.3.2. Users shall agree to the Terms of Service and Privacy Policy while registering.
 * 3.3.3. Processing personal data outside the purpose of collection shall be prohibited.
 * 3.3.4. A user's personal data shall be deleted as soon as it fulfills its purpose for collection.
-* 3.3.5. If the personal data is to be used, the user shall be asked for consent clearly.
+* 3.3.5. If personal data is to be used, the user shall be asked for their consent clearly.
 * 3.3.6. The system shall have two options for the visibility setting of a user profile:
     * 3.3.6.1. Public Profile: The system shall allow other users to see a user's profile if the user opts to choose the public profile option.
-    * 3.3.6.2. Private Profile: System shall not allow other non-follower users to see a user's profile if the user opts to choose the private profile.
+    * 3.3.6.2. Private Profile: The system shall not allow other non-follower users to see a user's profile if the user opts to choose the private profile.
     * 3.3.6.3. Additionally, users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
 </details>
 
