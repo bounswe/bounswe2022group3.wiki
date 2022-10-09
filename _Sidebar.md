@@ -32,6 +32,7 @@
 * [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
 * [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
 * [Furkan Akkurt](https://github.com/bounswe/bounswe2022group3/wiki/Furkan-Akkurt)
+* [Berke Özdemir](https://github.com/bounswe/bounswe2022group3/wiki/Berke-%C3%96zdemir)
 
 ## Communication
 
