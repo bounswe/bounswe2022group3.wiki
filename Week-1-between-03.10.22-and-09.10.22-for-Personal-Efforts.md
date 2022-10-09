@@ -2,3 +2,4 @@
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Reading and updating requirements|2 hours|Documentation|10/8|
+|Reading user scenarios and mockups and updating the scenarios|2 hours|Documentation|10/9|
