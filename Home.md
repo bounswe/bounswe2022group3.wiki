@@ -29,11 +29,11 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Nurlan Dadashov](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov)
 * [Hatice Şule Erkul](https://github.com/bounswe/bounswe2022group3/wiki/Hatice-%C5%9Eule-Erkul)
 * [Kadir Ersoy](https://github.com/bounswe/bounswe2022group3/wiki/Kadir-Ersoy)
-* [Ahmet Kudu](https://github.com/bounswe/bounswe2022group3/wiki/Ahmet-Kudu)
+* ~~[Ahmet Kudu](https://github.com/bounswe/bounswe2022group3/wiki/Ahmet-Kudu)~~
 * [Salim Kemal Tirit](https://github.com/bounswe/bounswe2022group3/wiki/Salim-Kemal-Tirit)
 * [Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
 * [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
-* [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
+* ~~[Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)~~
 * [Furkan Akkurt](https://github.com/bounswe/bounswe2022group3/wiki/Furkan-Akkurt)
 
 ## Meetings
