@@ -48,10 +48,10 @@ Jack is an electrical engineering student in the University of Michigan. He is i
 
 # Mockup
 
-## Mobile Mockup
-
-![mockup2 drawio](https://user-images.githubusercontent.com/74207333/159730767-a75c2755-6511-457b-b5f2-ec788737b558.png)
-
 ## Web Mockup
 
 ![webmockup2 drawio-6](https://user-images.githubusercontent.com/74921213/159737253-4c7d1775-b4ff-487e-8925-962c08af017f.png)
+
+## Mobile Mockup
+
+![mockup2 drawio](https://user-images.githubusercontent.com/74207333/159730767-a75c2755-6511-457b-b5f2-ec788737b558.png)
