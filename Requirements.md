@@ -77,7 +77,7 @@
 * 1.3.7. Users shall enroll to any course they want to.
 * 1.3.8. Users shall be able to open a course in any subject and they don't need to provide any document regarding their experience on the topic. The user shall become the lecturer of the course s/he opened.
     * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
-    * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face to face or online, and it can be free or require a fee to enroll.
+    * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face-to-face or online, free or with a fee to enter.
          * 1.3.8.2.1. If the event is private, the lecturer shall have to provide the list of learners who can attend the event. These users shall be notified.
     * 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota, list of attendees, fee) of the event.
     * 1.3.8.4. The lecturer shall have the right to cancel the event.
