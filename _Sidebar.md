@@ -63,7 +63,7 @@
 
 ### 451
 
-* [Week 1 - 10.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2315-10.10.2022)
+* [Week 1 - 09.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2315-10.10.2022)
 
 ## Research
 
