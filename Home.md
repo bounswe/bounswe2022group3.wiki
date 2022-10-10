@@ -11,6 +11,9 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements)
 * [Questions about Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Questions-to-Customer)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group3/wiki/User-Scenarios-and-Mockups)
+* [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
+* [Project Plan](https://github.com/bounswe/bounswe2022group3/wiki/Project-Plan)
+
 
 ## Practice App
 
