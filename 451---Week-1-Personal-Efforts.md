@@ -8,3 +8,7 @@
 |---|---|---|
 |Reviewing requirements|3 hours|Documentation|
 |Creating issue template|1 hour|Documentation|
+## Berke Özdemir
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewing requirements|2 hours|Documentation|
