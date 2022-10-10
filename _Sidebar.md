@@ -8,6 +8,8 @@
   * [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Class-Diagrams)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Sequence-Diagrams)
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
+* [Project Plan](https://github.com/bounswe/bounswe2022group3/wiki/Project-Plan)
+
 
 ## Practice App
 
