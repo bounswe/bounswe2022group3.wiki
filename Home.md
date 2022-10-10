@@ -11,6 +11,10 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements)
 * [Questions about Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Questions-to-Customer)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group3/wiki/User-Scenarios-and-Mockups)
+* Diagrams
+  * [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Use-Case-Diagrams)
+  * [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Class-Diagrams)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Sequence-Diagrams)
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
 * [Project Plan](https://github.com/bounswe/bounswe2022group3/wiki/Project-Plan)
 
