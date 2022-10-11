@@ -33,8 +33,8 @@
 # Action Items
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
-| Making a poll for Comm. Plan | Burak Yılmaz | 11.10.2022 | [] |
-| Preparing an issue template | Nurlan Dadashov | 11.10.2022 | [] |
-| Reorganizing Wiki Home page | Muhammed Sen | 11.10.2022 | [] |
+| Making a poll for Comm. Plan | Burak Yılmaz | 11.10.2022 | [#262](https://github.com/bounswe/bounswe2022group3/issues/262) |
+| Preparing an issue template | Nurlan Dadashov | 11.10.2022 | [#260](https://github.com/bounswe/bounswe2022group3/issues/260) |
+| Reorganizing Wiki Home page | Muhammet Sen | 11.10.2022 | [#266](https://github.com/bounswe/bounswe2022group3/issues/266) |
 | Project requirements and diagrams will be reviewed | Everyone | 11.10.2022 | [] |
 
