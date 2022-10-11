@@ -47,3 +47,9 @@
 |---|---|---|
 |Review requirements and comment under [#258](https://github.com/bounswe/bounswe2022group3/issues/258)|1 hour|Documentation|
 |Reading user scenarios and comment under [#259](https://github.com/bounswe/bounswe2022group3/issues/259)|1 hour|Documentation|
+
+## Hatice Şule Erkul
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewing requirements [#258](https://github.com/bounswe/bounswe2022group3/issues/258)|1.5 hours|Documentation|
+| Attending the weekly meeting|50 mins|Meeting|
