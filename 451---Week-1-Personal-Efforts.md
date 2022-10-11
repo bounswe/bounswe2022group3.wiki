@@ -18,3 +18,9 @@
 |Reviewing requirements with @ersoykadir|4 hours|Documentation|
 |Reviewing designs |1 hour|Documentation|
 |Organizing wiki homepage [#266](https://github.com/bounswe/bounswe2022group3/issues/266)|10 mins|Documentation|
+## Kadir Ersoy
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewing requirements with @muhammetsen|4 hours|Documentation|
+|Documenting meeting notes [#265](https://github.com/bounswe/bounswe2022group3/issues/265)|1 hour|Documentation|
+|Reviewing project designs|1 hour|Documentation|
