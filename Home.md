@@ -70,6 +70,7 @@ Weekly meetings are held at PS hours on Wednesdays and at 20:00 on Fridays.
 ### 451
 
 * [Week 1 - 09.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2315-09.10.2022)
+* [Week 2 - 11.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2316-11.10.2022)
 
 ## Personal Efforts
 
