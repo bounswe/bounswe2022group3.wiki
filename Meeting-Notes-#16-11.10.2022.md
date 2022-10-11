@@ -17,9 +17,40 @@
 - Ali Berke Özdemir
 
 # Agenda:
-
+- Discussing [suggested changes ](https://github.com/bounswe/bounswe2022group3/issues/258)for requirements 
+- Discussing [suggested changes ](https://github.com/bounswe/bounswe2022group3/issues/259)for designs and mockups
 
 # Discussion Notes
+- Annotations can only contain texts. We will not support uploading files to annotations. Moreover, user can add a URL but there will not be a special case for urls other than changing text's color to blue, like [https://google.com]()
+- Annotations will be based on W3C standarts, we can emphasize this on the definition in glossary
+- Discussions of a course will be only visible to users that have been enrolled to that course.
+- We have used `event` and `meeting` keywords interchangeably. For the sake of simplicity, we should use `event` keyword for those cases. 
+- We have talked with our customer to clarify note taking functionality. All of the requirements regarding note taking should be updated according to:
+  - Notes can be related to courses as well as chapters.
+  - Notes of a user will be displayed in their profile page's notes section and will be categorized according to courses. After clicking on a course's notes, notes will be displayed according to different chapters.
+- We can have a discussion section after end of each chapter for users to comment and discuss about that specific chapter.
+- Prerequisite concept will be removed, both from glossary and requirements
+- Achievements definition in glossary -> change sections to chapter
+- Badges will be given when user completes a chapter and completes a course.
+- Badges related to lecturers will be given when user opens a new course, arranges an event, and creates a quiz.
+- 1.1.2.5 and 1.3.10 are literally the same item, we will remove the former.
+- We can use an external service to have videos in course's contents. We will have a discussion about this.
+- We must find a name both for our group (farewell Group 3) and our platform.
+- Events can be online or face-to-face. There is no need to have private-public field.
+- Guest user shall be able to see list of courses in the homepage and details of those courses like title, description, and rating
+- We have formed 3 sub-groups for the implementation:
+  - **Frontend**: Nurlan Dadashov, Ali Berke Özdemir, Mertcan Özkan, Arif Akbaba
+  - **Mobile**: Muhammet Şen, Salim Kemal Tirit, Hatice Şule Erkul, Bilal Aytekin
+  - **Backend**: Burak Yılmaz, Kadir Ersoy, Mehmet Gökberk Arslan, Furkan Akkurt
+- We should start working on our project plan
+- Requirements and suggestions:
+  - **1.1.2.4.** Users shall be able to reset their password via email verification by clicking Forget Password button. -> No need to specify the text of the button.
+  - **3.4.1** The platform shall respond in at most 3 seconds -> We can indicate that the platform will response to **any request **in 3 seconds
+  - **2.6.3** The system shall provide a mechanism such that annotation can be applied to any context. -> Context is notes and course content
+  - **1.1.1.1.1** Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email -> no need to `clicking` word
+
+
+
 
 
 # Action Items
