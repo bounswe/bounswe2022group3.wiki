@@ -35,3 +35,9 @@
 |Reviewing requirements|2.5 hours|Documentation|
 | Reviewing diagrams and mockups|1 hour|Documentation|
 | Attending the weekly meeting|50 mins|Meeting|
+
+## Bilal Aytekin
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Reading and updating requirements|1 hour|Documentation|
+|Reading user scenarios and mockups and updating the scenarios|1 hour|Documentation|
