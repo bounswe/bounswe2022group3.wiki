@@ -1,6 +1,72 @@
+## Arif Akbaba
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Berke Özdemir
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Bilal Aytekin
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Burak Yılmaz
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
 ## Furkan Akkurt
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|10/11|
-|Organize the wiki sidebar|10 minutes|Documentation|10/11|
+|Organize the wiki sidebar and personal effort pages|20 minutes|Documentation|10/11|
+
+## Hatice Şule Erkul
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Kadir Ersoy
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Muhammet Şen
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Nurlan Dadashov
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
+
+## Salim Kemal Tirit
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|||||
