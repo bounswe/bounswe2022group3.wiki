@@ -24,3 +24,10 @@
 |Reviewing requirements with @muhammetsen|4 hours|Documentation|
 |Documenting meeting notes [#265](https://github.com/bounswe/bounswe2022group3/issues/265)|1 hour|Documentation|
 |Reviewing project designs|1 hour|Documentation|
+
+## Mertcan Özkan
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewing requirements|2.5 hours|Documentation|
+| Reviewing diagrams and mockups|1 hour|Documentation|
+| Attending the weekly meeting|50 mins|Meeting|
