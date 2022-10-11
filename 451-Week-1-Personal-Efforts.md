@@ -53,3 +53,9 @@
 |---|---|---|
 |Reviewing requirements [#258](https://github.com/bounswe/bounswe2022group3/issues/258)|1.5 hours|Documentation|
 | Attending the weekly meeting|50 mins|Meeting|
+
+## Salim Kemal Tirit
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewing requirements [#258](https://github.com/bounswe/bounswe2022group3/issues/258)| 2 hours|Documentation|
+| Attending the weekly meeting|50 mins|Meeting|
