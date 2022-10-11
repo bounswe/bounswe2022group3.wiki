@@ -2,10 +2,13 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
+|Attending an initial team meeting|2 hours|Communication|10/4|
 |Creating a personal wiki page|10 minutes|Documentation|10/4|
 |Organize the wiki home and sidebar|20 minutes|Documentation|10/4,11|
 |Reading and updating requirements|2 hours|Documentation|10/8|
+|Attending a team meeting|1 hour|Communication|10/9|
 |Reading user scenarios and mockups and updating the scenarios|2 hours|Documentation|10/9|
+
 
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
