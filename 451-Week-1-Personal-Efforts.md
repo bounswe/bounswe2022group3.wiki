@@ -75,3 +75,9 @@
 |---|---|---|
 |Reviewing requirements [#258](https://github.com/bounswe/bounswe2022group3/issues/258)| 1.5 hours|Documentation|
 | Attending the weekly meeting|50 mins|Meeting
+
+## Mehmet Gökberk Arslan
+|Task|Duration|Type of Work|
+|---|---|---|
+|Reviewing requirements [#258](https://github.com/bounswe/bounswe2022group3/issues/258)| 1.5 hours | Documentation|
+|Attending the weekly meeting| 50 mins | Meeting|
