@@ -19,6 +19,10 @@
 |Task|Duration|Type of work|
 |---|---|---|
 |Reviewing requirements|2 hours|Documentation|
+|Attending the weekly meeting|1 hour|Meeting|
+|Creating a personal wiki page|10 minutes|Documentation|
+
+
 ## Muhammet Şen
 |Task|Duration|Type of work|
 |---|---|---|
