@@ -12,3 +12,9 @@
 |Task|Duration|Type of work|
 |---|---|---|
 |Reviewing requirements|2 hours|Documentation|
+## Muhammet Şen
+|Task|Duration|Type of work|
+|---|---|---|
+|Reviewing requirements with @ersoykadir|4 hours|Documentation|
+|Reviewing designs |1 hour|Documentation|
+|Organizing wiki homepage [#266](https://github.com/bounswe/bounswe2022group3/issues/266)|10 mins|Documentation|
