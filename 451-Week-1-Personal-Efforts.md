@@ -41,3 +41,9 @@
 |---|---|---|---|
 |Reading and updating requirements|1 hour|Documentation|
 |Reading user scenarios and mockups and updating the scenarios|1 hour|Documentation|
+
+## Burak Yilmaz
+|Task|Duration|Type of work|
+|---|---|---|
+|Review requirements and comment under [#258](https://github.com/bounswe/bounswe2022group3/issues/258)|1 hour|Documentation|
+|Reading user scenarios and comment under [#259](https://github.com/bounswe/bounswe2022group3/issues/259)|1 hour|Documentation|
