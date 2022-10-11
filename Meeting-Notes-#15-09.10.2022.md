@@ -36,5 +36,6 @@
 | Making a poll for Comm. Plan | Burak Yılmaz | 11.10.2022 | [#262](https://github.com/bounswe/bounswe2022group3/issues/262) |
 | Preparing an issue template | Nurlan Dadashov | 11.10.2022 | [#260](https://github.com/bounswe/bounswe2022group3/issues/260) |
 | Reorganizing Wiki Home page | Muhammet Sen | 11.10.2022 | [#266](https://github.com/bounswe/bounswe2022group3/issues/266) |
-| Project requirements and diagrams will be reviewed | Everyone | 11.10.2022 | [] |
+| Project requirements will be reviewed | Everyone | 11.10.2022 | [#258](https://github.com/bounswe/bounswe2022group3/issues/258) |
+| Design products will be reviewed | Everyone | 11.10.2022 | [#259](https://github.com/bounswe/bounswe2022group3/issues/259) |
 
