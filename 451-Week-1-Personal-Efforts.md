@@ -3,6 +3,7 @@
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Creating a personal wiki page|10 minutes|Documentation|10/4|
+|Organize the wiki home and sidebar|20 minutes|Documentation|10/4,11|
 |Reading and updating requirements|2 hours|Documentation|10/8|
 |Reading user scenarios and mockups and updating the scenarios|2 hours|Documentation|10/9|
 
