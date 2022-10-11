@@ -94,4 +94,4 @@
 
 ### 451
 
-* [Week 1 - 03.10.22 - 09.10.22](https://github.com/bounswe/bounswe2022group3/wiki/Week-1-between-03.10.22-and-09.10.22-for-Personal-Efforts)
+* [Week 1 - 03.10.22 - 09.10.22](https://github.com/bounswe/bounswe2022group3/wiki/451---Week-1-Personal-Efforts)
