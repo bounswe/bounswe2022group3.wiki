@@ -43,15 +43,17 @@
   - **Mobile**: Muhammet Şen, Salim Kemal Tirit, Hatice Şule Erkul, Bilal Aytekin
   - **Backend**: Burak Yılmaz, Kadir Ersoy, Mehmet Gökberk Arslan, Furkan Akkurt
 - We should start working on our project plan
+- Interests and knowledge of a user will be asked during the registration process
+- Following a public user would act like the follow request had accepted simultaneously, following a private user would send a notification to the user
+- We will discuss connecting and sharing notes with customer in our next meeting
 - Requirements and suggestions:
   - **1.1.2.4.** Users shall be able to reset their password via email verification by clicking Forget Password button. -> No need to specify the text of the button.
   - **3.4.1** The platform shall respond in at most 3 seconds -> We can indicate that the platform will response to **any request **in 3 seconds
   - **2.6.3** The system shall provide a mechanism such that annotation can be applied to any context. -> Context is notes and course content
   - **1.1.1.1.1** Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email -> no need to `clicking` word
-
-
-
-
+  - **2.1.2.3.2.2** Interests page shall be created based on the selections of a user from this list -> `interest page` should be `interest section`
+  - **2.1.2.4.3** The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a course or a section of it, a learner enrolls in a new course, a learner drops a course or a learner attends a quiz -> remove quiz part
+  - **2.1.2.4.4** The system shall update the activities page when at least one of the following happens: if a user is also a lecturer in a course, the lecturer arranges a meeting or joins one, the lecturer opens a new course, the lecturer closes a course or the lecturer opens a quiz for one course -> remove closing a course part
 
 # Action Items
 | Action | Assignee | Deadline | Issue |
