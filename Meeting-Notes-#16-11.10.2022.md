@@ -58,5 +58,6 @@
 # Action Items
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
+|Update requirements related to the section 2.6|Furkan Akkurt|16.10.2022 midnight|#269|
 
 
