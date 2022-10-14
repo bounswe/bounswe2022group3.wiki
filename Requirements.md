@@ -74,6 +74,8 @@
 * 1.3.4. Users shall be able to use the note taking features. (described in 2.3.)
 * 1.3.5. Users shall be able to use the search engine (described in 2.5.)
 * 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
+    * 1.3.6.1. User shall select a portion of the text to annotate.
+    * 1.3.6.2. User should be able to turn on and off annotation visibility.
 * 1.3.7. Users shall enroll to any course they want to.
 * 1.3.8. Users shall be able to open a course in any subject and they don't need to provide any document regarding their experience on the topic. The user shall become the lecturer of the course s/he opened.
     * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
@@ -196,6 +198,7 @@
 	* 2.6.1.1. The system shall support external links in the case that users provide URI.
 * 2.6.2. The system shall support links that relate to semantic resources about the resource.
 * 2.6.3. The system shall provide a mechanism such that annotation can be applied to any note or course content.
+* 2.6.4. The system shall highlight annotated text portions to emphasize annotation.
 </details>
 
 # Non-Functional Requirements
