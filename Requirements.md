@@ -195,7 +195,7 @@
 * 2.6.1. The system shall support annotating with text, images and URI.
 	* 2.6.1.1. The system shall support external links in the case that users provide URI.
 * 2.6.2. The system shall support links that relate to semantic resources about the resource.
-* 2.6.3 The system shall provide a mechanism such that annotation can be applied to any context.
+* 2.6.3. The system shall provide a mechanism such that annotation can be applied to any note or course content.
 </details>
 
 # Non-Functional Requirements
