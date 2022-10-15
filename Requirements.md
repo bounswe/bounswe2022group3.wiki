@@ -80,7 +80,6 @@
         - 1.3.4.3.2. Users should be able to filter notes by course name.
     - 1.3.4.4. Users shall be able to delete or edit their notes.
     - 1.3.4.5. Users shall be able to connect, annotate and tag notes.
-        - WHAT IS CONNECTING AND TAGGIN NOTES
     - 1.3.4.6. Users shall be able to share their notes with other users.
 - 1.3.5. Users shall be able to use the search engine (described in 2.5.)
 - 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
