@@ -66,27 +66,39 @@
 <details>
   <summary><b>1.3. User Actions</b></summary>
 
-* 1.3.1. Users shall be able to block other users. (described in 3.3.6)
-* 1.3.2. Users shall be able to follow other users. (described in 2.1.3)
-* 1.3.3. Users shall be able to use the communication channel. (described in 2.2.)
-    * 1.3.3.1. Users shall be able to open a discussion post to ask questions.
-    * 1.3.3.2. Users shall be able to make a comment to an existing question.
-* 1.3.4. Users shall be able to use the note taking features. (described in 2.3.)
-* 1.3.5. Users shall be able to use the search engine (described in 2.5.)
-* 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
-    * 1.3.6.1. User shall select a portion of the text to annotate.
-    * 1.3.6.2. User should be able to turn on and off annotation visibility.
-* 1.3.7. Users shall enroll to any course they want to.
-* 1.3.8. Users shall be able to open a course in any subject and they don't need to provide any document regarding their experience on the topic. The user shall become the lecturer of the course s/he opened.
-    * 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
-    * 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be public or private, face-to-face or online, free or with a fee to enter.
-         * 1.3.8.2.1. If the event is private, the lecturer shall have to provide the list of learners who can attend the event. These users shall be notified.
-    * 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota, list of attendees, fee) of the event.
-    * 1.3.8.4. The lecturer shall have the right to cancel the event.
-* 1.3.9. Users shall be able to delete their accounts.
-* 1.3.10. Users shall be able to change their password by visiting the settings on the profile page.
-* 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes.
-* 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have enrolled in.
+- 1.3.1. Users shall be able to block other users. (described in 3.3.6)
+    - 1.3.1.1 Blocked users shall not be able to view the blocking user’s profile, enroll to their courses, and comment on discussion posts they have created.
+- 1.3.2. Users shall be able to follow other users. (described in 2.1.3)
+- 1.3.3. Users shall be able to use the discussion channel of the courses they enrolled in. (described in 2.2.)
+    - 1.3.3.1. Users shall be able to open a discussion post to ask questions.
+    - 1.3.3.2. Users shall be able to make a comment to an existing discussion post.
+- 1.3.4. Users shall be able to use note taking features.
+    - 1.3.4.1. Users shall be able to create notes.
+    - 1.3.4.2. Users shall be able to save notes in their profile page.
+    - 1.3.4.3. Users shall be able to view their saved notes on their profile page.
+        - 1.3.4.3.1. Users should be able to sort notes according to date.
+        - 1.3.4.3.2. Users should be able to filter notes by course name.
+    - 1.3.4.4. Users shall be able to delete or edit their notes.
+    - 1.3.4.5. Users shall be able to connect, annotate and tag notes.
+        - WHAT IS CONNECTING AND TAGGIN NOTES
+    - 1.3.4.6. Users shall be able to share their notes with other users.
+- 1.3.5. Users shall be able to use the search engine (described in 2.5.)
+- 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
+    - 1.3.6.1. User shall select a portion of the text to annotate.
+    - 1.3.6.2. User should be able to turn on and off annotation visibility.
+- 1.3.7. Users shall be able to enroll to any course they want to.
+- 1.3.8. Users shall be able to open a course in any subject and they don't need to provide any document regarding their experience on the topic.
+    - 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
+    - 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be face-to-face or online.
+    - 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota) of the event.
+    - 1.3.8.4. The lecturer shall have the right to cancel the event.
+- 1.3.9. Users shall be able to delete their accounts.
+- 1.3.10. Users shall be able to change their password.
+- 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes, in the case that quota is not full.
+- 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have enrolled in.
+- 1.3.13. Users shall be able to comment on the course chapters, to discuss about the content.
+- 1.3.14. Guest users shall be able to view available courses on the site and their details like title, description and rating.
+
 </details>
 
 <details>
@@ -153,15 +165,10 @@
 <details>
   <summary><b>2.3. Note Taking</b></summary>
 
-* 2.3.1. The system shall provide learners the ability to create notes.
-* 2.3.2. The system shall provide learners the ability to save notes in their profile page.
-* 2.3.3. The system shall show the saved notes of a learner in their profile page.
-	* 2.3.3.1. The system should provide learners the option to sort notes according to date or popularity.
-	* 2.3.3.2. The system should provide learners the option to show previous notes according to filters.
-		* 2.3.3.2.1. The note filters should enable learners to filter by course name or lecturer.
-* 2.3.4. The system shall provide learners the ability delete or rearrange their note taking pages.
-* 2.3.5. The system shall provide registered learners the ability to connect, annotate and tag notes.
-* 2.3.6. The system shall provide learners the ability to share their notes with others.
+- 2.3.1 The system shall provide a notes section in profile. Notes of the user will be categorized according to related courses and course chapters.
+- 2.3.2 The system shall support viewing notes of public and followed users on their profiles. Similarly notes reached by shared links should be visible if only the sharing end is public or followed.
+- 2.3.3 The system shall provide registered learners the ability to connect, annotate and tag notes.
+
 </details>
 
 <details>
@@ -238,7 +245,6 @@
 * 3.3.6. The system shall have two options for the visibility setting of a user profile:
     * 3.3.6.1. Public Profile: The system shall allow other users to see a user's profile if the user opts to choose the public profile option.
     * 3.3.6.2. Private Profile: The system shall not allow other non-follower users to see a user's profile if the user opts to choose the private profile.
-    * 3.3.6.3. Additionally, users blocked by another user shall be prevented to interact with the user who blocked them and both parties shall not view any page related to each other.
 </details>
 
 <details>
