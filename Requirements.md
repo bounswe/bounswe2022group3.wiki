@@ -206,6 +206,13 @@
 * 2.6.4. The system shall highlight annotated text portions to emphasize annotation.
 </details>
 
+<details>
+  <summary><b>2.7. Notifications</b></summary>
+
+* 2.7.1. The system shall provide in-app and push notifications.
+* 2.6.2. The system shall send notifications to the users if any of the following happens: a course they have created has a new user enrolled, an event is created and/or cancelled in a course they are enrolled in, another users follows or requests to follow them, and a user they have sent following request accepts their request. 
+</details>
+
 # Non-Functional Requirements
 <details>
   <summary><b>3.1. Accessibility and Availability</b></summary>
