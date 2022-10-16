@@ -59,7 +59,7 @@
 <details>
   <summary><b>1.2. Profile</b></summary>
   
-* 1.2.1. Users shall have a profile exclusive for themselves.
+* 1.2.1. Users shall have their own profiles.
 * 1.2.2. Users shall be able to use the features of their profile page. (described in 2.1.2.)
 </details>
 
