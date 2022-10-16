@@ -61,5 +61,6 @@
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
 |Update requirements related to the section 2.6|Furkan Akkurt|16.10.2022 midnight|#269|
+|Update requirements related to section 1.1 | Salim Kemal Tirit|16.10.2022 @23.59 | #269 |
 
 
