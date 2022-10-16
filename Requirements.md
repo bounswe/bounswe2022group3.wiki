@@ -44,14 +44,13 @@
   
 * 1.1.1 Registration 	
     *  1.1.1.1. Users shall be able to register using a valid and unique email address, a username, and a password as defined in the security section.
-        *  1.1.1.1.1. Users who are registered by providing their emails shall confirm their accounts via clicking the link sent in the confirmation email.
-    *  1.1.1.2. Users shall be able to register using their Facebook, Twitter or Google account.
+        *  1.1.1.1.1.  Users who are registered by providing their emails shall confirm their accounts via the link sent in the confirmation email.
+    *  1.1.1.2. Users shall be able to register using their Google account.
 * 1.1.2 Log In
     * 1.1.2.1. Users shall be able to log into their account using their email and password combination.
-    * 1.1.2.2. Users shall be able to log into their account using their Facebook, Twitter or Google account (if they have previously completed 1.1.1.2.).
-    * 1.1.2.3. If a user enters their password wrong three times while logging in, they shall reset their password using their email.
-    * 1.1.2.4. Users shall be able to reset their password via email verification by clicking Forget Password button.
-    * 1.1.2.5. Users shall be able to change their password by using the profile settings page.
+    * 1.1.2.2. Users shall be able to log into their account using their Google account (if they have previously completed 1.1.1.2.).
+    * 1.1.2.3.  If a user enters their password wrong three times while logging in their password will be invalidated. They will receive a warning email containing a link to reset their password.
+    * 1.1.2.4. Users shall be able to reset their password via email verification.
 * 1.1.3 Log Out
     * 1.1.3.1 Users shall be able to log out of their account.
 </details>
