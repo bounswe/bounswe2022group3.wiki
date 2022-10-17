@@ -173,9 +173,7 @@
   <summary><b>2.4. Recommendations</b></summary>
 
 * 2.4.1. The system shall provide a list of recommended courses to learners.
-	* 2.4.1.1  The system shall provide learners the option to mark courses in the recommendations list as "not interested".
-* 2.4.2. The system shall rank courses that are similar to recently completed courses of the learner, courses that have the learner's previously completed courses as prerequisites and courses that are related to the learner's area of interests higher in the recommendations list.
-* 2.4.3. The system shall rank the courses of the lecturers with high reputation and courses of the learner's previous teachers higher in the recommendations list.
+	* 2.4.1.1 The courses in the list shall either have semantically similar names to the courses that the learner has completed previously or have tags that match with the learner's interests.
 </details>
 
 <details>
