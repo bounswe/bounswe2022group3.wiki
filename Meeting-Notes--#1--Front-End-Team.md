@@ -1,6 +1,6 @@
 **Date**:  17.10.2022\
 **Location**: Zoom \
-**Time**: 21:30 - 11:00\
+**Time**: 21:30 - 23:00\
 **Note Taker**:  Mertcan Özkan
 
 **Participants**: 
@@ -38,7 +38,7 @@
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
-| Implementation of course details page | Arif Akbaba | 22.10.2022 | - |
+| Implementation of course details page | Mertcan Özkan | 22.10.2022 | - |
 | Implementation of registraion/login page | Nurlan Dadashov| 22.10.2022 | - |
 | Implementation of home/my courses page | Berke Özdemir | 22.10.2022 | -|
-| Implementation of profile page | Mertcan Özkan | 22.10.2022  | -|
+| Implementation of profile page | Arif Akbaba | 22.10.2022  | -|
