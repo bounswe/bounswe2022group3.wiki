@@ -72,7 +72,7 @@ Weekly meetings are held at PS hours on Wednesdays and at 20:00 on Fridays.
 * [Week 1 - 09.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2315-09.10.2022)
 * [Week 2 - 11.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2316-11.10.2022)
 * [Week 2 - 12.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2317-12.10.2022)
-* [Week 3 - 17.10.2022 (front end team)](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes---Front-End)
+* [Week 3 - 17.10.2022 (front end team)](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--Front-End-Team)
 ## Personal Efforts
 
 * [Template](https://github.com/bounswe/bounswe2022group3/wiki/Personal-Efforts-Template)
