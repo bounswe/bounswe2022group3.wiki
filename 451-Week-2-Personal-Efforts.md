@@ -52,7 +52,9 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Attending the customer meeting|2 hours|Communication|10/11|
+|Updating the requirements page | 3 hours |Documentation|12/11|
+|Attending a team meeting|2 hours|Communication|10/16|
 
 ## Muhammet Şen
 
