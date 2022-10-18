@@ -1,7 +1,7 @@
 **Date**: \
 **Location**: Zoom \
-**Time**: 20:00 - 21:00 \
-**Note Taker**:  
+**Time**: 21:30 - 11:00\
+**Note Taker**:  Mertcan Özkan
 
 **Participants**: 
 - Arif Akbaba
