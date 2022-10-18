@@ -16,7 +16,7 @@
 - Distributing the work between team members.
 
 # Discussion Notes
-- First we decided on the general design of the user interface and how it should be structured according the [meeting notes #18](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2318-16.10.2022). Then we discussed the general flow of the application based on two user types: registered user and guest user. We discussed what pages will these users see when they are using our app and what pages should they go to when they perform certain actions. You can see the general flow and descriptions of the pages that will be implemented for milestone #1 below:
+- First we decided on the general design of the user interface and how it should be structured according to[meeting notes #18](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2318-16.10.2022). Then we discussed the general flow of the application based on two user types: registered user and guest user. We discussed what pages will these users see when they are using our app and what pages should they go to when they perform certain actions. You can see the general flow and descriptions of the pages that will be implemented for milestone #1 below:
  ### Pages to be implemented:
 #### Login and registration page:
 - Login page is the page that user sees when user wants login to an already existing account. If user does not have an account, user can go to the registration page via login page. 
