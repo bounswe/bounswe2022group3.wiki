@@ -1,4 +1,4 @@
-**Date**: \
+**Date**:  17.10.2022\
 **Location**: Zoom \
 **Time**: 21:30 - 11:00\
 **Note Taker**:  Mertcan Özkan
