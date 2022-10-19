@@ -163,7 +163,7 @@
 <details>
   <summary><b>2.3. Note Taking</b></summary>
 
-- 2.3.1 The system shall provide a notes section in profile. Notes of the user will be categorized according to related courses and course chapters.
+- 2.3.1 The system shall provide a notes section in profile.
 - 2.3.2 The system shall support viewing notes of public and followed users on their profiles. Similarly notes reached by shared links should be visible if only the sharing end is public or followed.
 - 2.3.3 The system shall provide registered learners the ability to connect, annotate and tag notes.
 
