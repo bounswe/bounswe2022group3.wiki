@@ -60,7 +60,7 @@ Here are some of the things we will try to create a starting version until miles
 | --- | --- | --- | --- |
 |Project plan update | Kadir Ersoy, Muhammet Şen | 18.10.2022 |[#268](https://github.com/bounswe/bounswe2022group3/issues/268)|
 |Gathering Backend Api Specification | Muhammet Şen, Nurlan Dadashov | 18.10.2022 @23.59|[#270](https://github.com/bounswe/bounswe2022group3/issues/270)|
-|Request for the project tab| |  18.10.2022 @16.50 | | 
+|Request for the project tab| |  18.10.2022 @16.50 | Done. | 
 |Creating a poll for the name of the app | Kadir Ersoy |   18.10.2022 | [#267](https://github.com/bounswe/bounswe2022group3/issues/267) | 
 
 
