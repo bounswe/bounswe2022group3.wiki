@@ -42,7 +42,9 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Attending a team/customer meeting|2 hours|Communication|10/11|
+|Attending a team meeting|2 hours|Communication|10/16|
+|Attending the first backend team meeting|2~ hours|Communication|10/18|
 
 ## Mehmet Gökberk Arslan
 
