@@ -185,8 +185,8 @@
 	* 2.5.3.1. The courses that are similar to the user's previous courses should be ranked higher than other courses.
 	* 2.5.3.2. The courses that are about a topic in which the user has shown interest should be ranked higher than other courses.
 	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follows should be ranked higher than other courses.
-* 2.5.4. Communication channel for discussions shall be searched by entering keywords. Those results shall be ranked according to date.
-* 2.5.5. The notes belonging to and shared with a user shall be searchable.
+* 2.5.4. The title and the first post of discussions in the communication channel shall be searched by entering keywords. Those results shall be ranked according to date.
+* 2.5.5. The notes belonging to a user shall be searchable.
 * 2.5.6. It shall be possible to sort the results from newest to oldest or oldest to newest.
 * 2.5.7. The system shall provide filtering of search results.
 	* 2.5.7.1. The system shall provide filtering on the course results according to the availability of in-person meetings.
