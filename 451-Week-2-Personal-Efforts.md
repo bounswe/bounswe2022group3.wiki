@@ -14,7 +14,8 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Revising the requirements|Documentation|1 hour|October 11|
+|Team meeting|2 hours|Communication|October 16|
 
 ## Burak Yılmaz
 
