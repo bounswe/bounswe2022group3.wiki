@@ -56,9 +56,9 @@
 
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
-| Setting up the Flutter Environment  | Everyone |  |  |
-| Implementation of the Register/Login page | Bilal Aytekin | --- | --- |
-| Implementation of the Homepage  | Muhammet Şen | --- | --- |
-| Implementation of the Course Page | Salim Kemal Tirit  |  |  |
-| Implementation of the Profile Page  | Şule Erkul |  |  |
-| Documenting the Flutter Learning Process | Everyone |  |  |
+| Setting up the Flutter Environment  | Everyone | 22.10.22 |  |
+| Implementation of the Register/Login page | Bilal Aytekin | 23.10.22 | --- |
+| Implementation of the Homepage  | Muhammet Şen | 28.10.22 | --- |
+| Implementation of the Course Page | Salim Kemal Tirit  | 28.10.22 |  |
+| Implementation of the Profile Page  | Şule Erkul | 28.10.22 |  |
+| Documenting the Flutter Learning Process | Everyone | 26.10.22 |  |
