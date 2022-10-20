@@ -25,5 +25,5 @@
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
-| Deploy sample app locally | Backend team | 21.10.2022 | [#275](https://github.com/bounswe/bounswe2022group3/issues/275) |
-| Dockerize backend and mongo | Backend team | 21.10.2022 | [#274](https://github.com/bounswe/bounswe2022group3/issues/274) |
+| Deploy sample app locally | Backend team | 20.10.2022 | [#275](https://github.com/bounswe/bounswe2022group3/issues/275) |
+| Dockerize backend and mongo | Backend team | 20.10.2022 | [#274](https://github.com/bounswe/bounswe2022group3/issues/274) |
