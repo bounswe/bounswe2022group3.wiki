@@ -1,6 +1,6 @@
 ## Welcome
 
-We are Group 3 from BOUN CMPE 352/451 Software Engineering course. 
+We are Team BUcademy and Group 3 from BOUN CMPE 352/451 Software Engineering course. 
 
 You can find information about our work from the sidebar on the right. 
 
@@ -18,15 +18,6 @@ This project aims to create an e-learning platform that is motivated by learning
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
 * [Project Plan](https://github.com/bounswe/bounswe2022group3/wiki/Project-Plan)
 
-
-## Practice App
-
-* [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements)
-* [Executive Summary](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Executive-Summary)
-* [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Use-Case-Diagrams)
-* [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Class-Diagrams)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams)
-
 ## Team Members
 
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
@@ -36,17 +27,34 @@ This project aims to create an e-learning platform that is motivated by learning
 * [Nurlan Dadashov](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov)
 * [Hatice Şule Erkul](https://github.com/bounswe/bounswe2022group3/wiki/Hatice-%C5%9Eule-Erkul)
 * [Kadir Ersoy](https://github.com/bounswe/bounswe2022group3/wiki/Kadir-Ersoy)
-* ~~[Ahmet Kudu](https://github.com/bounswe/bounswe2022group3/wiki/Ahmet-Kudu)~~
 * [Salim Kemal Tirit](https://github.com/bounswe/bounswe2022group3/wiki/Salim-Kemal-Tirit)
 * [Mertcan Özkan](https://github.com/bounswe/bounswe2022group3/wiki/Mertcan-%C3%96zkan)
 * [Muhammet Şen](https://github.com/bounswe/bounswe2022group3/wiki/Muhammet-%C5%9Een)
-* ~~[Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)~~
 * [Furkan Akkurt](https://github.com/bounswe/bounswe2022group3/wiki/Furkan-Akkurt)
 * [Berke Özdemir](https://github.com/bounswe/bounswe2022group3/wiki/Berke-%C3%96zdemir)
+* ~~[Ahmet Kudu](https://github.com/bounswe/bounswe2022group3/wiki/Ahmet-Kudu)~~ (Former)
+* ~~[Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)~~ (Former)
 
 ## Meetings
 
-Weekly meetings are held at PS hours on Wednesdays and at 20:00 on Fridays. 
+Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays. 
+
+### 451
+
+**Group Meetings:** 
+* [Week 1 - 09.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2315-09.10.2022)
+* [Week 2 - 11.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2316-11.10.2022)
+* [Week 2 - 12.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2317-12.10.2022)
+* [Week 2 - 16.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2318-16.10.2022)
+
+**Backend Team Meetings:**
+
+
+**Frontend Team Meetings:**
+* [Week 3 - 17.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--Front-End-Team)
+
+**Mobile Team Meetings:**
+* [Week 3 - 19.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231-19.10.2022-Mobile-Team)
 
 ### 352
 
@@ -67,12 +75,14 @@ Weekly meetings are held at PS hours on Wednesdays and at 20:00 on Fridays.
 * [Week 10 - 09.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2313-09.05.2022)
 * [Week 11 - 17.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2314-17.05.2022)
 
-### 451
-
-* [Week 1 - 09.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2315-09.10.2022)
-* [Week 2 - 11.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2316-11.10.2022)
-* [Week 2 - 12.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2317-12.10.2022)
-* [Week 3 - 17.10.2022 (front end team)](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--Front-End-Team)
 ## Personal Efforts
 
 * [Template](https://github.com/bounswe/bounswe2022group3/wiki/Personal-Efforts-Template)
+
+## Practice App
+
+* [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Requirements)
+* [Executive Summary](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Executive-Summary)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Use-Case-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Practice-App-Sequence-Diagrams)
