@@ -8,7 +8,11 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Attending a team/customer meeting|2 hours|Communication|10/11|
+|Attending a team meeting|2 hours|Communication|10/16|
+|Attending the first frontend team meeting|2~ hours|Communication|10/17|
+|Learning about next.js|3~ hours|Communication|10/19|
+
 
 ## Bilal Aytekin
 
