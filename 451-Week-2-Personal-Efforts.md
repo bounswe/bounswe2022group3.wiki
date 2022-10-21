@@ -45,8 +45,8 @@
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|10/11|
+|Attending a team meeting|2 hours|Communication|10/12|
 |Attending a team meeting|2 hours|Communication|10/16|
-|Attending the first backend team meeting|2~ hours|Communication|10/18|
 
 ## Mehmet Gökberk Arslan
 
@@ -66,7 +66,11 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Attending a team/customer meeting|2 hours|Communication|10/11|
+|Attending a team meeting|2 hours|Communication|10/12|
+|Attending a team meeting|2 hours|Communication|10/16|
+|Documenting [meeting notes for 10/11](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2316-11.10.2022) |2 hours|Communication|10/12|
+|Documenting [meeting notes for 10/12](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2317-12.10.2022)  |2 hours|Communication|10/13|
 
 ## Nurlan Dadashov
 
