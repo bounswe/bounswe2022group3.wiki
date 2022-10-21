@@ -20,7 +20,7 @@
 # Discussion Notes
 
 - We discussed how the general app layout should be like. We decided on following items :
-    - There will be a navigation bar at the bottom of the screen with `Home`, `Courses`, `Profile` tabs for now. There will be additions as we implement the project.
+    - There will be a navigation bar at the bottom of the screen with `Home`, `Courses`, `Notifications`, `Profile` tabs for now. There will be additions as we implement the project.
     - The colours and fonts we use should be the same with frontend team to provide a coherent application. This decision can be made at the weekly group meeting on 23.10.2022.
 - We decided what pages to implement until Milestone 1 in accordance with the [Meeting Notes on 18.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2318-16.10.2022). Then, we discussed about the components and the layout of each page. Here are the decisions:
     - **Login / Register Page**
