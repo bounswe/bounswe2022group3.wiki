@@ -83,4 +83,7 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Attending a team/customer meeting|2 hours|Communication|10/11|
+|Attending a team meeting|2 hours|Communication|10/12|
+|Attending a team meeting|2 hours|Communication|10/16|
+|Documenting [meeting notes for 10/16](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2318-16.10.2022) |2 hours|Communication|10/17|
