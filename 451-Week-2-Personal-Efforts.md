@@ -33,6 +33,7 @@
 |Organize the wiki sidebar and personal effort pages|20 minutes|Documentation|10/11|
 |Attending a team meeting|2 hours|Communication|10/16|
 |Attending the first backend team meeting|2~ hours|Communication|10/18|
+|Attending a backend team meeting|1 hour|Communication|10/20|
 
 ## Hatice Şule Erkul
 
