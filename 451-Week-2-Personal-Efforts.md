@@ -34,6 +34,7 @@
 |Attending a team meeting|2 hours|Communication|10/16|
 |Attending the first backend team meeting|2~ hours|Communication|10/18|
 |Attending a backend team meeting|1 hour|Communication|10/20|
+|Adding 2 new models to database schemas|20 minutes|Implementation|10/22|
 
 ## Hatice Şule Erkul
 
