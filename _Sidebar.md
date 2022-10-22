@@ -9,7 +9,7 @@
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Sequence-Diagrams)
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
 * [Project Plan](https://github.com/bounswe/bounswe2022group3/wiki/Project-Plan)
-
+* [API specifications](https://github.com/bounswe/bounswe2022group3/wiki/API-Specifications)
 ## Team Members
 
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
