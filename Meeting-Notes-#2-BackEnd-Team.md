@@ -1,5 +1,5 @@
 **Date**:  20.10.2022\
-**Location**: Zoom \
+**Location**: Discord \
 **Time**: 22:00 - 23:00\
 **Note Taker**:  Kadir Ersoy
 
