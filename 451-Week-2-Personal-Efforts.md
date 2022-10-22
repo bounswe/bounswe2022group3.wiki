@@ -52,8 +52,9 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
-
+|Attending a team/customer meeting|2 hours|Communication|10/11|
+|Attending a team meeting|2 hours|Communication|10/12|
+|Attending a team meeting|2 hours|Communication|10/16|
 ## Mertcan Özkan
 
 |Task|Duration|Type of work|Date|
