@@ -16,8 +16,8 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|Revising the requirements|Documentation|1 hour|October 11|
-|Team meeting|2 hours|Communication|October 16|
+|Revising the requirements|Documentation|1 hour|10/11|
+|Team meeting|2 hours|Communication|10/16|
 
 ## Burak Yılmaz
 
@@ -62,7 +62,7 @@
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Attending the customer meeting|2 hours|Communication|10/11|
-|Updating the requirements page | 3 hours |Documentation|12/11|
+|Updating the requirements page | 3 hours |Documentation|10/12|
 |Attending a team meeting|2 hours|Communication|10/16|
 
 ## Muhammet Şen
