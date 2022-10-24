@@ -2,7 +2,7 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|Updating the requirements|Documentation|1 hour|10/11|
+|Updating the requirements|Documentation|1 hour|10/15|
 |Attending a team/customer meeting|2 hours|Communication|10/11|
 |Attending a team meeting|2 hours|Communication|10/16|
 
