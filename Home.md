@@ -35,13 +35,22 @@ This project aims to create an e-learning platform that is motivated by learning
 * ~~[Ahmet Kudu](https://github.com/bounswe/bounswe2022group3/wiki/Ahmet-Kudu)~~ (Former)
 * ~~[Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)~~ (Former)
 
+## Milestones
+
+### 451
+
+#### 1
+
+- [Individual Reports](individual-reports-451)
+
 ## Meetings
 
 Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays. 
 
 ### 451
 
-**Group Meetings:** 
+**Group Meetings:**
+
 * [Week 1 - 09.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2315-09.10.2022)
 * [Week 2 - 11.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2316-11.10.2022)
 * [Week 2 - 12.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2317-12.10.2022)
@@ -50,11 +59,16 @@ Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays.
 
 **Backend Team Meetings:**
 
+* [Week 3 - 18.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--BackEnd-Team)
+* [Week 3 - 20.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-BackEnd-Team)
+* [Week 3 - 22.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-BackEnd-Team)
 
 **Frontend Team Meetings:**
+
 * [Week 3 - 17.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--Front-End-Team)
 
 **Mobile Team Meetings:**
+
 * [Week 3 - 19.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231-19.10.2022-Mobile-Team)
 
 ### 352
@@ -75,10 +89,6 @@ Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays.
 * [Week 8 - 22.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2312-22.04.2022)
 * [Week 10 - 09.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2313-09.05.2022)
 * [Week 11 - 17.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2314-17.05.2022)
-
-## Personal Efforts
-
-* [Template](https://github.com/bounswe/bounswe2022group3/wiki/Personal-Efforts-Template)
 
 ## Practice App
 
