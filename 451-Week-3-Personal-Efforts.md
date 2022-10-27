@@ -39,6 +39,13 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
+|Attending the first backend team meeting|2~ hours|Communication|10/18|
+|Attending a backend team meeting|1 hour|Communication|10/20|
+|Adding user model to database schemas|2 hours|Implementation|10/22-23|
+|Adding tokens model to database schemas|2 hours|Implementation|10/22-23|
+|Creating auth middleware|3 hours|Implementation|10/22-23|
+|Creating functions related to the Registration/Login/Logout [#302](https://github.com/bounswe/bounswe2022group3/issues/302)|6 hours|Implementation|10/22-23|
+|Reviewing Pull requests [#298](https://github.com/bounswe/bounswe2022group3/pull/298), [#308](https://github.com/bounswe/bounswe2022group3/pull/308), [ #297](https://github.com/bounswe/bounswe2022group3/pull/297), [#291](https://github.com/bounswe/bounswe2022group3/pull/291)|30 minutes|Implementation|10/22-23|
 
 ## Mehmet Gökberk Arslan
 
