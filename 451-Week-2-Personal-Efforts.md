@@ -35,10 +35,6 @@
 |Attending a team/customer meeting|2 hours|Communication|10/11|
 |Organize the wiki sidebar and personal effort pages|20 minutes|Documentation|10/11|
 |Attending a team meeting|2 hours|Communication|10/16|
-|Attending the first backend team meeting|2~ hours|Communication|10/18|
-|Attending a backend team meeting|1 hour|Communication|10/20|
-|Adding 2 new models to database schemas|30 minutes|Implementation|10/22-23|
-|Creating functions related to the _Course_ and _Enrollment_ schemas|2 hours|Implementation|10/22-23|
 
 ## Hatice Şule Erkul
 
