@@ -72,6 +72,7 @@
 |Attending a frontend team meeting|1 hour|Communication|
 |Frontend project setup|3 hours|Coding|
 |Developed registration/login page|3 hours|Coding|
+|Reviewing code|2 hours|Coding|
 
 ## Salim Kemal Tirit
 
