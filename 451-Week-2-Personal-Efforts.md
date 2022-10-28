@@ -83,7 +83,7 @@
 ## Nurlan Dadashov
 
 |Task|Duration|Type of work|
-|---|---|---|---|
+|---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|
 |Attending a frontend team meeting|2 hours|Communication|
 
