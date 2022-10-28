@@ -82,9 +82,10 @@
 
 ## Nurlan Dadashov
 
-|Task|Duration|Type of work|Date|
+|Task|Duration|Type of work|
 |---|---|---|---|
-|||||
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend team meeting|2 hours|Communication|
 
 ## Salim Kemal Tirit
 
