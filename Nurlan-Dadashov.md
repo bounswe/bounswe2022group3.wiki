@@ -1,5 +1,5 @@
 ## About
-Hello, world! I'm Nurlan Dadashov. I'm a Junior Computer Engineering student in Boğaziçi University and a member of the 3rd Group in CmpE352 (Spring 2022). I'm a Frontend Developer.
+Hello, world! I'm Nurlan Dadashov. I'm a senior Computer Engineering student in Boğaziçi University and a member of the 3rd Group in CmpE352 (Spring 2022). I'm a Frontend Developer.
 
 ## Skills
 
