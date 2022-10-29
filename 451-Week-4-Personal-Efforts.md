@@ -16,3 +16,11 @@
 |Developed notes page|2 hours|Coding|
 |Developed general layout for learning space|2 hours|Coding|
 |Reviewing other team member's code|1 hour|Review|
+
+## Kadir Ersoy
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Reviewing a backend PR [#294](https://github.com/bounswe/bounswe2022group3/pull/294)|2 hours|Review|
+|Documenting individual report for milestone 1|2 hours|Documentation|
