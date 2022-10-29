@@ -7,4 +7,4 @@
 3. Main contributions: I have attended many meetings with the entire team present, only the back-end team and with the customer. I have reviewed the software requirements, diagrams, user scenarios and mockups of the project. I have contributed to the wiki of the project, creating and organizing management pages. I have created issues related specifically to me or to the entire team. For the back-end, I have created 2 database schemas (Course and Enrollment) and API functions related to these schemas, requested by the front-end and mobile teams.
     - Code related significant issues: #301, #303
     - Management related significant issues: #258, #304
-4. Pull requests: #297
+4. Pull requests: #297, 308, 310, 315, 321
