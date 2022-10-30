@@ -1,6 +1,6 @@
 # Individual Reports
 
-## Furkan Akkurt
+### Furkan Akkurt
 
 1. Member: My name is Salih Furkan Akkurt. I'm from Group 3.
 2. Responsibilities: I was initially given the assignments of reviewing the software requirements, diagrams, user scenarios and mockups of the project. Afterwards, we've split into teams and I'm now part of the back-end team. In the back-end team, I was given the assignments of creating 2 database schemas (Course and Enrollment), in line with the class diagram, and several functions for these schemas, in line with the API specifications given by the front-end and mobile teams.
@@ -8,3 +8,15 @@
     - Code related significant issues: #301, #303
     - Management related significant issues: #258, #304
 4. Pull requests: #297, 308, 310, 315, 321
+
+### Kadir Ersoy
+-  **Member**: Kadir Ersoy - 2018400252 - Group 3 - Backend Team
+- **Responsibilities**: I have been assigned to work on register/login endpoints and authorization middleware for the backend.
+- **Main contributions**: 
+  - I have reviewed a part of the requirements/designs and updated them. 
+  - I have implemented `/register` , `/login`, `/logout` endpoints.
+  - I have set up authorization middleware for backend.
+- **Code related significant issues**: [#302](https://github.com/bounswe/bounswe2022group3/issues/302) 
+- **Management related significant issues**: [#268](https://github.com/bounswe/bounswe2022group3/issues/268) , [#269](https://github.com/bounswe/bounswe2022group3/issues/269) .
+- **Pull requests**: [#293](https://github.com/bounswe/bounswe2022group3/pull/293), [#332](https://github.com/bounswe/bounswe2022group3/pull/332) 
+- **Additional information**: I have helped the team with PR reviews.
