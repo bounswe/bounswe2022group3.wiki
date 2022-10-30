@@ -144,9 +144,9 @@
 		* 2.1.2.7.1. The system shall keep a rating point between one to five for each user that is a lecturer.
 			* 2.1.2.7.1.2. System shall keep the total number of ratings that are given to all courses of the lecturer by the users. The rating point shall be the average of these ratings.
 	* 2.1.2.8. Notes
-		* 2.1.2.7.1. The system shall keep a notes section in the profile page.
-		* 2.1.2.7.1. System shall keep all the notes that user has taken during any coure that user has enrolled to.
-		* 2.1.2.7.1. The system shall categorize notes according to courses that they were taken in.
+		* 2.1.2.8.1. The system shall keep a notes section in the profile page.
+		* 2.1.2.8.2. System shall keep all the notes that user has taken during any coure that user has enrolled to.
+		* 2.1.2.8.3. The system shall categorize notes according to courses that they were taken in.
 * 2.1.3. Following
 	* 2.1.3.1. The system shall keep records of user profiles that are followed by the user.
 	* 2.1.3.2. The system shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio ,notes ,annotations and activities.
