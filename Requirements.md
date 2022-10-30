@@ -117,19 +117,19 @@
 	* 2.1.2.2. Achievements
 		* 2.1.2.2.1. The system shall keep an achievement section for each user.
 		* 2.1.2.2.2. The system shall keep a predefined list of badges that can be earned by a user.
-		* 2.1.2.2.3. Users will gain a badge when one the following occurs: a learner completes a course, a learner completes one section of the course, a lecturer opens a new course and a lecturer receives a review point that is greater than 4. (see 2.1.2.7.2.)
+		* 2.1.2.2.3. Users will gain a badge when one the following occurs: a learner completes a course, a learner completes one chapter of the course, a lecturer opens a new course ,a lecturer arranges an event, and lecturer creates a quiz.
 		* 2.1.2.2.4. The system shall allow a lecturer to add more badges to the badge list of the course they created.
 		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
 		* 2.1.2.3.1. The system shall keep an interests section in the profile page.
 		* 2.1.2.3.2. The system shall keep a predefined list for the possible interests a user may have.
 			* 2.1.2.3.2.1. The system shall promote users to choose from this list to define their interests.
-			* 2.1.2.3.2.2. Interests page shall be created based on the selections of a user from this list.
+			* 2.1.2.3.2.2. Interests section shall be created based on the selections of a user from this list.
 	* 2.1.2.4. Activities
 		* 2.1.2.4.1. The system shall keep an activities section for each user.
 		* 2.1.2.4.2. Activities page shall be visible to the users that follow the owner of the profile page.
-		* 2.1.2.4.3. The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a course or a section of it, a learner enrolls in a new course, a learner drops a course or a learner attends a quiz.
-		* 2.1.2.4.4. The system shall update the activities page when at least one of the following happens: if a user is also a lecturer in a course, the lecturer arranges a meeting or joins one, the lecturer opens a new course, the lecturer closes a course or the lecturer opens a quiz for one course.
+		* 2.1.2.4.3. The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a course or a section of it, a learner enrolls in a new course or a learner drops a course.
+		* 2.1.2.4.4. The system shall update the activities page when at least one of the following happens: if a user is also a lecturer in a course, the lecturer arranges a meeting or joins one, the lecturer opens a new course or the lecturer opens a quiz for one course.
 	* 2.1.2.5. Monitoring
 		* 2.1.2.5.1. The system shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course and how many quizzes the learner have attended so far for each course.
 		* 2.1.2.5.2. The system shall keep a monitoring page section for every course that the learner takes.
@@ -142,10 +142,14 @@
 			* 2.1.2.6.2.2. Knowledge page shall be created based on the selections of a user from this list.
 	* 2.1.2.7. Rating
 		* 2.1.2.7.1. The system shall keep a rating point between one to five for each user that is a lecturer.
-			* 2.1.2.7.2.1. The rating point shall be the average of the ratings of the courses that a user gives.
+			* 2.1.2.7.1.2. System shall keep the total number of ratings that are given to all courses of the lecturer by the users. The rating point shall be the average of these ratings.
+	* 2.1.2.8. Notes
+		* 2.1.2.7.1. The system shall keep a notes section in the profile page.
+		* 2.1.2.7.1. System shall keep all the notes that user has taken during any coure that user has enrolled to.
+		* 2.1.2.7.1. The system shall categorize notes according to courses that they were taken in.
 * 2.1.3. Following
 	* 2.1.3.1. The system shall keep records of user profiles that are followed by the user.
-	* 2.1.3.2. The system shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio and activities.
+	* 2.1.3.2. The system shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio ,notes ,annotations and activities.
 
 * 2.1.4. Privacy
     * 2.1.4.1. Users shall be able to change their privacy settings. A user shall have a public or a private profile. (described in 3.3.6.)
