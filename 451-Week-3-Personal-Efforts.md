@@ -55,8 +55,13 @@
 
 ## Mehmet Gökberk Arslan
 
-|Task|Duration|Type of work|Date|
-|---|---|---|---|
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending the first backend team meeting|2~ hours|Communication|
+|Attending a backend team meeting|1 hour|Communication|
+|Deploying sample app and getting ready for implementation[#275](https://github.com/bounswe/bounswe2022group3/issues/275)|2 hours|Implementation|
+|Adding personal information and user profile models to database schemas|4 hours|Implementation|
+|Creating functions related to user profile [#294](https://github.com/bounswe/bounswe2022group3/pull/294)|5 hours|Implementation|
 
 ## Mertcan Özkan
 
