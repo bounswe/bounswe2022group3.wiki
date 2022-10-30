@@ -3,6 +3,8 @@
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|10/25|
+|Documenting Individual Report for Customer Milestone 1|1 hour|Documentation|10/25|
+|Attending a team meeting|2 hours|Communication|10/30|
 
 ## Nurlan Dadashov
 
