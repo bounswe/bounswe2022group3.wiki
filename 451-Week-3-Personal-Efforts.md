@@ -5,8 +5,12 @@
 
 ## Berke Özdemir
 
-|Task|Duration|Type of work|Date|
-|---|---|---|---|
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend team meeting|1 hour|Communication|
+|Developed my/courses and home pages|4 hours|Coding|
+|Reviewing code|1 hours|Coding|
 
 
 ## Bilal Aytekin
