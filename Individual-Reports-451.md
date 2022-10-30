@@ -1,4 +1,3 @@
-# Individual Reports
 
 ### Furkan Akkurt
 
