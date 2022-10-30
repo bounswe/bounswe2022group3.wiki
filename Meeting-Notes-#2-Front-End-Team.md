@@ -28,14 +28,14 @@ Determining tasks and workload until milestone demo
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
-|Adding search functionality to my courses page|Berke Özdemir|28.10.2022|[#325] |
-| Creating layout containing the navigation bar| Berke Özdemir | 28.10.2022 | [#326] |
+|Adding search functionality to my courses page|Berke Özdemir|28.10.2022|[#325](https://github.com/bounswe/bounswe2022group3/issues/325) |
+| Creating layout containing the navigation bar| Berke Özdemir | 28.10.2022 | [#326](https://github.com/bounswe/bounswe2022group3/issues/326) |
 | Changing all instances of “course” in the code to “learning space”| All | 28.10.2022 | --- |
 | Changing all instances of “chapter” in the code to “section” | All | 28.10.2022 | --- |
 | Course summary page and enroll should be connected to api | Mertcan Özkan | 28.10.2022 | [#289](https://github.com/bounswe/bounswe2022group3/issues/289) |
 |Routing of the course summary page should be fixed | Mertcan Özkan | 28.10.2022 | [#289](https://github.com/bounswe/bounswe2022group3/issues/289) |
 | Login, register and email confirmation should be connected to api| Nurlan Dadashov | 28.10.2022| --- |
-| My courses page and user home page should be connected to api | Berke Özdemir | 28.10.2022| [#325]|
+| My courses page and user home page should be connected to api | Berke Özdemir | 28.10.2022| [#325](https://github.com/bounswe/bounswe2022group3/issues/325)|
 | Event popup should be implemented| Nurlan Dadashov | 28.10.2022| --- |
 | Discussions should be implemented| Nurlan Dadashov | 28.10.2022| --- |
 | Notes functionality should be implemented| Nurlan Dadashov | 28.10.2022| --- |
