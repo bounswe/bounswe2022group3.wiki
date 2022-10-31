@@ -46,7 +46,7 @@
 | Documenting meeting notes for [mobile team meeting](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231-19.10.2022-Mobile-Team) | 30 mins | Documentation |
 | Setting up project Environment (mentioned in [mobile team meeting notes](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231-19.10.2022-Mobile-Team))| 30 mins | Setup/Implementation |
 | Learning Flutter | 4 hours | Research |
-| PR review for [#282](https://github.com/bounswe/bounswe2022group3/pull/282) and [#296](https://github.com/bounswe/bounswe2022group3/pull/296) | 1.5 hours | Review |
+| PR review for [#282](https://github.com/bounswe/bounswe2022group3/pull/282) and [#296](https://github.com/bounswe/bounswe2022group3/pull/296) | 1 hour | Review |
 
 
 ## Kadir Ersoy
