@@ -37,15 +37,14 @@ Jack is an electrical engineering student in the University of Michigan. He is i
   - 1.3.3.1. Users shall be able to open a discussion post to ask questions.
   - 1.3.3.2. Users shall be able to make a comment to an existing discussion post.
 
-- 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
 - 2.2.1. The system shall provide an interface such that users can ask and answer questions.
-- 2.2.2. The system shall provide a discussion section for any type of user inside a course.
-   - 2.2.2.1. The system should support replying, mentioning and threaded messages to create a comment.
+- 2.2.2. The system shall provide a discussion section for any type of user inside a learning space.
+  - 2.2.2.1. The system should support replying, mentioning and threaded messages to create a comment.
 - 2.2.3. The system should support sharing resources and files.
 - 2.6.1. The system shall support annotating with text, images and URI.
   - 2.6.1.1. The system shall support external links in the case that users provide URI.
 - 2.6.2. The system shall support links that relate to semantic resources about the resource.
-- 2.6.3 The system shall provide a mechanism such that annotation can be applied to any context.
+- 2.6.3. The system shall provide a mechanism such that annotation can be applied to any note or learning space resource.
 
 # Mockup
 
