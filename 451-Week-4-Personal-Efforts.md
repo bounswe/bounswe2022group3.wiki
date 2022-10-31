@@ -46,5 +46,14 @@
 |Attending a weekly meeting|2 hours|Communication|
 |Reviewing PR [#318](https://github.com/bounswe/bounswe2022group3/pull/318)|30 mins|Review|
 
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend team meeting|1 hour|Communication|
+|Developing/fixing bugs of 'space' (course summary) page|2 hour|Coding|
+|Developed the asection of 'spaces' page(course details) |2 hours|Coding|
+|Reviewing other team member's code|30 mins|Review|
 
 
