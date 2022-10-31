@@ -20,14 +20,14 @@ Jack is an electrical engineering student in the University of Michigan. He is i
 ## Preconditions
 
 - Jack has an account on the platform and already logged in.
-- He has enrolled in CS104 (_Introduction to web development_ course) one week ago.
+- He has joined to Web Development Space one week ago.
 
 ## Scenario Actions
 
-- After watching the first week's content, Jack tries to set up his own computer for web development. He downloaded the IDE specified in the lecture; however, he chose x64 instead of the x86 architecture. IDE seems to be installed but Jack sees that it is not working as expected. He decides to ask about this to the lecturer and his classmates.
-- He visits the discussions page of CS104. He looks through other questions before creating a duplicate question however there are no similar questions about the trouble he is experiencing.
+- After watching the tutorial video on the space, Jack tries to set up his own computer for web development. He downloaded the IDE specified in the video; however, he chose x64 instead of the x86 architecture. IDE seems to be installed but Jack sees that it is not working as expected. He decides to ask about this to his co-learners.
+- He visits the discussions page of Web Development. He looks through other questions before creating a duplicate question however there are no similar questions about the trouble he is experiencing.
 - He creates a new question by describing the status and adding a few screenshots. 
-- After some time, a classmate responds by asking questions about his computer and operating system. After some back and forth, his classmate provides a link for Jack and wants him to download the installer he provided. 
+- After some time, a co-learner responds by asking questions about his computer and operating system. After some back and forth, his co-learner provides a link for Jack and wants him to download the installer he provided. 
 - Jack goes to the URL, downloads and installs the correct version of the IDE.
 - After testing for a minute, he thanks his classmate and closes the discussion.
 
