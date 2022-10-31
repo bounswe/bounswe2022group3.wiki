@@ -19,3 +19,16 @@
 - **Management related significant issues**: [#268](https://github.com/bounswe/bounswe2022group3/issues/268) , [#269](https://github.com/bounswe/bounswe2022group3/issues/269) .
 - **Pull requests**: [#293](https://github.com/bounswe/bounswe2022group3/pull/293), [#332](https://github.com/bounswe/bounswe2022group3/pull/332) 
 - **Additional information**: I have helped the team with PR reviews.
+
+### Muhammet Şen
+-  **Member**: Muhammet Şen - 2018400192 - Group 3 - Mobile Team
+- **Responsibilities**: I have been assigned to initialize the mobile app project, design and implement homepage and search page.
+- **Main contributions**: 
+  - Initialized the Flutter project, BUcademy
+  - Created a view - viewmodel - service structure to have consistincy between different team members 
+  - Implemented homepage and search views
+  - Established connection structure with our backend  
+- **Code related significant issues**: [#281](https://github.com/bounswe/bounswe2022group3/issues/281), [#295](https://github.com/bounswe/bounswe2022group3/issues/295), [#316](https://github.com/bounswe/bounswe2022group3/issues/316)
+- **Management related significant issues**:  [#276](https://github.com/bounswe/bounswe2022group3/issues/276), [#270](https://github.com/bounswe/bounswe2022group3/issues/270)
+- **Pull requests**: [#282](https://github.com/bounswe/bounswe2022group3/pull/282), [#296](https://github.com/bounswe/bounswe2022group3/pull/296), [#317](https://github.com/bounswe/bounswe2022group3/pull/317/)
+- **Additional information**: I have reviewed PRs of my team members
