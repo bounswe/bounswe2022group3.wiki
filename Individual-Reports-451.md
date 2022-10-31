@@ -31,3 +31,13 @@
 - **Management related significant issues**:  [#276](https://github.com/bounswe/bounswe2022group3/issues/276), [#270](https://github.com/bounswe/bounswe2022group3/issues/270)
 - **Pull requests**: [#282](https://github.com/bounswe/bounswe2022group3/pull/282), [#296](https://github.com/bounswe/bounswe2022group3/pull/296), [#317](https://github.com/bounswe/bounswe2022group3/pull/317/)
 - **Additional information**: I have reviewed PRs of my team members
+
+### Mertcan Özkan
+-  **Member**: Mertcan Özkan - 2019400081- Group 3 - Frontend Team
+- **Responsibilities**: I have been assigned to work on course summary page and a section in course detail page.
+- **Main contributions**: 
+  - I have implemented the 'space' page (course summary page).
+  - I have implemented the topics grid and icons of the course details page, these were later incorparated into course details page by Nurlan. 
+- **Code related significant issues** - [#289](https://github.com/bounswe/bounswe2022group3/issues/289):   
+- **Pull requests** - [#286](https://github.com/bounswe/bounswe2022group3/pull/286).
+- **Additional information**: I have helped the team with PR reviews.
