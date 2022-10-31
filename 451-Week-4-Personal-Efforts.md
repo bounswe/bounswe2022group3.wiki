@@ -27,3 +27,15 @@
 |Attending a team/customer meeting|2 hours|Communication|
 |Reviewing a backend PR [#294](https://github.com/bounswe/bounswe2022group3/pull/294)|2 hours|Review|
 |Documenting individual report for milestone 1|2 hours|Documentation|
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Deploying our backend to AWS|30 mins|Implementation|
+|Creating the class - service structure to connect to our backend[#316](https://github.com/bounswe/bounswe2022group3/issues/316)|3 hours|Implementation|
+|Connecting homepage and search course pages to the backend|1 hour|Implementation|
+|Creating User Service, creating authentication and authorization structure|3 hours|Implementation|
+|Attending a weekly meeting|2 hours|Communication|
+|Reviewing PR [#318](https://github.com/bounswe/bounswe2022group3/pull/318)|30 mins|Review|
+
+
+
