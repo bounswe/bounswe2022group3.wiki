@@ -20,7 +20,7 @@
 |Attending a team/customer meeting|2 hours|Communication|
 |Attending a mobile team meeting|1.5 hours|Communication|
 |Learning Flutter|2 hours|Research|
-|Catching up with `app/mobile`|2 hours|Research|
+|Catching up with `app/mobile`|2 hours|Review|
 
 ## Burak Yılmaz
 
