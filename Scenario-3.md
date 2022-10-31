@@ -37,16 +37,18 @@ Then, edit or delete those notes by respectively clicking:
 
 ## Acceptance Criteria
 
-* 1.3.4. Users shall be able to use the note taking features. (described in 2.3.)
-* 2.3.1. The system shall provide learners the ability to create notes.
-* 2.3.2. The system shall provide learners the ability to save notes in their profile page.
-* 2.3.3. The system shall show the saved notes of a learner in their profile page.
-* 2.3.3.1. The system should provide learners the option to sort notes according to date or popularity.
-* 2.3.3.2. The system should provide learners the option to show previous notes according to filters.
-* 2.3.3.2.1. The note filters should enable learners to filter by course name or lecturer.
-* 2.3.4. The system shall provide learners the ability delete or rearrange their note taking pages.
-* 2.3.5. The system shall provide registered learners the ability to connect, annotate and tag notes.
-* 2.3.6. The system shall provide learners the ability to share their notes with others.
+- 1.3.4. Users shall be able to use note taking features.
+  - 1.3.4.1. Users shall be able to create notes.
+  - 1.3.4.2. Users shall be able to save notes in their profile page.
+  - 1.3.4.3. Users shall be able to view their saved notes on their profile page.
+  - 1.3.4.3.1. Users should be able to sort notes according to date.
+  - 1.3.4.3.2. Users should be able to filter notes by learning space name.
+  - 1.3.4.4. Users shall be able to delete or edit their notes.
+  - 1.3.4.5. Users shall be able to connect, annotate and tag notes.
+  - 1.3.4.6. Users shall be able to share their notes with other users.
+- 2.3.1 The system shall provide a notes section in profile.
+- 2.3.2 The system shall support viewing notes of public and followed users on their profiles. Similarly notes reached by shared links should be visible if only the sharing end is public or followed.
+- 2.3.3 The system shall provide registered learners the ability to connect, annotate and tag notes.
 
 # Mockup
 
