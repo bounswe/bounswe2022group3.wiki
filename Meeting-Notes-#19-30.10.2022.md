@@ -61,7 +61,7 @@
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
 | Review Requirements | Gokberk Arslan | 31.10.2022 | |
-| Review Use cases | Furkan Akkurt | 31.10.2022 | |
+| Review Use cases | Furkan Akkurt | 31.10.2022 | #329 |
 | Review Class Diagrams | Burak Yilmaz | 31.10.2022 | |
 | Review Scenarios | Kadir Ersoy | 31.10.2022 | |
 | Get ready/practice for presentation | Nurlan, Salim | 31.10.2022 | |
