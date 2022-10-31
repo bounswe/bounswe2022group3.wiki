@@ -33,9 +33,10 @@ Jack is an electrical engineering student in the University of Michigan. He is i
 
 ## Acceptance Criteria
 
-- 1.3.3. Users shall be able to use the communication channel. (described in 2.2.)
-   - 1.3.3.1. Users shall be able to open a discussion post to ask questions.
-   - 1.3.3.2. Users shall be able to make a comment to an existing question.
+- 1.3.3. Users shall be able to use the discussion channel of the learning spaces they joined in. (described in 2.2.)
+  - 1.3.3.1. Users shall be able to open a discussion post to ask questions.
+  - 1.3.3.2. Users shall be able to make a comment to an existing discussion post.
+
 - 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
 - 2.2.1. The system shall provide an interface such that users can ask and answer questions.
 - 2.2.2. The system shall provide a discussion section for any type of user inside a course.
