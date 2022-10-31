@@ -1,7 +1,7 @@
 ## Glossary
 - **Account Activation**: Confirmation of an account registration.
 - **Achievements**: A record of completed sections and/or learning spaces of a user.
-- **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, enrolling in a learning space, etc.).
+- **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, joining in a learning space, etc.).
 - **Admin User:** The type of user, who is responsible for the moderation of the system.
 - **Annotation**: Content referring to some other resource.
 - **Badge:** The thing users gain when they complete some topics of learning spaces, or achieve the basic system milestones.
@@ -14,12 +14,12 @@
 - **Learning Space Resource:** A part of a learning space that consists of a part of the learning space material. It can be only text or supported with audiovisual media.
 - **Discussion:** A forum-like post inside learning spaces that is used to ask questions or exchange information.
 - **Event**: Planned organization in which the attendees are users of this platform.
-- **Feedback:** A text consisting of thoughts of enrolled learners of a learning space about that learning space.
+- **Feedback:** A text consisting of thoughts of joined learners of a learning space about that learning space.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Interests**: A user's preferred topics and learning spaces.
 - **Interface**: The graphical platform provided by this application to supply users with ease of use.
 - **Knowledge**: A user's previous experience consisting of given learning spaces if the user is a lecturer and completed learning spaces if the user is learner.
-- **Learner**: The type of user that is enrolled in a learning space.
+- **Learner**: The type of user that is joined in a learning space.
 - **Lecturer**: Users that can create learning spaces and have admin privileges on the learning spaces they created, such as uploading resources, creating events and creating polls.
 - **Note Taking**: The act of recording information.
 - **Meeting**: An assembly of users, created by users.
@@ -66,9 +66,9 @@
   <summary><b>1.3. User Actions</b></summary>
 
 - 1.3.1. Users shall be able to block other users. (described in 3.3.6)
-    - 1.3.1.1 Blocked users shall not be able to view the blocking user’s profile, enroll to their learning spaces, and comment on discussion posts they have created.
+    - 1.3.1.1 Blocked users shall not be able to view the blocking user’s profile, join to their learning spaces, and comment on discussion posts they have created.
 - 1.3.2. Users shall be able to follow other users. (described in 2.1.3)
-- 1.3.3. Users shall be able to use the discussion channel of the learning spaces they enrolled in. (described in 2.2.)
+- 1.3.3. Users shall be able to use the discussion channel of the learning spaces they joined in. (described in 2.2.)
     - 1.3.3.1. Users shall be able to open a discussion post to ask questions.
     - 1.3.3.2. Users shall be able to make a comment to an existing discussion post.
 - 1.3.4. Users shall be able to use note taking features.
@@ -84,16 +84,16 @@
 - 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
     - 1.3.6.1. User shall select a portion of the text to annotate.
     - 1.3.6.2. User should be able to turn on and off annotation visibility.
-- 1.3.7. Users shall be able to enroll to any learning space they want to.
+- 1.3.7. Users shall be able to join to any learning space they want to.
 - 1.3.8. Users shall be able to open a learning space in any subject and they don't need to provide any document regarding their experience on the topic.
-    - 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their learning space. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
+    - 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students joined in their learning space. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
     - 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be face-to-face or online.
     - 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota) of the event.
     - 1.3.8.4. The lecturer shall have the right to cancel the event.
 - 1.3.9. Users shall be able to delete their accounts.
 - 1.3.10. Users shall be able to change their password.
-- 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes, in the case that quota is not full.
-- 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have enrolled in.
+- 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their joined classes, in the case that quota is not full.
+- 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have joined in.
 - 1.3.13. Users shall be able to comment on the learning space topics, to discuss about the resource.
 - 1.3.14. Guest users shall be able to view available learning spaces on the site and their details like title, description and rating.
 
@@ -128,13 +128,13 @@
 	* 2.1.2.4. Activities
 		* 2.1.2.4.1. The system shall keep an activities section for each user.
 		* 2.1.2.4.2. Activities page shall be visible to the users that follow the owner of the profile page.
-		* 2.1.2.4.3. The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a learning space or a section of it, a learner enrolls in a new learning space or a learner drops a learning space.
+		* 2.1.2.4.3. The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a learning space or a section of it, a learner joins in a new learning space or a learner drops a learning space.
 		* 2.1.2.4.4. The system shall update the activities page when at least one of the following happens: if a user is also a lecturer in a learning space, the lecturer arranges a meeting or joins one, the lecturer opens a new learning space or the lecturer opens a quiz for one learning space.
 	* 2.1.2.5. Monitoring
 		* 2.1.2.5.1. The system shall keep track of the learner process in a learning space showing the following features: how many sections of a learning space completed so far, the remaining sections of the learning space and how many quizzes the learner have attended so far for each learning space.
 		* 2.1.2.5.2. The system shall keep a monitoring page section for every learning space that the learner takes.
 		* 2.1.2.5.3. If a learner drops a learning space, their monitoring record shall be deleted.
-		* 2.1.2.5.4. If a user is also a lecturer, the following statistics shall be kept by the system about each learning space that the user gives: how many users have enrolled in the learning space, how many users have completed the learning space, how many users have dropped the learning space and how many users have attended which quizzes of a learning space.
+		* 2.1.2.5.4. If a user is also a lecturer, the following statistics shall be kept by the system about each learning space that the user gives: how many users have joined in the learning space, how many users have completed the learning space, how many users have dropped the learning space and how many users have attended which quizzes of a learning space.
 	* 2.1.2.6. Knowledge
 		* 2.1.2.6.1. The system shall keep a knowledge section in the profile page.
 		* 2.1.2.6.2. The system shall keep a predefined list for the possible knowledge a user may have.
@@ -145,7 +145,7 @@
 			* 2.1.2.7.1.2. System shall keep the total number of ratings that are given to all learning spaces of the lecturer by the users. The rating point shall be the average of these ratings.
 	* 2.1.2.8. Notes
 		* 2.1.2.8.1. The system shall keep a notes section in the profile page.
-		* 2.1.2.8.2. System shall keep all the notes that user has taken during any coure that user has enrolled to.
+		* 2.1.2.8.2. System shall keep all the notes that user has taken during any coure that user has joined to.
 		* 2.1.2.8.3. The system shall categorize notes according to learning spaces that they were taken in.
 * 2.1.3. Following
 	* 2.1.3.1. The system shall keep records of user profiles that are followed by the user.
@@ -212,7 +212,7 @@
   <summary><b>2.7. Notifications</b></summary>
 
 * 2.7.1. The system shall provide in-app and push notifications.
-* 2.6.2. The system shall send notifications to the users if any of the following happens: a learning space they have created has a new user enrolled, an event is created and/or cancelled in a learning space they are enrolled in, another users follows or requests to follow them, and a user they have sent following request accepts their request. 
+* 2.6.2. The system shall send notifications to the users if any of the following happens: a learning space they have created has a new user joined, an event is created and/or cancelled in a learning space they are joined in, another users follows or requests to follow them, and a user they have sent following request accepts their request. 
 </details>
 
 # Non-Functional Requirements
