@@ -63,3 +63,17 @@
 - **Management related significant issues**:  [#260](https://github.com/bounswe/bounswe2022group3/issues/260), [#270](https://github.com/bounswe/bounswe2022group3/issues/270)
 - **Pull requests**: [#277](https://github.com/bounswe/bounswe2022group3/pull/277), [#309](https://github.com/bounswe/bounswe2022group3/pull/309), [#320](https://github.com/bounswe/bounswe2022group3/pull/320/)
 - **Additional information**: I have reviewed PRs of my team members and have been coordinating work of Frontend team
+
+
+### Berke Özdemir
+-  **Member**: Berke Özdemir - 2016400246 - Group 3 - Frontend Team
+- **Responsibilities**: I have been assigned to work on home page, user page and search functionality for the web application.
+- **Main contributions**: 
+  - I have created the home component and user courses component.
+  - I have implemented the navbar component to use in those pages.
+  - I have implemented a course card component to use in those pages.
+  
+- **Code related significant issues**: [#325](https://github.com/bounswe/bounswe2022group3/issues/325)  , [#326](https://github.com/bounswe/bounswe2022group3/issues/326)
+- **Management related significant issues**: [#276](https://github.com/bounswe/bounswe2022group3/issues/276), [#269](https://github.com/bounswe/bounswe2022group3/issues/269)
+- **Pull requests**: [#324](https://github.com/bounswe/bounswe2022group3/issues/324), [#336](https://github.com/bounswe/bounswe2022group3/issues/336)
+- **Additional information**: I have helped the team with PR reviews.
