@@ -41,3 +41,13 @@
 - **Code related significant issues** - [#289](https://github.com/bounswe/bounswe2022group3/issues/289):   
 - **Pull requests** - [#286](https://github.com/bounswe/bounswe2022group3/pull/286).
 - **Additional information**: I have helped the team with PR reviews.
+
+### Hatice Şule Erkul
+-  **Member**: Hatice Şule Erkul - 2017400051 - Group 3 - Mobile Team
+- **Responsibilities**: I have been assigned to design and implement profile page.
+- **Main contributions**: 
+  - Implemented profile views
+- **Code related significant issues**: [#327](https://github.com/bounswe/bounswe2022group3/issues/327)
+- **Management related significant issues**:  [#263](https://github.com/bounswe/bounswe2022group3/issues/263) [#269](https://github.com/bounswe/bounswe2022group3/issues/269)
+- **Pull requests**: [#337](https://github.com/bounswe/bounswe2022group3/pull/337)
+- **Additional information**: I have reviewed PRs of my team members ( [#282](https://github.com/bounswe/bounswe2022group3/pull/282) and [#296](https://github.com/bounswe/bounswe2022group3/pull/296) )
