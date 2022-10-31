@@ -28,6 +28,7 @@
 |Reviewing a backend PR [#294](https://github.com/bounswe/bounswe2022group3/pull/294)|2 hours|Review|
 |Documenting individual report for milestone 1|2 hours|Documentation|
 
+## Muhammet Şen
 |Task|Duration|Type of work|
 |---|---|---|
 |Deploying our backend to AWS|30 mins|Implementation|
