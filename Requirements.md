@@ -7,11 +7,11 @@
 - **Badge:** The thing users gain when they complete some topics of learning spaces, or achieve the basic system milestones.
 - **Banning a user:** Taking away a user's access to the platform.
 - **Bio**: “About me” section of a user.
-- **Topic:** A part of a learning space that consists of learning space contents, if a user completes a topic, that has a badge  they will receive a badge
+- **Topic:** A part of a learning space that consists of learning space resources, if a user completes a topic, that has a badge  they will receive a badge
 - **Comment**: A text typed down by users when they reply, mention or thread messages.
 - **Communication channel**: A platform users can use to get in touch.
-- **Learning space**: Structured educational content that is uploaded by lecturers.
-- **Learning space Content:** A part of a learning space that consists of a part of the learning space material. It can be only text or supported with audiovisual media.
+- **Learning Space**: Structured educational resource that is uploaded by lecturers.
+- **Learning Space Resource:** A part of a learning space that consists of a part of the learning space material. It can be only text or supported with audiovisual media.
 - **Discussion:** A forum-like post inside learning spaces that is used to ask questions or exchange information.
 - **Event**: Planned organization in which the attendees are users of this platform.
 - **Feedback:** A text consisting of thoughts of enrolled learners of a learning space about that learning space.
@@ -20,11 +20,11 @@
 - **Interface**: The graphical platform provided by this application to supply users with ease of use.
 - **Knowledge**: A user's previous experience consisting of given learning spaces if the user is a lecturer and completed learning spaces if the user is learner.
 - **Learner**: The type of user that is enrolled in a learning space.
-- **Lecturer**: Users that can create learning spaces and have admin privileges on the learning spaces they created, such as uploading content, creating events and creating polls.
+- **Lecturer**: Users that can create learning spaces and have admin privileges on the learning spaces they created, such as uploading resources, creating events and creating polls.
 - **Note Taking**: The act of recording information.
 - **Meeting**: An assembly of users, created by users.
 - **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
-- **Popularity**: A degree of positive and negative opinions on a lecturer, a learning space, or other content in the application.
+- **Popularity**: A degree of positive and negative opinions on a lecturer, a learning space, or other resource in the application.
 - **Prerequisite Learning space**: A learning space that is required to take another learning space.
 - **Profile Page**: A page of a user giving information about that user.
 - **Public Profile**: A profile page that every user of the application can view.
@@ -94,7 +94,7 @@
 - 1.3.10. Users shall be able to change their password.
 - 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes, in the case that quota is not full.
 - 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have enrolled in.
-- 1.3.13. Users shall be able to comment on the learning space topics, to discuss about the content.
+- 1.3.13. Users shall be able to comment on the learning space topics, to discuss about the resource.
 - 1.3.14. Guest users shall be able to view available learning spaces on the site and their details like title, description and rating.
 
 </details>
@@ -204,7 +204,7 @@
 * 2.6.1. The system shall support annotating with text, images and URI.
 	* 2.6.1.1. The system shall support external links in the case that users provide URI.
 * 2.6.2. The system shall support links that relate to semantic resources about the resource.
-* 2.6.3. The system shall provide a mechanism such that annotation can be applied to any note or learning space content.
+* 2.6.3. The system shall provide a mechanism such that annotation can be applied to any note or learning space resource.
 * 2.6.4. The system shall highlight annotated text portions to emphasize annotation.
 </details>
 
