@@ -75,8 +75,12 @@
 
 ## Mertcan Özkan
 
-|Task|Duration|Type of work|Date|
-|---|---|---|---|
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend team meeting and note taking|1 hour|Communication|
+|Developed  'space' (course details) page|5 hours|Coding|
+
 
 ## Muhammet Şen
 
