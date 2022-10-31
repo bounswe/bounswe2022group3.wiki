@@ -53,7 +53,7 @@
 |Attending a team/customer meeting|2 hours|Communication|
 |Attending a frontend team meeting|1 hour|Communication|
 |Developing/fixing bugs of 'space' (course summary) page|2 hour|Coding|
-|Developed the asection of 'spaces' page(course details) |2 hours|Coding|
+|Developed  a section of 'spaces' page(course details) |2 hours|Coding|
 |Reviewing other team member's code|30 mins|Review|
 
 
