@@ -5,7 +5,15 @@
 |Attending a team/customer meeting|2 hours|Communication|10/25|
 |Documenting Individual Report for Customer Milestone 1|1 hour|Documentation|10/25|
 |Attending a team meeting|2 hours|Communication|10/30|
-|Fixing backend related to Course and Enrollment models and functions|1 hour|Implementation||
+|Fixing backend related to Course and Enrollment models and functions|1 hour|Implementation|
+
+## Bilal Aytekin
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a weekly meeting|2 hours|Communication|
+|Documenting individual report for Milestone 1|1 hour|Documentation|
+|Designing the login and registration pages|4 hours|Implementation|
 
 ## Nurlan Dadashov
 
