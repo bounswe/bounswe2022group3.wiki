@@ -56,4 +56,10 @@
 |Developed  a section of 'spaces' page(course details) |2 hours|Coding|
 |Reviewing other team member's code|30 mins|Review|
 
+## Hatice Şule Erkul
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending weekly team meeting|2 hours|Communication|
+|Implementing profile page for mobile [#337](https://github.com/bounswe/bounswe2022group3/pull/337)|8 hour|Implementation|
 
