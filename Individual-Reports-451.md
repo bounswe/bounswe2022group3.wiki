@@ -51,3 +51,15 @@
 - **Management related significant issues**:  [#263](https://github.com/bounswe/bounswe2022group3/issues/263) [#269](https://github.com/bounswe/bounswe2022group3/issues/269)
 - **Pull requests**: [#337](https://github.com/bounswe/bounswe2022group3/pull/337)
 - **Additional information**: I have reviewed PRs of my team members ( [#282](https://github.com/bounswe/bounswe2022group3/pull/282) and [#296](https://github.com/bounswe/bounswe2022group3/pull/296) )
+
+### Nurlan Dadashov
+-  **Member**: Nurlan Dadashov - 2019400300 - Group 3 - Frontend Team
+- **Responsibilities**: I have been assigned to initialize the frontend project, design and implement registration, login, email confirmation, discussions, notes pages.
+- **Main contributions**: 
+  - Initialized the frontend project, BUcademy
+  - Created an authentication layout for registration and login pages
+  - Created main layout for learning space which contains resources, events, discussions, notes pages
+- **Code related significant issues**: [#287](https://github.com/bounswe/bounswe2022group3/issues/287), [#311](https://github.com/bounswe/bounswe2022group3/issues/311), [#312](https://github.com/bounswe/bounswe2022group3/issues/312)
+- **Management related significant issues**:  [#260](https://github.com/bounswe/bounswe2022group3/issues/260), [#270](https://github.com/bounswe/bounswe2022group3/issues/270)
+- **Pull requests**: [#277](https://github.com/bounswe/bounswe2022group3/pull/277), [#309](https://github.com/bounswe/bounswe2022group3/pull/309), [#320](https://github.com/bounswe/bounswe2022group3/pull/320/)
+- **Additional information**: I have reviewed PRs of my team members and have been coordinating work of Frontend team
