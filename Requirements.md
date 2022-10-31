@@ -4,10 +4,10 @@
 - **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, enrolling in a learning space, etc.).
 - **Admin User:** The type of user, who is responsible for the moderation of the system.
 - **Annotation**: Content referring to some other resource.
-- **Badge:** The thing users gain when they complete some chapters of learning spaces, or achieve the basic system milestones.
+- **Badge:** The thing users gain when they complete some topics of learning spaces, or achieve the basic system milestones.
 - **Banning a user:** Taking away a user's access to the platform.
 - **Bio**: “About me” section of a user.
-- **Chapter:** A part of a learning space that consists of learning space contents, if a user completes a chapter, that has a badge  they will receive a badge
+- **Topic:** A part of a learning space that consists of learning space contents, if a user completes a topic, that has a badge  they will receive a badge
 - **Comment**: A text typed down by users when they reply, mention or thread messages.
 - **Communication channel**: A platform users can use to get in touch.
 - **Learning space**: Structured educational content that is uploaded by lecturers.
@@ -94,7 +94,7 @@
 - 1.3.10. Users shall be able to change their password.
 - 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes, in the case that quota is not full.
 - 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have enrolled in.
-- 1.3.13. Users shall be able to comment on the learning space chapters, to discuss about the content.
+- 1.3.13. Users shall be able to comment on the learning space topics, to discuss about the content.
 - 1.3.14. Guest users shall be able to view available learning spaces on the site and their details like title, description and rating.
 
 </details>
@@ -117,7 +117,7 @@
 	* 2.1.2.2. Achievements
 		* 2.1.2.2.1. The system shall keep an achievement section for each user.
 		* 2.1.2.2.2. The system shall keep a predefined list of badges that can be earned by a user.
-		* 2.1.2.2.3. Users will gain a badge when one the following occurs: a learner completes a learning space, a learner completes one chapter of the learning space, a lecturer opens a new learning space, a lecturer arranges an event, and lecturer creates a quiz.
+		* 2.1.2.2.3. Users will gain a badge when one the following occurs: a learner completes a learning space, a learner completes one topic of the learning space, a lecturer opens a new learning space, a lecturer arranges an event, and lecturer creates a quiz.
 		* 2.1.2.2.4. The system shall allow a lecturer to add more badges to the badge list of the learning space they created.
 		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
