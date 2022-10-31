@@ -8,26 +8,26 @@
 
 ## User Goals
 
-* Aims to create and save notes under subtopics of the chosen lecture.
+* Aims to create and save notes under subtopics of the chosen learning space.
 * Aims to edit saved notes if the need occurs.
 * Aims to delete saved notes if the notes are no longer needed or they become irrelevant.
 
 ## Preconditions
 
 * Kaneki Ken is already a learner in the platform and logged in.
-* Kaneki Ken has access to the course content that they want to take notes of.
+* Kaneki Ken has access to the learning space resources that they want to take notes of.
 
 ## Scenario Actions
 
-During the lectures, Kaneki Ken feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the lecture all over again:
-* Goes to the relevant course page from their courses page.
+During going over the subtopics in learning space, Kaneki Ken feels the need to take notes to summarize that particular section so that they wouldn't have to repeat the content all over again:
+* Goes to the relevant course page from their my spaces page.
 * Chooses the topic that they want to add notes to.
 * Click `Create Notes`.
 * Add relevant notes to that body.
 * Click `Save`.
 
-Then, if they want to see their notes about that course:
-* Goes to the relevant course page from their courses page.
+Then, if they want to see their notes about that learning space:
+* Goes to the relevant learning space page from their my spaces page.
 * Click `Notes` on the sidebar.
 * Filter the notes depending on the need.
 
