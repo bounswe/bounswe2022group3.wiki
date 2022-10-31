@@ -1,41 +1,41 @@
 ## Glossary
 - **Account Activation**: Confirmation of an account registration.
-- **Achievements**: A record of completed sections and/or courses of a user.
-- **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, enrolling in a course, etc.).
+- **Achievements**: A record of completed sections and/or learning spaces of a user.
+- **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, enrolling in a learning space, etc.).
 - **Admin User:** The type of user, who is responsible for the moderation of the system.
 - **Annotation**: Content referring to some other resource.
-- **Badge:** The thing users gain when they complete some chapters of courses, or achieve the basic system milestones.
+- **Badge:** The thing users gain when they complete some chapters of learning spaces, or achieve the basic system milestones.
 - **Banning a user:** Taking away a user's access to the platform.
 - **Bio**: “About me” section of a user.
-- **Chapter:** A part of a course that consists of course contents, if a user completes a chapter, that has a badge  they will receive a badge
+- **Chapter:** A part of a learning space that consists of learning space contents, if a user completes a chapter, that has a badge  they will receive a badge
 - **Comment**: A text typed down by users when they reply, mention or thread messages.
 - **Communication channel**: A platform users can use to get in touch.
-- **Course**: Structured educational content that is uploaded by lecturers.
-- **Course Content:** A part of a course that consists of a part of the course material. It can be only text or supported with audiovisual media.
-- **Discussion:** A forum-like post inside courses that is used to ask questions or exchange information.
+- **Learning space**: Structured educational content that is uploaded by lecturers.
+- **Learning space Content:** A part of a learning space that consists of a part of the learning space material. It can be only text or supported with audiovisual media.
+- **Discussion:** A forum-like post inside learning spaces that is used to ask questions or exchange information.
 - **Event**: Planned organization in which the attendees are users of this platform.
-- **Feedback:** A text consisting of thoughts of enrolled learners of a course  about that course.
+- **Feedback:** A text consisting of thoughts of enrolled learners of a learning space about that learning space.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
-- **Interests**: A user's preferred topics and courses.
+- **Interests**: A user's preferred topics and learning spaces.
 - **Interface**: The graphical platform provided by this application to supply users with ease of use.
-- **Knowledge**: A user's previous experience consisting of given courses if the user is a lecturer and completed courses if the user is learner.
-- **Learner**: The type of user that is enrolled in a course.
-- **Lecturer**: Users that can create courses and have admin privileges on the courses they created, such as uploading content, creating events and creating polls.
+- **Knowledge**: A user's previous experience consisting of given learning spaces if the user is a lecturer and completed learning spaces if the user is learner.
+- **Learner**: The type of user that is enrolled in a learning space.
+- **Lecturer**: Users that can create learning spaces and have admin privileges on the learning spaces they created, such as uploading content, creating events and creating polls.
 - **Note Taking**: The act of recording information.
 - **Meeting**: An assembly of users, created by users.
 - **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
-- **Popularity**: A degree of positive and negative opinions on a lecturer, a course, or other content in the application.
-- **Prerequisite Course**: A course that is required to take another course.
+- **Popularity**: A degree of positive and negative opinions on a lecturer, a learning space, or other content in the application.
+- **Prerequisite Learning space**: A learning space that is required to take another learning space.
 - **Profile Page**: A page of a user giving information about that user.
 - **Public Profile**: A profile page that every user of the application can view.
 - **Private Profile**: A profile page that is only visible to that user's followers.
-- **Rating:**  A point from 1 to 5, of a course or a user that has created courses.
+- **Rating:**  A point from 1 to 5, of a learning space or a user that has created learning spaces.
 - **Recommendation**: The component of the application that can provide suggestions according to a user's past activities, interests, and followings.
 - **Reputation**: Degree of a lecturer's past achievements, experience and influence on others.
 - **Users**: People who are registered to the application and using it.
 - **Semantic resources**: Resources that have correlation between their meaning.
-- **Tag**: Identification labels of topics and courses.
-- **Topic:** A label that describes which category a course belongs to. 
+- **Tag**: Identification labels of topics and learning spaces.
+- **Topic:** A label that describes which category a learning space belongs to. 
 
 # Functional Requirements
 ## User Requirements
@@ -66,9 +66,9 @@
   <summary><b>1.3. User Actions</b></summary>
 
 - 1.3.1. Users shall be able to block other users. (described in 3.3.6)
-    - 1.3.1.1 Blocked users shall not be able to view the blocking user’s profile, enroll to their courses, and comment on discussion posts they have created.
+    - 1.3.1.1 Blocked users shall not be able to view the blocking user’s profile, enroll to their learning spaces, and comment on discussion posts they have created.
 - 1.3.2. Users shall be able to follow other users. (described in 2.1.3)
-- 1.3.3. Users shall be able to use the discussion channel of the courses they enrolled in. (described in 2.2.)
+- 1.3.3. Users shall be able to use the discussion channel of the learning spaces they enrolled in. (described in 2.2.)
     - 1.3.3.1. Users shall be able to open a discussion post to ask questions.
     - 1.3.3.2. Users shall be able to make a comment to an existing discussion post.
 - 1.3.4. Users shall be able to use note taking features.
@@ -76,7 +76,7 @@
     - 1.3.4.2. Users shall be able to save notes in their profile page.
     - 1.3.4.3. Users shall be able to view their saved notes on their profile page.
         - 1.3.4.3.1. Users should be able to sort notes according to date.
-        - 1.3.4.3.2. Users should be able to filter notes by course name.
+        - 1.3.4.3.2. Users should be able to filter notes by learning space name.
     - 1.3.4.4. Users shall be able to delete or edit their notes.
     - 1.3.4.5. Users shall be able to connect, annotate and tag notes.
     - 1.3.4.6. Users shall be able to share their notes with other users.
@@ -84,9 +84,9 @@
 - 1.3.6. Users shall be able to use the annotation features. (described in 2.6.)
     - 1.3.6.1. User shall select a portion of the text to annotate.
     - 1.3.6.2. User should be able to turn on and off annotation visibility.
-- 1.3.7. Users shall be able to enroll to any course they want to.
-- 1.3.8. Users shall be able to open a course in any subject and they don't need to provide any document regarding their experience on the topic.
-    - 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their course. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
+- 1.3.7. Users shall be able to enroll to any learning space they want to.
+- 1.3.8. Users shall be able to open a learning space in any subject and they don't need to provide any document regarding their experience on the topic.
+    - 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students enrolled in their learning space. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
     - 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be face-to-face or online.
     - 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota) of the event.
     - 1.3.8.4. The lecturer shall have the right to cancel the event.
@@ -94,8 +94,8 @@
 - 1.3.10. Users shall be able to change their password.
 - 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their enrolled classes, in the case that quota is not full.
 - 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have enrolled in.
-- 1.3.13. Users shall be able to comment on the course chapters, to discuss about the content.
-- 1.3.14. Guest users shall be able to view available courses on the site and their details like title, description and rating.
+- 1.3.13. Users shall be able to comment on the learning space chapters, to discuss about the content.
+- 1.3.14. Guest users shall be able to view available learning spaces on the site and their details like title, description and rating.
 
 </details>
 
@@ -117,8 +117,8 @@
 	* 2.1.2.2. Achievements
 		* 2.1.2.2.1. The system shall keep an achievement section for each user.
 		* 2.1.2.2.2. The system shall keep a predefined list of badges that can be earned by a user.
-		* 2.1.2.2.3. Users will gain a badge when one the following occurs: a learner completes a course, a learner completes one chapter of the course, a lecturer opens a new course ,a lecturer arranges an event, and lecturer creates a quiz.
-		* 2.1.2.2.4. The system shall allow a lecturer to add more badges to the badge list of the course they created.
+		* 2.1.2.2.3. Users will gain a badge when one the following occurs: a learner completes a learning space, a learner completes one chapter of the learning space, a lecturer opens a new learning space, a lecturer arranges an event, and lecturer creates a quiz.
+		* 2.1.2.2.4. The system shall allow a lecturer to add more badges to the badge list of the learning space they created.
 		* 2.1.2.2.5. Achievement page shall be updated when a user gains a badge.
 	* 2.1.2.3. Interests
 		* 2.1.2.3.1. The system shall keep an interests section in the profile page.
@@ -128,13 +128,13 @@
 	* 2.1.2.4. Activities
 		* 2.1.2.4.1. The system shall keep an activities section for each user.
 		* 2.1.2.4.2. Activities page shall be visible to the users that follow the owner of the profile page.
-		* 2.1.2.4.3. The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a course or a section of it, a learner enrolls in a new course or a learner drops a course.
-		* 2.1.2.4.4. The system shall update the activities page when at least one of the following happens: if a user is also a lecturer in a course, the lecturer arranges a meeting or joins one, the lecturer opens a new course or the lecturer opens a quiz for one course.
+		* 2.1.2.4.3. The system shall update the activities page when at least one of the following happens: a learner joins a meeting, a learner completes a learning space or a section of it, a learner enrolls in a new learning space or a learner drops a learning space.
+		* 2.1.2.4.4. The system shall update the activities page when at least one of the following happens: if a user is also a lecturer in a learning space, the lecturer arranges a meeting or joins one, the lecturer opens a new learning space or the lecturer opens a quiz for one learning space.
 	* 2.1.2.5. Monitoring
-		* 2.1.2.5.1. The system shall keep track of the learner process in a course showing the following features: how many sections of a course completed so far, the remaining sections of the course and how many quizzes the learner have attended so far for each course.
-		* 2.1.2.5.2. The system shall keep a monitoring page section for every course that the learner takes.
-		* 2.1.2.5.3. If a learner drops a course, their monitoring record shall be deleted.
-		* 2.1.2.5.4. If a user is also a lecturer, the following statistics shall be kept by the system about each course that the user gives: how many users have enrolled in the course, how many users have completed the course, how many users have dropped the course and how many users have attended which quizzes of a course.
+		* 2.1.2.5.1. The system shall keep track of the learner process in a learning space showing the following features: how many sections of a learning space completed so far, the remaining sections of the learning space and how many quizzes the learner have attended so far for each learning space.
+		* 2.1.2.5.2. The system shall keep a monitoring page section for every learning space that the learner takes.
+		* 2.1.2.5.3. If a learner drops a learning space, their monitoring record shall be deleted.
+		* 2.1.2.5.4. If a user is also a lecturer, the following statistics shall be kept by the system about each learning space that the user gives: how many users have enrolled in the learning space, how many users have completed the learning space, how many users have dropped the learning space and how many users have attended which quizzes of a learning space.
 	* 2.1.2.6. Knowledge
 		* 2.1.2.6.1. The system shall keep a knowledge section in the profile page.
 		* 2.1.2.6.2. The system shall keep a predefined list for the possible knowledge a user may have.
@@ -142,11 +142,11 @@
 			* 2.1.2.6.2.2. Knowledge page shall be created based on the selections of a user from this list.
 	* 2.1.2.7. Rating
 		* 2.1.2.7.1. The system shall keep a rating point between one to five for each user that is a lecturer.
-			* 2.1.2.7.1.2. System shall keep the total number of ratings that are given to all courses of the lecturer by the users. The rating point shall be the average of these ratings.
+			* 2.1.2.7.1.2. System shall keep the total number of ratings that are given to all learning spaces of the lecturer by the users. The rating point shall be the average of these ratings.
 	* 2.1.2.8. Notes
 		* 2.1.2.8.1. The system shall keep a notes section in the profile page.
 		* 2.1.2.8.2. System shall keep all the notes that user has taken during any coure that user has enrolled to.
-		* 2.1.2.8.3. The system shall categorize notes according to courses that they were taken in.
+		* 2.1.2.8.3. The system shall categorize notes according to learning spaces that they were taken in.
 * 2.1.3. Following
 	* 2.1.3.1. The system shall keep records of user profiles that are followed by the user.
 	* 2.1.3.2. The system shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio ,notes ,annotations and activities.
@@ -159,7 +159,7 @@
   <summary><b>2.2. Communication Channel</b></summary>
 
 * 2.2.1. The system shall provide an interface such that users can ask and answer questions.
-* 2.2.2. The system shall provide a discussion section for any type of user inside a course.
+* 2.2.2. The system shall provide a discussion section for any type of user inside a learning space.
 	* 2.2.2.1. The system should support replying, mentioning and threaded messages to create a comment.
 * 2.2.3. The system should support sharing resources and files.
 </details>
@@ -176,24 +176,24 @@
 <details>
   <summary><b>2.4. Recommendations</b></summary>
 
-* 2.4.1. The system shall provide a list of recommended courses to learners.
-	* 2.4.1.1 The courses in the list shall either have semantically similar names to the courses that the learner has completed previously or have tags that match with the learner's interests.
+* 2.4.1. The system shall provide a list of recommended learning spaces to learners.
+	* 2.4.1.1 The learning spaces in the list shall either have semantically similar names to the learning spaces that the learner has completed previously or have tags that match with the learner's interests.
 </details>
 
 <details>
   <summary><b>2.5. Search Engine</b></summary>
 
 * 2.5.1. For any search, the result shall be broadscale in the sense that the results for any search should include those items that would be returned for another search with nearly synonymous keywords.
-* 2.5.2. Courses shall be searched by entering keywords.
-* 2.5.3. The search results for courses should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
-	* 2.5.3.1. The courses that are similar to the user's previous courses should be ranked higher than other courses.
-	* 2.5.3.2. The courses that are about a topic in which the user has shown interest should be ranked higher than other courses.
-	* 2.5.3.3. The courses that are similar to those that are taken by the users that the user follows should be ranked higher than other courses.
+* 2.5.2. Learning spaces shall be searched by entering keywords.
+* 2.5.3. The search results for learning spaces should adapt to the user, i.e. the default ranking of the results should reflect the user's behavior on the website.
+	* 2.5.3.1. The learning spaces that are similar to the user's previous learning spaces should be ranked higher than other learning spaces.
+	* 2.5.3.2. The learning spaces that are about a topic in which the user has shown interest should be ranked higher than other learning spaces.
+	* 2.5.3.3. The learning spaces that are similar to those that are taken by the users that the user follows should be ranked higher than other learning spaces.
 * 2.5.4. The title and the first post of discussions in the communication channel shall be searched by entering keywords. Those results shall be ranked according to date.
 * 2.5.5. The notes belonging to a user shall be searchable.
 * 2.5.6. It shall be possible to sort the results from newest to oldest or oldest to newest.
 * 2.5.7. The system shall provide filtering of search results.
-	* 2.5.7.1. The system shall provide filtering on the course results according to the availability of in-person meetings.
+	* 2.5.7.1. The system shall provide filtering on the learning space results according to the availability of in-person meetings.
 	* 2.5.7.2. The system shall provide filtering on the discussion channel search results according to topic.
 	* 2.5.7.3. The system shall provide filtering on the results according to date.
 </details>
@@ -204,7 +204,7 @@
 * 2.6.1. The system shall support annotating with text, images and URI.
 	* 2.6.1.1. The system shall support external links in the case that users provide URI.
 * 2.6.2. The system shall support links that relate to semantic resources about the resource.
-* 2.6.3. The system shall provide a mechanism such that annotation can be applied to any note or course content.
+* 2.6.3. The system shall provide a mechanism such that annotation can be applied to any note or learning space content.
 * 2.6.4. The system shall highlight annotated text portions to emphasize annotation.
 </details>
 
@@ -212,7 +212,7 @@
   <summary><b>2.7. Notifications</b></summary>
 
 * 2.7.1. The system shall provide in-app and push notifications.
-* 2.6.2. The system shall send notifications to the users if any of the following happens: a course they have created has a new user enrolled, an event is created and/or cancelled in a course they are enrolled in, another users follows or requests to follow them, and a user they have sent following request accepts their request. 
+* 2.6.2. The system shall send notifications to the users if any of the following happens: a learning space they have created has a new user enrolled, an event is created and/or cancelled in a learning space they are enrolled in, another users follows or requests to follow them, and a user they have sent following request accepts their request. 
 </details>
 
 # Non-Functional Requirements
