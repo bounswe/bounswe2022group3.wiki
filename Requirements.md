@@ -3,7 +3,7 @@
 - **Achievements**: A record of completed sections and/or learning spaces of a user.
 - **Activities**: A record of operations done by a user (e.g. Taken notes, saved notes, following a user, joining in a learning space, etc.).
 - **Admin User:** The type of user, who is responsible for the moderation of the system.
-- **Annotation**: Content referring to some other resource.
+- **Annotation**: Resource referring to some other resource.
 - **Badge:** The thing users gain when they complete some topics of learning spaces, or achieve the basic system milestones.
 - **Banning a user:** Taking away a user's access to the platform.
 - **Bio**: “About me” section of a user.
@@ -90,6 +90,9 @@
     - 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be face-to-face or online.
     - 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota) of the event.
     - 1.3.8.4. The lecturer shall have the right to cancel the event.
+    - 1.3.8.5. Users shall be able to create topics and resources for their learning space and any other learning space as well.
+    - 1.3.8.6. Users shall be able to delete topics and resources under their learning space.
+    - 1.3.8.7. Users shall be able to delete topics and resources they created for any learning space.
 - 1.3.9. Users shall be able to delete their accounts.
 - 1.3.10. Users shall be able to change their password.
 - 1.3.11. Users shall be able to join the attendance list of the event that they would like to participate, for their joined classes, in the case that quota is not full.
