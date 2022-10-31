@@ -79,7 +79,7 @@
 |---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|
 |Attending a frontend team meeting and note taking|1 hour|Communication|
-|Developed  'space' (course details) page|5 hours|Coding|
+|Developed  'space' (course summary) page|5 hours|Coding|
 
 
 ## Muhammet Şen
