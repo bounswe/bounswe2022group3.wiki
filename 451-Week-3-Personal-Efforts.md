@@ -70,8 +70,14 @@
 
 ## Muhammet Şen
 
-|Task|Duration|Type of work|Date|
-|---|---|---|---|
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a mobile team meeting|1.5 hours|Communication|
+|Initilazing Flutter project and build MVI architecture[#281](https://github.com/bounswe/bounswe2022group3/issues/281)|4 hours|Implementation|
+|Implementing homepage - mobile [#295](https://github.com/bounswe/bounswe2022group3/issues/295)|3 hours|Implementation|
+|Implementing search page - mobile [#295](https://github.com/bounswe/bounswe2022group3/issues/295)|1 hour|Implementation|
+|Getting AWS accounts, launching EC2 instances and installing Docker |1 hour|Implementation|
+|Running MongoDB in AWS|30 mins|Implementation|
 
 ## Nurlan Dadashov
 
