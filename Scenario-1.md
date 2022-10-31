@@ -4,24 +4,23 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Ennio_Morricone_Cannes_2007.jpg/1200px-Ennio_Morricone_Cannes_2007.jpg" width=20% height=10%>
 
-Yone is a 56 year old film critic, passionate about movies, loves talking and writing about them. After feeling the lack of having a friend to share his enthusiasm of films, he decides to share his wisdom on and knowledge of films by starting a course and creating a community that would like to and be able to have discussions over movies which would allow people with similar passions to come together.
+Yone is a 56 year old film critic, passionate about movies, loves talking and writing about them. After feeling the lack of having a friend to share his enthusiasm of films, he decides to share his wisdom on and knowledge of films by starting a learning space and creating a community that would like to and be able to have discussions over movies which would allow people with similar passions to come together.
 
 ## User Goals
 
-- Aims to set up an event for his course.
+- Aims to set up an event for his learning space.
 - Wants to find student preferences using the poll feature.
 
 ## Preconditions
 
 - Yone is already a lecturer of the platform, has an account and already logged in.
-- He has an ongoing class which is at its third week.
 
 ## Scenario, Actions
 
-- After several introductory lessons for two weeks, Yone decides to organize an event, a gathering, to watch the first movie that students will write their first critique on. It will also serve as a first face-to-face meeting, serving as an event for him to get to know his students and for them to get to know each other. 
+- After several introductory topics for two weeks, Yone decides to organize an event, a gathering, to watch the first movie that joiners will write their first critique on. It will also serve as a first face-to-face meeting, serving as an event for him to get to know his co-learners and for them to get to know each other. 
 - Yone sets up a poll to find out the most preferable day and time to meet, aiming to maximize the attendance.
-- After the results of the poll, he sets up the event on the website (according to these [criteria](https://github.com/bounswe/bounswe2022group3/issues/25)), announcing it to every student. 
-- Event will be at a small cinema. Yone sets up one of the theaters reserved for this event, thus attendance will be allowed only to the enrolled students and it will have a small entrance fee. Attendance capacity is set to the number of currently enrolled students.
+- After the results of the poll, he sets up the event on the website (according to these [criteria](https://github.com/bounswe/bounswe2022group3/issues/25)), announcing it to every co-learner. 
+- Event will be at a small cinema. Yone sets up one of the theaters reserved for this event, thus attendance will be allowed only to the joined co-learners. Attendance capacity is set to the number of currently joined co-learners.
 
 ## Acceptance Criteria
 
