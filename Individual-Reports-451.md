@@ -82,7 +82,7 @@
 -  **Member**: Salim Kemal Tirit - 2019400153 - Group 3 - Mobile Team
 - **Responsibilities**: I have been assigned to design and implement the course page.
 - **Main contributions**: 
-  -Implemented the course view. 
+  - Implemented the course view. 
 - **Code related significant issues**: [#306](https://github.com/bounswe/bounswe2022group3/issues/306), [#319](https://github.com/bounswe/bounswe2022group3/issues/319)
 - **Management related significant issues**:  [#263](https://github.com/bounswe/bounswe2022group3/issues/263), [#269](https://github.com/bounswe/bounswe2022group3/issues/269)
 - **Pull requests**: [#318](https://github.com/bounswe/bounswe2022group3/issues/318), [#340](https://github.com/bounswe/bounswe2022group3/pull/340)
