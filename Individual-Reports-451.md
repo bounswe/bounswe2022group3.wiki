@@ -77,3 +77,13 @@
 - **Management related significant issues**: [#276](https://github.com/bounswe/bounswe2022group3/issues/276), [#269](https://github.com/bounswe/bounswe2022group3/issues/269)
 - **Pull requests**: [#324](https://github.com/bounswe/bounswe2022group3/issues/324), [#336](https://github.com/bounswe/bounswe2022group3/issues/336)
 - **Additional information**: I have helped the team with PR reviews.
+
+### Salim Kemal Tirit
+-  **Member**: Salim Kemal Tirit - 2019400153 - Group 3 - Mobile Team
+- **Responsibilities**: I have been assigned to design and implement the course page.
+- **Main contributions**: 
+  -Implemented the course view. 
+- **Code related significant issues**: [#306](https://github.com/bounswe/bounswe2022group3/issues/306), [#319](https://github.com/bounswe/bounswe2022group3/issues/319)
+- **Management related significant issues**:  [#263](https://github.com/bounswe/bounswe2022group3/issues/263), [#269](https://github.com/bounswe/bounswe2022group3/issues/269)
+- **Pull requests**: [#318](https://github.com/bounswe/bounswe2022group3/issues/318), [#340](https://github.com/bounswe/bounswe2022group3/pull/340)
+- **Additional information**: I have reviewed PRs of my team members
