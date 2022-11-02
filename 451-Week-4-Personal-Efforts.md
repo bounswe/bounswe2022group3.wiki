@@ -63,3 +63,14 @@
 |Attending weekly team meeting|2 hours|Communication|
 |Implementing profile page for mobile [#337](https://github.com/bounswe/bounswe2022group3/pull/337)|8 hour|Implementation|
 
+## Kadir Ersoy
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|10/25|
+|Documenting Individual Report for Customer Milestone 1|1 hour|Documentation|10/25|
+|Attending a team meeting|2 hours|Communication|10/30|
+|Documenting the meeting notes [#331](https://github.com/bounswe/bounswe2022group3/issues/333)|1 hour|Documentation|10/30|
+|Adjusting backend for deployment of Front and Mobile [#332](https://github.com/bounswe/bounswe2022group3/pull/332)|2 hours|Implementation|
+|Updating Scenarios for milestone-1 [#333](https://github.com/bounswe/bounswe2022group3/issues/333)|1 hour|Documentation|10/30|
+|Gathering Milestone report parts and uploading[#322](https://github.com/bounswe/bounswe2022group3/issues/322)|2 hours|Documentation|10/30|
+
