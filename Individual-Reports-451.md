@@ -87,3 +87,46 @@
 - **Management related significant issues**:  [#263](https://github.com/bounswe/bounswe2022group3/issues/263), [#269](https://github.com/bounswe/bounswe2022group3/issues/269)
 - **Pull requests**: [#318](https://github.com/bounswe/bounswe2022group3/issues/318), [#340](https://github.com/bounswe/bounswe2022group3/pull/340)
 - **Additional information**: I have reviewed PRs of my team members
+
+### Burak Yılmaz
+-  **Member**: Burak Yılmaz - 2018400237 - Group 3 - Frontend Team
+- **Responsibilities**: I have been assigned to initialize the backend project, design and implement chapter,content,discussion,comment,badge classes. Also, I helped deployment of the frontend project.
+- **Main contributions**: 
+  - Initialized the backend project
+  - Created the following classes as mongodb schemas: chapter,content,discussion,comment,badge
+  - Deploy frontend project
+- **Code related significant issues**: [#274](https://github.com/bounswe/bounswe2022group3/issues/274)
+- **Management related significant issues**: [#270](https://github.com/bounswe/bounswe2022group3/issues/270)
+- **Pull requests**: [#291](https://github.com/bounswe/bounswe2022group3/pull/291), [#292](https://github.com/bounswe/bounswe2022group3/pull/292)
+- **Additional information**: I have reviewed PRs of my team members and have been coordinating work of backend team. As a team, we did lots of pair programming and meetings.
+
+### Bilal Aytekin
+-  **Member**: Bilal Aytekin - 2018400132 - Group 3 - Mobile Team
+- **Responsibilities**: I have been assigned to design and implement the login and registration pages.
+- **Main contributions**: 
+  - Implemented the login and registration views. 
+- **Code-related significant issues**: [#339](https://github.com/bounswe/bounswe2022group3/pull/339)
+- **Management-related significant issues**:  [#259](https://github.com/bounswe/bounswe2022group3/issue/259)
+- **Pull requests**: [#307](https://github.com/bounswe/bounswe2022group3/pull/307)
+- **Additional information**: I have reviewed the PRs of my team members.
+
+### Mehmet Gökberk Arslan
+-  **Member**: Mehmet Gökberk Arslan - 2018400240 - Group 3 - Backend Team
+- **Responsibilities**: I have been assigned to work on user profile and personal info endpoints.
+- **Main contributions**: 
+  - I have reviewed a part of the requirements/designs and updated them. 
+  - I have implemented a part of the `/user`  endpoint.
+- **Code related significant issues**: [#275](https://github.com/bounswe/bounswe2022group3/issues/275)
+- **Management related significant issues**: [#330](https://github.com/bounswe/bounswe2022group3/issues/330)
+- **Pull requests**: [#294](https://github.com/bounswe/bounswe2022group3/issues/294)
+- **Additional information**: I have helped the team with PR reviews.
+
+### Arif Akbaba
+-  **Member**: Arif Akbaba -2016400375- Group 3 - Frontend Team
+- **Responsibilities**: I have been assigned to work on profilepage design and apply backend connection of profile page.
+- **Main contributions**: I have reviewed a part of the requirements/designs. I have updated communication channel part according to group meetings. I have implemented profilepage and backend connection getuser() profile.
+ - **Code related significant issues**:
+  [#305](https://github.com/bounswe/bounswe2022group3/issues/305)
+ [ #313 ](https://github.com/bounswe/bounswe2022group3/issues/313)
+- **Pull requests**: [#314](https://github.com/bounswe/bounswe2022group3/pull/314)
+ -   **Additional information**: I have reviewed PRs of my team members
