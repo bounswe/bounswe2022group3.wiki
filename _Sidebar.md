@@ -10,6 +10,8 @@
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
 * [Project Plan](https://github.com/bounswe/bounswe2022group3/wiki/Project-Plan)
 * [API specifications](https://github.com/bounswe/bounswe2022group3/wiki/API-Specifications)
+* [Customer Milestone 1 Feedbacks](https://github.com/bounswe/bounswe2022group3/wiki/Customer-Milestone-1-Feedbacks)
+
 ## Team Members
 
 * [Burak Yılmaz - Communicator](https://github.com/bounswe/bounswe2022group3/wiki/Burak-Y%C4%B1lmaz)
