@@ -28,14 +28,6 @@
 |Developed general layout for learning space|2 hours|Coding|
 |Reviewing other team member's code|1 hour|Review|
 
-## Kadir Ersoy
-
-|Task|Duration|Type of work|
-|---|---|---|
-|Attending a team/customer meeting|2 hours|Communication|
-|Reviewing a backend PR [#294](https://github.com/bounswe/bounswe2022group3/pull/294)|2 hours|Review|
-|Documenting individual report for milestone 1|2 hours|Documentation|
-
 ## Muhammet Şen
 |Task|Duration|Type of work|
 |---|---|---|
@@ -73,4 +65,4 @@
 |Adjusting backend for deployment of Front and Mobile [#332](https://github.com/bounswe/bounswe2022group3/pull/332)|2 hours|Implementation|
 |Updating Scenarios for milestone-1 [#333](https://github.com/bounswe/bounswe2022group3/issues/333)|1 hour|Documentation|10/30|
 |Gathering Milestone report parts and uploading[#322](https://github.com/bounswe/bounswe2022group3/issues/322)|2 hours|Documentation|10/30|
-
+|Reviewing a backend PR [#294](https://github.com/bounswe/bounswe2022group3/pull/294)|2 hours|Review|
