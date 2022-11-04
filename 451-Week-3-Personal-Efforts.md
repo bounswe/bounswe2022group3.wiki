@@ -109,6 +109,9 @@
 |Reviewing code|2 hours|Coding|
 
 ## Salim Kemal Tirit
-
-|Task|Duration|Type of work|Date|
-|---|---|---|---|
+|Task|Duration|Type of work|
+|---|---|---|
+| Attending a team/customer meeting | 2 hours | Communication |
+| Attending a mobile team meeting | 1.5 hours | Communication |
+| Setting up project Environment [#283](https://github.com/bounswe/bounswe2022group3/issues/283)| 30 mins | Setup/Implementation |
+| Learning Flutter and Running Initial Mobile App [#284](https://github.com/bounswe/bounswe2022group3/issues/284) | 4 hours | Research |
