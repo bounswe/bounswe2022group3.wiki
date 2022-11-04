@@ -1,7 +1,12 @@
 ## Arif Akbaba
 
-|Task|Duration|Type of work|Date|
-|---|---|---|---|
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend team meeting|1 hour|Communication|
+|Implementing profile page|4 hours|Implementation|
+|Learnin next.js|4 hours|Research|
+|Reviewing code|1 hours|Implementation|
 
 ## Berke Özdemir
 
