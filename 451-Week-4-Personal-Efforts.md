@@ -83,3 +83,14 @@
 |Documenting Individual Report for Customer Milestone 1|1 hour|Documentation|
 |Developing profile page|2 hour|Coding|
 |Reviewing other team member's code|30 mins|Review|
+
+## Berke Özdemir
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend team meeting|1 hour|Communication|
+|Connecting home/my courses page to server|2 hour|Coding|
+|Connecting course information page to server|2 hour|Coding|
+|Developed user layout navbar|2 hours|Coding|
+|Reviewing other team member's code|1 hour|Review|
