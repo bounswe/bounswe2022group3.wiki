@@ -1,4 +1,4 @@
-## Welcome to [Bucademy](https://bucademy.tk/)
+## Welcome to [BUcademy](https://bucademy.tk/)
 
 We are Team BUcademy and Group 3 from BOUN CMPE 352/451 Software Engineering course. 
 
