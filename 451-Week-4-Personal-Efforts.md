@@ -74,3 +74,12 @@
 |Documenting Individual Report for Customer Milestone 1|1 hour|Documentation|
 |Attending a team meeting|2 hours|Communication|
 |Adjusting requirements for milestone-1 [#330](https://github.com/bounswe/bounswe2022group3/issues/330)|1 hour|Documentation|
+
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend team meeting|1 hour|Communication|
+|Documenting Individual Report for Customer Milestone 1|1 hour|Documentation|
+|Developing profile page|2 hour|Coding|
+|Reviewing other team member's code|30 mins|Review|
