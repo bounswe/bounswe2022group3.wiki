@@ -60,7 +60,7 @@
 # Action Items
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
-| Review Requirements | Gokberk Arslan | 31.10.2022 | |
+| Review Requirements | Gokberk Arslan | 31.10.2022 | [#330](https://github.com/bounswe/bounswe2022group3/issues/330) |
 | Review Use cases | Furkan Akkurt | 31.10.2022 | [#329](https://github.com/bounswe/bounswe2022group3/issues/329) |
 | Review Class Diagrams | Burak Yilmaz | 31.10.2022 | |
 | Review Scenarios | Kadir Ersoy | 31.10.2022 | |
