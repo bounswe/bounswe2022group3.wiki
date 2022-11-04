@@ -42,6 +42,7 @@ This project aims to create an e-learning platform that is motivated by learning
 #### 1
 
 - [Individual Reports](individual-reports-451)
+- [Milestone Group Review](milestone-group-review)
 
 ## Meetings
 
