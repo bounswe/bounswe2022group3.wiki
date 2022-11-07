@@ -94,3 +94,11 @@
 |Connecting course information page to server|2 hour|Coding|
 |Developed user layout navbar|2 hours|Coding|
 |Reviewing other team member's code|1 hour|Review|
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Implementing course page for mobile [#306](https://github.com/bounswe/bounswe2022group3/pull/306)|8 hour|Implementation|
+|Reviewing PR [#341](https://github.com/bounswe/bounswe2022group3/pull/341)|30 mins|Review|
+|Working on the customer presentation | 30 mins | Communication |
+|Writing evaluation of tools and processes [#322](https://github.com/bounswe/bounswe2022group3/issues/322) | 1h | Documentation |
