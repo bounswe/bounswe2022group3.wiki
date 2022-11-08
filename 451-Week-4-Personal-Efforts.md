@@ -103,4 +103,3 @@
 |Implementing course page for mobile [#306](https://github.com/bounswe/bounswe2022group3/pull/306)|8 hour|Implementation|
 |Reviewing PR [#341](https://github.com/bounswe/bounswe2022group3/pull/341)|30 mins|Review|
 |Working on the customer presentation | 30 mins | Communication |
-|Writing evaluation of tools and processes [#322](https://github.com/bounswe/bounswe2022group3/issues/322) | 1h | Documentation |
