@@ -39,7 +39,7 @@ This project aims to create an e-learning platform that is motivated by learning
 
 ### 451
 
-#### 1
+#### Milestone 1
 
 - [Individual Reports](individual-reports-451)
 - [Milestone Group Review](https://github.com/bounswe/bounswe2022group3/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/Group3-M1-Report.md)
