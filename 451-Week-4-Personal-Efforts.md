@@ -95,6 +95,8 @@
 |Developed user layout navbar|2 hours|Coding|
 |Reviewing other team member's code|1 hour|Review|
 
+## Salim Kemal Tirit
+
 |Task|Duration|Type of work|
 |---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|
