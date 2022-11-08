@@ -2,6 +2,7 @@
 
 |Task|Duration|Type of work|
 |---|---|---|
+|Attending milestone presentations|2 hours|Communication|
 
 ## Furkan Akkurt
 
