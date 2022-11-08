@@ -9,4 +9,5 @@
 |Task|Duration|Type of work|
 |---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|
-|Adding missing meeting notes pages to the wiki page | 15 mins | Documentation | 
+|Adding missing meeting notes pages to the wiki page | 15 mins | Documentation |
+|Documenting meeting notes [#347](https://github.com/bounswe/bounswe2022group3/issues/347) | | Documentation |
