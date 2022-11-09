@@ -9,5 +9,5 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|Create a pull request, changing some API returns to include only the data necessary|1 hour|Implementation|10/31|
+|Create a pull request, #335, changing some API returns to include only the data necessary|1 hour|Implementation|10/31|
 |Attending milestone presentations|2 hours|Communication|11/1|
