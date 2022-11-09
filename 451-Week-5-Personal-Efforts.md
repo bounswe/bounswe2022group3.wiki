@@ -19,3 +19,10 @@
 |Attending milestone presentations|2 hours|Communication|
 |Documenting Customer Milestone Feedbacks [#342](https://github.com/bounswe/bounswe2022group3/issues/342)|1 hour|Documentation|
 |Writing evaluation of project plan and tracking milestone review report [#322](https://github.com/bounswe/bounswe2022group3/issues/322) | 1h | Documentation |
+
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending milestone presentations|2 hours|Communication|
+|Writing evaluation of the UML diagrams [#322](https://github.com/bounswe/bounswe2022group3/issues/322) | 30 mins | Documentation |
