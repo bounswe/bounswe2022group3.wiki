@@ -54,6 +54,7 @@
 **Frontend Team Meetings:**
 * [Week 3 - 17.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--Front-End-Team)
 * [Week 4 - 26.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-Front-End-Team)
+* [Week 6 - 26.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-Front-End-Team)
 
 **Mobile Team Meetings:**
 * [Week 3 - 19.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231-19.10.2022-Mobile-Team)
