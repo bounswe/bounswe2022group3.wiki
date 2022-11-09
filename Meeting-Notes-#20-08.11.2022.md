@@ -79,3 +79,18 @@
 # Action Items
 | Action | Assignee | Deadline | Issue |
 | --- | --- | --- | --- |
+| Open issues related to previous work should be closed. | Everyone | | |
+| Creating meeting notes page and agenda for the next meeting | | 13.11.2022@20:00| |
+| Collecting necessary endpoints for the next milestone | | | |
+| Read w3c annotation standard and creating a | | 13.11.2022@20:00 | |
+| Writing unit tests | Backend Team |  |  |
+| Implementing a rating system for the resources and/or topics |  |  |  |
+| Creating weekly efforts for this week and the previous week | Salim Kemal Tirit | 09.11.2022@23:59 | [#348](https://github.com/bounswe/bounswe2022group3/issues/348), [#350](https://github.com/bounswe/bounswe2022group3/issues/350)|
+| Doing research on the Geolocation feature | | 13.11.2022@20:00 |  |
+| Implementing markdown feature for mobile application | Mobile Team | | |
+| Planning of implementing note-taking feature | Mobile Team | | |
+| Adding KVKK for the UI | Front End Team, Mobile Team | | |
+| Implementing KVKK checking | Backend Team |  |  |
+| Implementing a script to populate the database | Backend Team  |  |  |
+| Creating a development environment | Backend Team |  |  |
+| Connecting static pages to backend | Frontend Team, Mobile Team | | |
