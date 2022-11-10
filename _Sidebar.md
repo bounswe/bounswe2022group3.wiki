@@ -50,6 +50,7 @@
 * [Week 3 - 18.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--BackEnd-Team)
 * [Week 3 - 20.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-BackEnd-Team)
 * [Week 3 - 22.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-BackEnd-Team)
+* [Week 6 - 10.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-BackEnd-Team)
 
 **Frontend Team Meetings:**
 * [Week 3 - 17.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--Front-End-Team)
