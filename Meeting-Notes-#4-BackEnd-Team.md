@@ -40,6 +40,7 @@
     - We will introduce these research findings to the team at 13.11.2022 Sunday meeting 
 - Database population
 - Development branch
+- Resource Endpoint API specs is ready. It should be implemented within next week.
 
 # Action Items
 
@@ -52,3 +53,4 @@
 | Implement Unit tests | Backend Team | 18.11.2022 @12:00 |  |
 | Open Development Branch | Backend Team | 18.11.2022 @12:00 |  |
 | Create DB population script | Backend Team | 18.11.2022 @12:00 |  |
+| Implementing Resource endpoint w.r.t [API specs](https://github.com/bounswe/bounswe2022group3/issues/352)| Backend Team | 18.11.2022 @12:00 |  |
