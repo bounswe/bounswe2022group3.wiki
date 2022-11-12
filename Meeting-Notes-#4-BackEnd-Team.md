@@ -43,4 +43,12 @@
 
 # Action Items
 
-..
+|Action|Assignee|Deadline|Issue|
+| --- | --- | --- | --- |
+| Research Annotation | Furkan Akkurt | 13.11.2022 @20:00 |  |
+| Research Geolocation | Kadir Ersoy | 13.11.2022 @20:00 |  |
+| Update Naming conventions on backend | Burak yilmaz | 13.11.2022 @20:00 |  |
+| Update profile endpoint implementation | Gokberk Arslan | 15.11.2022 @20:00 |  |
+| Implement Unit tests | Backend Team | 18.11.2022 @12:00 |  |
+| Open Development Branch | Backend Team | 18.11.2022 @12:00 |  |
+| Create DB population script | Backend Team | 18.11.2022 @12:00 |  |
