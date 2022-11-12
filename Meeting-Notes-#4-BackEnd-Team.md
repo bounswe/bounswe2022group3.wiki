@@ -1,10 +1,16 @@
-**Date**:  10.11.2022
+**Date**:  12.11.2022
 
-**Location**: ..
+**Location**: Zoom
 
-**Time**: ..
+**Time**: 20:15 - 21:15
+
+**Note Taker**: Kadir Ersoy
 
 **Participants**:
+- Burak Yılmaz
+- Mehmet Gökberk Arslan
+- Kadir Ersoy
+- Furkan Akkurt
 
 # Agenda
 
@@ -21,7 +27,22 @@
 
 # Discussion Notes
 
-..
+- Backend naming conventions change
+    - Course→space - Furkan
+    - Chapter→ Topic - Burak
+    - Content→ resource - Burak
+- Unit tests for all
+- Create Topic/Comment/Resource should be
+  - handled such that they will be connect to their upper objects `Space/Discussion/Topic`
+- Profile needs all fields implemented
+    - Knowledge= list of tags derived from contributed learning spaces
+    - Interests= list of tags derived from joined spaces, content consumed/finished.
+- Research
+    - Annotation - Furkan
+    - Geolocation - Kadir
+    - We will introduce these research findings to the team at 13.11.2022 Sunday meeting 
+- Database population
+- Development branch
 
 # Action Items
 
