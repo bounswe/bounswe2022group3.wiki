@@ -1,6 +1,6 @@
-**Date**:  12.11.2022
-**Location**: Discord
-**Time**: 20:15 - 21:15
+**Date**:  12.11.2022\
+**Location**: Discord\
+**Time**: 20:15 - 21:15\
 **Note Taker**: Kadir Ersoy
 
 **Participants**:
