@@ -31,16 +31,16 @@ An annotation usually includes a body and a target and indicates that the body i
 
 The model does not require any specific transfer protocols.* It describes a structure and provides a serialization of the structure.
 
-\* There's also [an annotation protocol](https://www.w3.org/TR/annotation-protocol/) for transfer but this project will not take it into consideration.
+\* There's also [an annotation protocol](https://www.w3.org/TR/annotation-protocol/) for transfer but this project will **not** take it into consideration.
 
 #### Serialization
 
 * @context: The context determines the meaning of the JSON as an Annotation. More than one context is possible but one of the contexts must be "http://www.w3.org/ns/anno.jsonld".
-* id: 
-* type: 
-* Annotation: 
-* body: 
-* target: 
+* id: Identity of the Annotation. An Annotation must have an id.
+* type: Type of the Annotation. An Annotation must have type(s). One of the types must be the Annotation class (below). 
+* Annotation: The class for Web Annotations.
+* body: The relationship between an Annotation and its Body. Any amount of _body_ relationships can be associated with an Annotation, even 0 (not recommended).
+* target: The relationship between an Annotation and its Target. 1 or more _target_ relationships can be associated with an Annotation.
 
 ## References
 
