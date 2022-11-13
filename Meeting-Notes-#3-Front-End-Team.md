@@ -37,8 +37,8 @@
 | My spaces and home page UI improvement | Nurlan Dadashov | 13.11.2022 | --- |
 | Discussion list page | Mertcan Özkan | 13.11.2022 | --- |
 | Discussion detail | Mertcan Özkan | 13.11.2022 | --- |
-| Resources markdown display | Berke Özdemir | 13.11.2022 | --- |
-| Resources add resource markdown flow | Berke Özdemir | 13.11.2022 | --- |
+| Resources markdown display | Berke Özdemir | 13.11.2022 | [361](https://github.com/bounswe/bounswe2022group3/issues/361) |
+| Resources add resource markdown flow | Berke Özdemir | 13.11.2022 | [361](https://github.com/bounswe/bounswe2022group3/issues/361) |
 | Kvkk on sign-up | Berke Özdemir | 13.11.2022 | [360](https://github.com/bounswe/bounswe2022group3/issues/360) |
 | Profile page api connection | Arif Akbaba | 13.11.2022 | --- |
 | Profile page UI improvement | Arif Akbaba | 13.11.2022 | --- |
