@@ -42,9 +42,9 @@ The model does not require any specific transfer protocols.* It describes a stru
 * body: The relationship between an Annotation and its Body. Any amount of _body_ relationships can be associated with an Annotation, even 0 (not recommended).
 * target: The relationship between an Annotation and its Target. 1 or more _target_ relationships can be associated with an Annotation.
 
-##### Example Usage of Serialization
+##### Example Usage of Serialization<sup>1</sup>
 
-This is a textual comment on a photo target.
+This is a textual comment on a photo target:
 
 ```
 {
