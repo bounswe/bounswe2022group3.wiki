@@ -1,6 +1,9 @@
 # Annotation
 
-Extra information associated with a particular point in a document.<sup>[1](https://en.wikipedia.org/wiki/Annotation)</sup>
+## Definitions
+
+1. Associations between different pieces of information.<sup>[1](https://www.w3.org/TR/annotation-model/)</sup>
+2. Extra information associated with a particular point in a document.<sup>[2](https://en.wikipedia.org/wiki/Annotation)</sup>
 
 ## Web Annotation
 
@@ -8,9 +11,9 @@ Web Annotation refers to annotations of web documents. There's [a data model](ht
 
 ### Web Annotation Data Model
 
-The model's specification can be found [here](https://www.w3.org/TR/annotation-model/). This specification "describes a structured model" for annotations to be reused in different platforms.
+The model's specification can be found [here](https://www.w3.org/TR/annotation-model/). This specification "describes a structured model" for annotations to be reused in different platforms. "The specification provides a specific JSON format" to enable creation of annotations easily. 
 
 ## References
 
-1. https://en.wikipedia.org/wiki/Annotation
-2. https://www.w3.org/TR/annotation-model/
+1. https://www.w3.org/TR/annotation-model/
+2. https://en.wikipedia.org/wiki/Annotation
