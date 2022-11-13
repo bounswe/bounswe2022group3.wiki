@@ -21,19 +21,30 @@ There's [a data model](https://www.w3.org/TR/annotation-model/) for web annotati
 
 ### Web Annotation Data Model
 
-The model's specification can be found [here](https://www.w3.org/TR/annotation-model/). This specification "describes a structured model" for annotations to be reused in different platforms. "The specification provides a specific JSON format" to enable creation of annotations easily.
+The model's specification can be found [here](https://www.w3.org/TR/annotation-model/). This specification "describes a structured model" for annotations to be reused in different platforms. "The specification provides a specific JSON format" ([JSON-LD](https://www.w3.org/TR/json-ld/)) to enable creation of annotations easily.
 
-An annotation usually includes a body and a target and indicates that the body is related to the target.[1](https://www.w3.org/TR/annotation-model/)
+An annotation usually includes a body and a target and indicates that the body is related to the target.<sup>[1](https://www.w3.org/TR/annotation-model/)</sup>
 
 #### Example Model Image
 
 <img width="500" src="https://www.w3.org/TR/annotation-model/images/intro_model.png">
 
-The model does not require any specific transfer protocols.* It provides a serialization of the structure
+The model does not require any specific transfer protocols.* It describes a structure and provides a serialization of the structure.
 
 \* There's also [an annotation protocol](https://www.w3.org/TR/annotation-protocol/) for transfer but this project will not take it into consideration.
 
+#### Serialization
+
+* @context: The context determines the meaning of the JSON as an Annotation. More than one context is possible but one of the contexts must be "http://www.w3.org/ns/anno.jsonld".
+* id: 
+* type: 
+* Annotation: 
+* body: 
+* target: 
+
 ## References
 
-1. https://www.w3.org/TR/annotation-model/
-2. https://en.wikipedia.org/wiki/Annotation
+1. Web Annotation Data Model of W3: https://www.w3.org/TR/annotation-model/
+2. Annotation on Wikipedia: https://en.wikipedia.org/wiki/Annotation
+3. JSON-LD: https://www.w3.org/TR/json-ld/
+4. Terminology: https://www.w3.org/TR/annotation-model/#terminology
