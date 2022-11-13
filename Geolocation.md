@@ -67,6 +67,9 @@ This can be, for example, until the realm is destroyed, the end-user navigate
 
 - We can do this as until the logout. or until access token expires
 
+![image](https://user-images.githubusercontent.com/49765256/201535406-20d3d20c-349e-4067-8993-68e8f37de671.png)
+
+
 ## Example Usage
 ``` js
  function success(position) {
