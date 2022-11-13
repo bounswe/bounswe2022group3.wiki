@@ -39,7 +39,7 @@
 | Discussion detail | Mertcan Özkan | 13.11.2022 | --- |
 | Resources markdown display | Berke Özdemir | 13.11.2022 | --- |
 | Resources add resource markdown flow | Berke Özdemir | 13.11.2022 | --- |
-| Kvkk on sign-up | Berke Özdemir | 13.11.2022 | --- |
+| Kvkk on sign-up | Berke Özdemir | 13.11.2022 | [360](https://github.com/bounswe/bounswe2022group3/issues/360) |
 | Profile page api connection | Arif Akbaba | 13.11.2022 | --- |
 | Profile page UI improvement | Arif Akbaba | 13.11.2022 | --- |
 | Add topic and add resource flow for space detail page | Arif Akbaba | 13.11.2022 | --- |
