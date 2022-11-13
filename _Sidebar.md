@@ -33,6 +33,12 @@
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group3/wiki/Communication-Plan)
 
+## Research
+
+* [Favorite Repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories)
+* [About Git](https://github.com/bounswe/bounswe2022group3/wiki/About-Git)
+* [Geolocation](https://github.com/bounswe/bounswe2022group3/wiki/Geolocation)
+
 ## Meeting Notes
 
 ### 451
@@ -79,11 +85,7 @@
 * [Week 10 - 09.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2313-09.05.2022)
 * [Week 11 - 17.05.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2314-17.05.2022)
 
-## Research
 
-* [Favorite Repositories](https://github.com/bounswe/bounswe2022group3/wiki/Favorite-Repositories)
-* [About Git](https://github.com/bounswe/bounswe2022group3/wiki/About-Git)
-* [Geolocation](https://github.com/bounswe/bounswe2022group3/wiki/Geolocation)
 ## Templates
 
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-Template)
