@@ -3,6 +3,7 @@
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|11/8|
+|Attending a team meeting|1 hour|Communication|11/13|
 
 ## Salim Kemal Tirit
 
