@@ -42,6 +42,25 @@ The model does not require any specific transfer protocols.* It describes a stru
 * body: The relationship between an Annotation and its Body. Any amount of _body_ relationships can be associated with an Annotation, even 0 (not recommended).
 * target: The relationship between an Annotation and its Target. 1 or more _target_ relationships can be associated with an Annotation.
 
+##### Example Usage of Serialization
+
+This is a textual comment on a photo target.
+
+```
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno5",
+  "type": "Annotation",
+  "body": {
+    "type" : "TextualBody",
+    "value" : "<p>j'adore !</p>",
+    "format" : "text/html",
+    "language" : "fr"
+  },
+  "target": "http://example.org/photo1"
+}
+```
+
 ## References
 
 1. Web Annotation Data Model of W3: https://www.w3.org/TR/annotation-model/
