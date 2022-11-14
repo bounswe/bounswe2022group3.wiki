@@ -26,3 +26,10 @@
 |---|---|---|
 |Attending milestone presentations|2 hours|Communication|
 |Writing evaluation of the UML diagrams [#322](https://github.com/bounswe/bounswe2022group3/issues/322) | 30 mins | Documentation |
+
+## Hatice Şule Erkul
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending milestone presentations|2 hours|Communication|
+|Listing the Status of Deliverables & Updating old data [#322](https://github.com/bounswe/bounswe2022group3/issues/322) | 20 mins | Documentation |
