@@ -32,6 +32,6 @@
 |Attending a team/customer meeting|2 hours|Communication|11/8|
 |Attending a back-end meeting|1 hour|Communication|11/11|
 |Attending a team meeting|1 hour|Communication|11/13|
-|Documenting Team meeting [#358](https://github.com/bounswe/bounswe2022group3/issues/358)|1 hour|Implementation|11/13|
-|User Schema Update [#351](https://github.com/bounswe/bounswe2022group3/issues/351)|1 hour|Communication|11/12|
-|Research: Geolocation [#357](https://github.com/bounswe/bounswe2022group3/issues/357)|1 hour|Communication|11/13|
+|Documenting Team meeting [#358](https://github.com/bounswe/bounswe2022group3/issues/358)|1 hour|Documentation|11/13|
+|User Schema Update [#351](https://github.com/bounswe/bounswe2022group3/issues/351)|1 hour|Implementation|11/12|
+|Research: Geolocation [#357](https://github.com/bounswe/bounswe2022group3/issues/357)|1 hour|Research|11/13|
