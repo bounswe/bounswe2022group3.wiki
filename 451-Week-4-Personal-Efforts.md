@@ -103,3 +103,11 @@
 |Implementing course page for mobile [#306](https://github.com/bounswe/bounswe2022group3/pull/306)|8 hour|Implementation|
 |Reviewing PR [#341](https://github.com/bounswe/bounswe2022group3/pull/341)|30 mins|Review|
 |Working on the customer presentation | 30 mins | Communication |
+
+## Burak Yilmaz
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|10/25|
+|Attending a team meeting|2 hours|Communication|10/30|
+|Deploy frontend on ec2 and do necessary optimizations for nextjs not to break|2 hours|Implementation|
+|Write executive summary for milestone 1[#322](https://github.com/bounswe/bounswe2022group3/issues/322)|30 minutes|Documentation|10/30|
