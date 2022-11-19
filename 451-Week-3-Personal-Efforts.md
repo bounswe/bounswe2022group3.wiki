@@ -27,11 +27,17 @@
 |Learning Flutter|2 hours|Research|
 |Catching up with `app/mobile`|2 hours|Review|
 
-## Burak Yılmaz
+## Burak Yilmaz
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Attending the first backend team meeting|2~ hours|Communication|10/18|
+|Attending a backend team meeting|1 hour|Communication|10/20|
+|Creating the initial structure for backend project [#292](https://github.com/bounswe/bounswe2022group3/pull/292)|5 hours|Implementation|10/21|
+|Deploying sample app and getting ready for implementation [#275](https://github.com/bounswe/bounswe2022group3/issues/275)|2 hours|Implementation|10/21|
+|Adding chapter, content, discussion, comment and badge models and their create and get functions with the relevant middleware functionalities [#291](https://github.com/bounswe/bounswe2022group3/pull/291)|8 hours|Implementation|10/22-23|
+|Creating functionality for email verification and email sending [#298](https://github.com/bounswe/bounswe2022group3/pull/298) |2 hours|Implementation|10/22-23|
+|Reviewing some of the pull requests|1 hour|Implementation|10/22-23|
 
 ## Furkan Akkurt
 
