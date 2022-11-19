@@ -22,11 +22,13 @@
 |Attending a team meeting|2 hours|Communication|10/12|
 |Team meeting|2 hours|Communication|10/16|
 
-## Burak Yılmaz
+## Burak Yilmaz
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|||||
+|Attending a team/customer meeting|2 hours|Communication|10/11|
+|Attending a team meeting|2 hours|Communication|10/12|
+|Attending a team meeting|2 hours|Communication|10/16|
 
 ## Furkan Akkurt
 
