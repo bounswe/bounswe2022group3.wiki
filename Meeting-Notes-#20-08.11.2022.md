@@ -1,4 +1,4 @@
-**Date**: 09.11.2022\
+**Date**: 08.11.2022\
 **Location**: Classroom B2\
 **Time**: 15:00 - 17:00 \
 **Note Taker**: Salim Kemal Tirit & Kadir Ersoy
