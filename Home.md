@@ -58,6 +58,7 @@ Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays.
 * [Week 3 - 18.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2319-18.10.2022)
 * [Week 4 - 30.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2319-30.10.2022)
 * [Week 6 - 08.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-08.11.2022)
+* [Week 7 - 20.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-20.11.2022)
 
 **Backend Team Meetings:**
 
