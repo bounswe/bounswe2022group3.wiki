@@ -43,3 +43,10 @@
 |Attending a team/customer meeting|2 hours|Communication|11/8|
 |Attending a back-end meeting|1 hour|Communication|11/11|
 |Attending a team meeting|1 hour|Communication|11/13|
+
+## Bilal Aytekin
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Backend connection for mobile login-registration pages [#307](https://github.com/bounswe/bounswe2022group3/pull/307)| 2 hours|Implementation|
