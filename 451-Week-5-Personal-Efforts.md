@@ -39,3 +39,10 @@
 |Task|Duration|Type of work|
 |---|---|---|
 |Attending milestone presentations|2 hours|Communication|
+
+## Bilal Aytekin
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending milestone presentations|2 hours|Communication|
+|Completing the login-registration pages for mobile| 4 hours | Implementation |
