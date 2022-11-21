@@ -46,3 +46,10 @@
 |---|---|---|
 |Attending milestone presentations|2 hours|Communication|
 |Completing the login-registration pages for mobile| 4 hours | Implementation |
+
+## Berke Özdemir
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending milestone presentations|2 hours|Communication|
+|Writing the requirements addressed in the milestone [#322](https://github.com/bounswe/bounswe2022group3/issues/322) | 1h | Documentation |
