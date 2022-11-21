@@ -50,3 +50,11 @@
 |---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|
 |Backend connection for mobile login-registration pages [#307](https://github.com/bounswe/bounswe2022group3/pull/307)| 2 hours|Implementation|
+
+## Berke Özdemir
+
+Task|Duration|Type of work|
+|---|---|---|
+|Adding gdpr checkbox to web frontend  [#360](https://github.com/bounswe/bounswe2022group3/pull/360)| 1 hours|Implementation|
+|Creation of a new web frontend page to display, create and edit resources [#361](https://github.com/bounswe/bounswe2022group3/pull/361)| 4 hours|Implementation|
+
