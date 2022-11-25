@@ -6,3 +6,11 @@
 |Updating database schemas according to new naming conventions (e.g. course -> space)|1 hour|Implementation|11/20|
 |Implementing new endpoint for searching enrollments and formatting|30 minutes|Implementation|11/20|
 |Creating a PR, [#372](https://github.com/bounswe/bounswe2022group3/pull/372)|10 minutes|Review|11/21|
+
+## Kadir Ersoy
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a team meeting|1 hour|Communication|11/20|
+| Implementing resend confirmation mail endpoint [#366](https://github.com/bounswe/bounswe2022group3/issues/366) |1 hour|Implementation|11/20|
+| Making small updates on enrollment [#365](https://github.com/bounswe/bounswe2022group3/issues/365) |30 minutes|Implementation|11/20|
