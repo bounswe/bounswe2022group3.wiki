@@ -5,6 +5,7 @@
 |Attending a team meeting|1 hour|Communication|11/20|
 |Updating database schemas according to new naming conventions (e.g. course -> space)|1 hour|Implementation|11/20|
 |Implementing new endpoint for searching enrollments and formatting|30 minutes|Implementation|11/20|
+|Attending a customer meeting|30 minutes|Communication|11/22|
 
 ## Kadir Ersoy
 
