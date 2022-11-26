@@ -108,6 +108,7 @@
 * [Week 5 - 31.10.22 - 06.11.22](https://github.com/bounswe/bounswe2022group3/wiki/451-Week-5-Personal-Efforts)
 * [Week 6 - 07.11.22 - 13.11.22](https://github.com/bounswe/bounswe2022group3/wiki/451-Week-6-Personal-Efforts)
 * [Week 7 - 14.11.22 - 20.11.22](451-Week-7-Personal-Efforts)
+* [Week 8 - 21.11.22 - 27.11.22](451-Week-8-Personal-Efforts)
 
 ### 352
 
