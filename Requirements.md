@@ -23,6 +23,7 @@
 - **Lecturer**: Users that can create learning spaces and have admin privileges on the learning spaces they created, such as uploading resources, creating events and creating polls.
 - **Note Taking**: The act of recording information.
 - **Meeting**: An assembly of users, created by users.
+- **Organizer**: The creator of an event.
 - **Poll**: A collection of opinions on a chosen matter, taken by learners, created and given by lecturers.
 - **Popularity**: A degree of positive and negative opinions on a lecturer, a learning space, or other resource in the application.
 - **Prerequisite Learning space**: A learning space that is required to take another learning space.
@@ -87,9 +88,6 @@
 - 1.3.7. Users shall be able to join to any learning space they want to.
 - 1.3.8. Users shall be able to open a learning space in any subject and they don't need to provide any document regarding their experience on the topic.
     - 1.3.8.1. Lecturers shall be able to create polls, allowed to be filled by the students joined in their learning space. The anonymity and/or the obligation of the poll shall be decided by the lecturer and declared to the students.
-    - 1.3.8.2. Lecturers shall be able to organize and schedule events. The scope of the event depends on the lecturer's initiative. It can be face-to-face or online.
-    - 1.3.8.3. The lecturer shall have the right to edit details (date/time, title, description, location, quota) of the event.
-    - 1.3.8.4. The lecturer shall have the right to cancel the event.
     - 1.3.8.5. Users shall be able to create topics and resources for their learning space and any other learning space as well.
     - 1.3.8.6. Users shall be able to delete topics and resources under their learning space.
     - 1.3.8.7. Users shall be able to delete topics and resources they created for any learning space.
@@ -99,6 +97,11 @@
 - 1.3.12. Users shall be able to give feedback, consisting of a compulsory rating point between one to five and an optional text explaining their thoughts, to the classes they have joined in.
 - 1.3.13. Users shall be able to comment on the learning space topics, to discuss about the resource.
 - 1.3.14. Guest users shall be able to view available learning spaces on the site and their details like title, description and rating.
+- 1.3.15. Event creation
+    - 1.3.15.1. Learners shall be able to organize and schedule events.
+    - 1.3.15.2. The scope of an event depends on the organizer's initiative. It can be face-to-face or online.
+    - 1.3.15.3. The organizer shall have the right to edit details (date/time, title, description, location, quota) of the event.
+    - 1.3.15.4. The organizer shall have the right to cancel the event.
 
 </details>
 
