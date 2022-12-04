@@ -72,7 +72,7 @@ Task|Duration|Type of work|
 ## Mehmet Gökberk Arslan
 
 |Task|Duration|Type of work|
-|---|---|---|---|
+|---|---|---|
 |Attending a team/customer meeting|2 hours|Communication|
 |Attending a back-end meeting|1 hour|Communication|
 |Attending a team meeting|1 hour|Communication|
