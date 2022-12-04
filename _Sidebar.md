@@ -124,9 +124,9 @@
 * [Week 9 - 26.04.22 - 03.05.22](https://github.com/bounswe/bounswe2022group3/wiki/352-Week-9-Personal-Efforts)
 * [Week 10 - 09.05.22 - 18.05.22](https://github.com/bounswe/bounswe2022group3/wiki/352-Week-10-Personal-Efforts)
 
-
-
-
+## Individual Reports
+* [Milestone 1](https://github.com/bounswe/bounswe2022group3/wiki/Milestone-1---Individual-Reports)
+* [Milestone 2](https://github.com/bounswe/bounswe2022group3/wiki/Milestone-2---Individual-Reports)
 
 ## Practice App
 
