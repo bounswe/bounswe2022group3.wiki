@@ -69,3 +69,11 @@ Task|Duration|Type of work|
 |Reviewing frontend team code|1 hour|Review|
 |Writing specification for backend team for next weeks|2 hours|Coding|
 
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a back-end meeting|1 hour|Communication|
+|Attending a team meeting|1 hour|Communication|
+
