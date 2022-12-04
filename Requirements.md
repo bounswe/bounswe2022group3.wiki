@@ -20,7 +20,7 @@
 - **Interface**: The graphical platform provided by this application to supply users with ease of use.
 - **Knowledge**: A user's previous experience consisting of given learning spaces if the user is a lecturer and completed learning spaces if the user is learner.
 - **Learner**: The type of user that is joined in a learning space.
-- **Lecturer**: Users that can create learning spaces and have admin privileges on the learning spaces they created, such as uploading resources, creating events and creating polls.
+- **Lecturer**: ~~Users that can create learning spaces and have admin privileges on the learning spaces they created, such as uploading resources, creating events and creating polls.~~
 - **Note Taking**: The act of recording information.
 - **Meeting**: An assembly of users, created by users.
 - **Organizer**: The creator of an event.
