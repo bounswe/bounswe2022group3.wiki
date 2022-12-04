@@ -58,3 +58,14 @@ Task|Duration|Type of work|
 |Adding gdpr checkbox to web frontend  [#360](https://github.com/bounswe/bounswe2022group3/pull/360)| 1 hours|Implementation|
 |Creation of a new web frontend page to display, create and edit resources [#361](https://github.com/bounswe/bounswe2022group3/pull/361)| 4 hours|Implementation|
 
+
+## Nurlan Dadashov
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Attended frontend team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hour|Review|
+|Writing specification for backend team for next weeks|2 hours|Coding|
+
