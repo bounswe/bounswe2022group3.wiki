@@ -21,6 +21,5 @@
 |---|---|---|
 |Attended meeting at lab|2 hours|Communication|
 |Attended weekly team meeting|1 hour|Communication|
-|Attended frontend team meeting|1 hour|Communication|
 |Reviewing frontend team code|1 hour|Review|
 |Connecting myspaces page to backend and other minor tasks|2 hours|Coding|
