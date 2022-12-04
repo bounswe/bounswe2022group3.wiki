@@ -14,3 +14,13 @@
 |Attending a team meeting|1 hour|Communication|11/20|
 | Implementing resend confirmation mail endpoint [#366](https://github.com/bounswe/bounswe2022group3/issues/366) |1 hour|Implementation|11/20|
 | Making small updates on enrollment [#365](https://github.com/bounswe/bounswe2022group3/issues/365) |30 minutes|Implementation|11/20|
+
+## Nurlan Dadashov
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Attended frontend team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hour|Review|
+|Connecting myspaces page to backend and other minor tasks|2 hours|Coding|
