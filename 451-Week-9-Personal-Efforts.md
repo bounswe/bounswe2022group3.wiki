@@ -1,6 +1,7 @@
 ## Nurlan Dadashov
 
 |Task|Duration|Type of work|
+|---|---|---|
 |Attended meeting at lab|2 hours|Communication|
 |Attended weekly team meeting|1 hour|Communication|
 |Reviewing frontend team code|3 hours|Review|
