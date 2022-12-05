@@ -8,3 +8,15 @@
 |Frontend for annotations|5 hours|Coding|
 |Page for creating learning spaces|3 hours|Coding|
 |Fixing frontend after backend namings changed and other minor corrections|2 hours|Coding|
+
+
+## Nurlan Dadashov
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended weekly team meeting|1 hour|Communication|
+|Preparing Initial unit-test infrastructure [#378](https://github.com/bounswe/bounswe2022group3/issues/378) [#386](https://github.com/bounswe/bounswe2022group3/pull/386)|4 hours|Implementation|
+|Adding file upload and static-file serving to backend [#389](https://github.com/bounswe/bounswe2022group3/issues/389) [#392](https://github.com/bounswe/bounswe2022group3/pull/392)|2 hours|Implementation|
+|Updating our profile endpoints and schemas [#396](https://github.com/bounswe/bounswe2022group3/issues/396) [#409](https://github.com/bounswe/bounswe2022group3/pull/409)|2 hours|Implementation|
+|Implementing note schema and related endpoints [#397](https://github.com/bounswe/bounswe2022group3/issues/397) [#398](https://github.com/bounswe/bounswe2022group3/pull/398)|2 hours|Implementation|
+|Notes connected to resources, get notes filtered [#406](https://github.com/bounswe/bounswe2022group3/pull/406)|2 hours|Implementation|
