@@ -10,7 +10,7 @@
 |Fixing frontend after backend namings changed and other minor corrections|2 hours|Coding|
 
 
-## Nurlan Dadashov
+## Kadir Ersoy
 
 |Task|Duration|Type of work|
 |---|---|---|
