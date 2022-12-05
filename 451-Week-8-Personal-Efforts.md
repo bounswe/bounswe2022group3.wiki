@@ -24,5 +24,5 @@
 |Reviewing PR, [#374](https://github.com/bounswe/bounswe2022group3/pull/374)|2 hours|Review|11/21|
 |Attending a customer meeting|30 minutes|Communication|11/22|
 |Attending a back-end meeting|30 minutes|Communication|11/26|
-|Creating PR, Reviewing newly updated endpoints [#384](https://github.com/bounswe/bounswe2022group3/pull/384)|4 hours|Review, Bugfix|11/27|
+|Creating PR, Reviewing newly updated endpoints [#380](https://github.com/bounswe/bounswe2022group3/issues/380) [#384](https://github.com/bounswe/bounswe2022group3/pull/384)|4 hours|Review, Bugfix|11/27|
 |Reviewing PR, [#379](https://github.com/bounswe/bounswe2022group3/pull/379)|2 hours|Review|11/27|
