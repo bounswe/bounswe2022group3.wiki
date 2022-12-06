@@ -21,3 +21,11 @@
 |Implementing note schema and related endpoints [#397](https://github.com/bounswe/bounswe2022group3/issues/397) [#398](https://github.com/bounswe/bounswe2022group3/pull/398)|2 hours|Implementation|
 |Notes connected to resources, get notes filtered [#406](https://github.com/bounswe/bounswe2022group3/pull/406)|2 hours|Implementation|
 |Reviewing PRs [#382](https://github.com/bounswe/bounswe2022group3/pull/382) [#385](https://github.com/bounswe/bounswe2022group3/pull/385) [#405](https://github.com/bounswe/bounswe2022group3/pull/405) [#410](https://github.com/bounswe/bounswe2022group3/pull/410) [#413](https://github.com/bounswe/bounswe2022group3/pull/413) [#422](https://github.com/bounswe/bounswe2022group3/pull/422)|2 hours|Implementation|
+
+## Furkan Akkurt
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a team meeting|1 hour|Communication|11/29|
+|Attending a customer meeting|30 minutes|Communication|11/29|
+|Annotation model update with a PR: [#413](https://github.com/bounswe/bounswe2022group3/pull/413)|1 hour|Implementation|12/4|
