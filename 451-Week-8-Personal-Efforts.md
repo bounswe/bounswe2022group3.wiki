@@ -2,8 +2,8 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|Creating a PR, [#372](https://github.com/bounswe/bounswe2022group3/pull/372)|10 minutes|Review|11/21|
-|Creating a PR, [#374](https://github.com/bounswe/bounswe2022group3/pull/374)|2 hours|Review|11/21|
+|Update variable names and implement enrollment search with a PR, [#372](https://github.com/bounswe/bounswe2022group3/pull/372)|1 hour|Implementation|11/21|
+|Implement topic and resource creation endpoint in M2 specs with a PR: [#374](https://github.com/bounswe/bounswe2022group3/pull/374)|2 hours|Implementation|11/22|
 |Attending a customer meeting|30 minutes|Communication|11/22|
 |Attending a back-end meeting|30 minutes|Communication|11/26|
 |Implement some M2 API specs with a PR: [#379](https://github.com/bounswe/bounswe2022group3/pull/379)|1 hour|Implementation|11/27|
