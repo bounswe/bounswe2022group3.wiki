@@ -6,6 +6,7 @@
 |Creating a PR, [#374](https://github.com/bounswe/bounswe2022group3/pull/374)|2 hours|Review|11/21|
 |Attending a customer meeting|30 minutes|Communication|11/22|
 |Attending a back-end meeting|30 minutes|Communication|11/26|
+|Implement some M2 API specs with a PR: [#379](https://github.com/bounswe/bounswe2022group3/pull/379)|1 hour|Implementation|11/27|
 |Implement parameter validation with a PR: [#382](https://github.com/bounswe/bounswe2022group3/pull/382)|1 hour|Implementation|11/27|
 
 ## Nurlan Dadashov
