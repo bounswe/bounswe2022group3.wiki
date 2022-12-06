@@ -28,4 +28,4 @@
 |---|---|---|---|
 |Attending a team meeting|1 hour|Communication|11/29|
 |Attending a customer meeting|30 minutes|Communication|11/29|
-|Annotation model update with a PR: [#413](https://github.com/bounswe/bounswe2022group3/pull/413)|1 hour|Implementation|12/4|
+|Annotation model creation with 2 PRs: [#405](https://github.com/bounswe/bounswe2022group3/pull/405) & [#413](https://github.com/bounswe/bounswe2022group3/pull/413)|1 hour|Implementation|12/3|
