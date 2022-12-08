@@ -77,3 +77,11 @@ Task|Duration|Type of work|
 |Attending a back-end meeting|1 hour|Communication|
 |Attending a team meeting|1 hour|Communication|
 
+## Arif Akbaba 
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team/customer meeting|2 hours|Communication|
+|Attending a frontend meeting|1 hour|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+
