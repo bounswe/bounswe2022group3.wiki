@@ -30,3 +30,14 @@
 |---|---|---|---|
 |Attending a customer meeting|30 minutes|Communication|11/15|
 |Attending a team meeting|1 hour|Communication|11/20|
+
+
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hour|Review|
+|Started the implementation of discussion table [#356](https://github.com/bounswe/bounswe2022group3/issues/356) |1 hours|Coding|
