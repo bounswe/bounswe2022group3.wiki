@@ -67,3 +67,10 @@
 |---|---|---|
 |Attending milestone presentations|2 hours|Communication|
 |Writing Evaluation of Individual Contribution Reports| 1h | Documentation |
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending milestone presentations|2 hours|Communication|
+|Writing the Evaluation of Scenarios and Mockups part for report | 1h | Documentation |
