@@ -56,4 +56,6 @@
 |Attended meeting at lab|2 hours|Communication|
 |Implemented markdown editor [#375](https://github.com/bounswe/bounswe2022group3/issues/375) |3 hours|Coding|
 |Updated backend integration according to new specifications [#387](https://github.com/bounswe/bounswe2022group3/pull/387) |2 hours|Coding|
+|Attended weekly team meeting|1 hour|Communication|
+
 
