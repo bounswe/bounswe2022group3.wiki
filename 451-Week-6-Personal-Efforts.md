@@ -98,5 +98,4 @@ Task|Duration|Type of work|
 
 |Task|Duration|Type of work|
 |---|---|---|
-|Attending a team/customer meeting|2 hours|Communication|
 |Implementing deep linking [#344](https://github.com/bounswe/bounswe2022group3/issues/344) | 4 hours| Coding|
