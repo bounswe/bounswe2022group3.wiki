@@ -23,3 +23,10 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Reviewing frontend team code|1 hour|Review|
 |Connecting myspaces page to backend and other minor tasks|2 hours|Coding|
+
+## Burak Yilmaz
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a customer meeting|30 minutes|Communication|11/15|
+|Attending a team meeting|1 hour|Communication|11/20|
