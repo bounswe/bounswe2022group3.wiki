@@ -40,4 +40,4 @@
 |Attended meeting at lab|2 hours|Communication|
 |Attended weekly team meeting|1 hour|Communication|
 |Reviewing frontend team code|1 hour|Review|
-|Started the implementation of discussion table [#356](https://github.com/bounswe/bounswe2022group3/issues/356) |1 hours|Coding|
+|Started the implementation of discussion table [#356](https://github.com/bounswe/bounswe2022group3/issues/356) |3 hours|Coding|
