@@ -84,3 +84,14 @@
 |Frontend for events [#429](https://github.com/bounswe/bounswe2022group3/issues/429)|6 hours|Coding|
 |Fixed UI of spaces page [#394](https://github.com/bounswe/bounswe2022group3/issues/394)|5 hour|Coding|
 |Connected topic creation, and resources pages to backend [#434](https://github.com/bounswe/bounswe2022group3/issues/434)|1 hour|Coding|
+
+## Arif Akbaba
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing frontend team code|3 hours|Review|
+|Implementing frontend public profile [#411](https://github.com/bounswe/bounswe2022group3/issues/411) |5 hours|Implementation|
+|Implementing frontend private profile [#411](https://github.com/bounswe/bounswe2022group3/issues/411) |5 hours|Implementation|
+|Code modifications based on backend changes |4 hours|Implementation|
