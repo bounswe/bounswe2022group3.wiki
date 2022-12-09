@@ -95,3 +95,12 @@
 |Implementing frontend public profile [#411](https://github.com/bounswe/bounswe2022group3/issues/411) |5 hours|Implementation|
 |Implementing frontend private profile [#411](https://github.com/bounswe/bounswe2022group3/issues/411) |5 hours|Implementation|
 |Code modifications based on backend changes |4 hours|Implementation|
+
+## Bilal Aytekin
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing event terminology in the [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) [#408](https://github.com/bounswe/bounswe2022group3/pull/408)|3 hours|Review|
+|Implementing the event page [#419](https://github.com/bounswe/bounswe2022group3/issues/419)|5 hours|Implementation|
