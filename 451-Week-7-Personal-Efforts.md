@@ -41,3 +41,9 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Reviewing frontend team code|1 hour|Review|
 |Started the implementation of discussion table [#356](https://github.com/bounswe/bounswe2022group3/issues/356) |3 hours|Coding|
+
+## Muhammet Şen
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a customer meeting|30 minutes|Communication|11/15|
