@@ -58,4 +58,11 @@
 |Updated backend integration according to new specifications [#387](https://github.com/bounswe/bounswe2022group3/pull/387) |2 hours|Coding|
 |Attended weekly team meeting|1 hour|Communication|
 
+## Hatice Şule Erkul
 
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Bugfix specified in [#363](https://github.com/bounswe/bounswe2022group3/issues/363) |4 hours|Coding|
+|Reviewing PR, [#376](https://github.com/bounswe/bounswe2022group3/pull/376)|30 minutes|Review|
