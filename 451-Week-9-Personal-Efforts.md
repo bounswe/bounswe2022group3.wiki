@@ -61,4 +61,5 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Reviewing mobile team code|1.5 hours|Review|
 |Mobile implementation of annotations [#404](https://github.com/bounswe/bounswe2022group3/issues/404)|10 hours|Implementation|
+|Profile Page PR [#388](https://github.com/bounswe/bounswe2022group3/pull/388)|1 hours|Implementation|
 
