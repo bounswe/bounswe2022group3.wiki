@@ -63,3 +63,12 @@
 |Mobile implementation of annotations [#404](https://github.com/bounswe/bounswe2022group3/issues/404)|10 hours|Implementation|
 |Profile Page PR [#388](https://github.com/bounswe/bounswe2022group3/pull/388)|1 hours|Implementation|
 
+## Muhammet Şen
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing mobile team code [#388](https://github.com/bounswe/bounswe2022group3/pull/388), [#377](https://github.com/bounswe/bounswe2022group3/pull/377)|3 hours|Review|
+|Implementing discussion page [#391](https://github.com/bounswe/bounswe2022group3/issues/391)|6 hours|Implementation|
+|Implementing note taking page[#430](https://github.com/bounswe/bounswe2022group3/issues/430)|4 hours|Implementation|
