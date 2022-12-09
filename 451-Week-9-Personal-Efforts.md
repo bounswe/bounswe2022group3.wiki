@@ -30,3 +30,11 @@
 |Attending a customer meeting|30 minutes|Communication|11/29|
 |Annotation model creation with 2 PRs: [#405](https://github.com/bounswe/bounswe2022group3/pull/405) & [#410](https://github.com/bounswe/bounswe2022group3/pull/410)|1 hour|Implementation|12/3|
 |Annotation model update with a PR: [#413](https://github.com/bounswe/bounswe2022group3/pull/413)|1 hour|Implementation|12/4|
+
+## Burak Yilmaz
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended weekly team meeting|1 hour|Communication|
+|Implementing event and related endpoints [#422](https://github.com/bounswe/bounswe2022group3/pull/422)|5 hours|Coding|
+|Implementing auto-recovery system for backend server [#424](https://github.com/bounswe/bounswe2022group3/issues/424)|2 hours|Implementation|
