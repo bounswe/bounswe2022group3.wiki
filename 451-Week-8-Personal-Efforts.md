@@ -47,3 +47,13 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Attended frontend team meeting|1 hour|Communication|
 |Completed discussions table [#356](https://github.com/bounswe/bounswe2022group3/issues/356) |3 hours|Coding|
+
+
+## Muhammet Şen
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Implemented markdown editor [#375](https://github.com/bounswe/bounswe2022group3/issues/375) |3 hours|Coding|
+|Updated backend integration according to new specifications [#387](https://github.com/bounswe/bounswe2022group3/pull/387) |2 hours|Coding|
+
