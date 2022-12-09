@@ -38,3 +38,16 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Implementing event and related endpoints [#422](https://github.com/bounswe/bounswe2022group3/pull/422)|5 hours|Coding|
 |Implementing auto-recovery system for backend server [#424](https://github.com/bounswe/bounswe2022group3/issues/424)|2 hours|Implementation|
+
+
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hours|Review|
+|Implementing frontend- note create and note edit pop up [#415](https://github.com/bounswe/bounswe2022group3/issues/415)|5 hours|Coding|
+|Implementing frontend- discussion create pop up [#416](https://github.com/bounswe/bounswe2022group3/issues/416)|5 hours|Coding|
+|Minor code modifications |2 hours|Coding|
