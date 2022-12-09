@@ -66,3 +66,13 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Bugfix specified in [#363](https://github.com/bounswe/bounswe2022group3/issues/363) |4 hours|Coding|
 |Reviewing PR, [#345](https://github.com/bounswe/bounswe2022group3/pull/345), [#376](https://github.com/bounswe/bounswe2022group3/pull/376)|30 minutes|Review|
+
+## Berke Özdemir
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Attended frontend team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hour|Review|
+|Completing resources tab and topic creation [#395](https://github.com/bounswe/bounswe2022group3/pull/395)|4 hours|Coding|
