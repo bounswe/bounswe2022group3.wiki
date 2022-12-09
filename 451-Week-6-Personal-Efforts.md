@@ -85,3 +85,12 @@ Task|Duration|Type of work|
 |Attending a frontend meeting|1 hour|Communication|
 |Attended weekly team meeting|1 hour|Communication|
 
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Attended frontend team meeting|1 hour|Communication|
+
