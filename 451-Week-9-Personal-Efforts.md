@@ -72,3 +72,15 @@
 |Reviewing mobile team code [#388](https://github.com/bounswe/bounswe2022group3/pull/388), [#377](https://github.com/bounswe/bounswe2022group3/pull/377)|3 hours|Review|
 |Implementing discussion page [#391](https://github.com/bounswe/bounswe2022group3/issues/391)|6 hours|Implementation|
 |Implementing note taking page[#430](https://github.com/bounswe/bounswe2022group3/issues/430)|4 hours|Implementation|
+
+## Nurlan Dadashov
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hour|Review|
+|Researching solutions for geolocation implementation|2 hours|Research|
+|Frontend for events [#429](https://github.com/bounswe/bounswe2022group3/issues/429)|6 hours|Coding|
+|Fixed UI of spaces page [#394](https://github.com/bounswe/bounswe2022group3/issues/394)|5 hour|Coding|
+|Connected topic creation, and resources pages to backend [#434](https://github.com/bounswe/bounswe2022group3/issues/434)|1 hour|Coding|
