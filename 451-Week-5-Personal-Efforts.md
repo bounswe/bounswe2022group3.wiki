@@ -74,3 +74,10 @@
 |---|---|---|
 |Attending milestone presentations|2 hours|Communication|
 |Writing the Evaluation of Scenarios and Mockups part for report | 1h | Documentation |
+
+## Muhammet Şen
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending milestone presentations|2 hours|Communication|
+|Writing overall description of responsibilities that are assigned to mobile team's members |1 hour|Documentation|
