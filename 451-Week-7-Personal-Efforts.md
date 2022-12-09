@@ -64,3 +64,10 @@
 |Attending a customer meeting|30 minutes|Communication|
 |Attended weekly team meeting|1 hour|Communication|
 |Started implementing resources page|2 hours|Coding|
+
+## Salim Kemal Tirit
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|30 minutes|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+
