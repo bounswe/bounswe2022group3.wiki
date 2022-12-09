@@ -99,3 +99,5 @@ Task|Duration|Type of work|
 |Task|Duration|Type of work|
 |---|---|---|
 |Implementing deep linking [#344](https://github.com/bounswe/bounswe2022group3/issues/344) | 4 hours| Coding|
+|Attended weekly team meeting|1 hour|Communication|
+
