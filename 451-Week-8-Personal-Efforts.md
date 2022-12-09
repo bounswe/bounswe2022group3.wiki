@@ -76,3 +76,11 @@
 |Attended frontend team meeting|1 hour|Communication|
 |Reviewing frontend team code|1 hour|Review|
 |Completing resources tab and topic creation [#395](https://github.com/bounswe/bounswe2022group3/pull/395)|4 hours|Coding|
+
+## Bilal Aytekin
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Finalized backend connection for login [#377](https://github.com/bounswe/bounswe2022group3/issues/377) |4 hours|Coding|
