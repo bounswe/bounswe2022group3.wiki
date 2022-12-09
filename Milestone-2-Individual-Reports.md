@@ -26,7 +26,7 @@
 - `Responsibilities`: I have been assigned to work on the mobile application's login, registration, and event features.
 - `Main contributions`: I have implemented the login and registration pages and connected them to the backend. Later on, I added GDPR compliancy to the registration and changed the flow of the mobile application to include these features. I have implemented creating and viewing an event for the mobile application.
   - `Code related significant issues`: [#343](https://github.com/bounswe/bounswe2022group3/issues/343),  [#419](https://github.com/bounswe/bounswe2022group3/issues/419)
-  - `Management related significant issues`: [#408](https://github.com/bounswe/bounswe2022group3/issues/408), [#420](https://github.com/bounswe/bounswe2022group3/issues/420)
+  - `Management related significant issues`: [#408](https://github.com/bounswe/bounswe2022group3/issues/408), [#414](https://github.com/bounswe/bounswe2022group3/issues/414), [#420](https://github.com/bounswe/bounswe2022group3/issues/420)
 - `Pull requests`: [#377](https://github.com/bounswe/bounswe2022group3/pull/377) [#433](https://github.com/bounswe/bounswe2022group3/pull/433)
 - `Additional information`: I have helped the team with PR reviews.
 
