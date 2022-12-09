@@ -51,3 +51,14 @@
 |Implementing frontend- note create and note edit pop up [#415](https://github.com/bounswe/bounswe2022group3/issues/415)|5 hours|Coding|
 |Implementing frontend- discussion create pop up [#416](https://github.com/bounswe/bounswe2022group3/issues/416)|5 hours|Coding|
 |Minor code modifications |2 hours|Coding|
+
+
+## Hatice Şule Erkul
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing mobile team code|1.5 hours|Review|
+|Mobile implementation of annotations [#404](https://github.com/bounswe/bounswe2022group3/issues/404)|10 hours|Implementation|
+
