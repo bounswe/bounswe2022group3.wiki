@@ -69,7 +69,7 @@
 - `Responsibilities`:  I have worked on the mobile app's notes and discussions parts. Moreover, I was responsible for initializing our domains (bucademy.tk and api.bucademy.tk) and getting SSL certificates.
 - `Main contributions`: I implemented the markdown editor component we use across our mobile app. I created a discussion page where users can post new discussions and view other discussions. Similarly, I implemented note taking page. Finally, I have implemented deep links to let users open the app by clicking a `bucademy.tk` URL.
   - `Code related significant issues` : [#344](https://github.com/bounswe/bounswe2022group3/issues/344), [#391](https://github.com/bounswe/bounswe2022group3/issues/391), [#400](https://github.com/bounswe/bounswe2022group3/issues/400), [#430](https://github.com/bounswe/bounswe2022group3/issues/430).
-  - `Management related significant issues` : [#334](https://github.com/bounswe/bounswe2022group3/issues/334).
+  - `Management related significant issues` : [#334](https://github.com/bounswe/bounswe2022group3/issues/334), [#440](https://github.com/bounswe/bounswe2022group3/issues/440)
 - `Pull requests` : [#345](https://github.com/bounswe/bounswe2022group3/pull/345), [#376](https://github.com/bounswe/bounswe2022group3/pull/376), [#387](https://github.com/bounswe/bounswe2022group3/pull/387), [#431](https://github.com/bounswe/bounswe2022group3/pull/431), [#432](https://github.com/bounswe/bounswe2022group3/pull/432).
 
 ## Furkan Akkurt
