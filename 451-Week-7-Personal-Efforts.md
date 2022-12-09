@@ -47,3 +47,4 @@
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Attending a customer meeting|30 minutes|Communication|11/15|
+|Attended weekly team meeting|1 hour|Communication|
