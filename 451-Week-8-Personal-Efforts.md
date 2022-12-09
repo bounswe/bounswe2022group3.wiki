@@ -36,3 +36,14 @@
 |Attending a customer meeting|30 minutes|Communication|11/22|
 |Attending a back-end meeting|30 minutes|Communication|11/26|
 |Creating PR, Reviewing newly updated endpoints [#385](https://github.com/bounswe/bounswe2022group3/pull/385)|2 hours|Coding|11/27|
+
+
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Attended frontend team meeting|1 hour|Communication|
+|Completed discussions table [#356](https://github.com/bounswe/bounswe2022group3/issues/356) |3 hours|Coding|
