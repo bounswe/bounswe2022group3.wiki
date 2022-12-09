@@ -65,4 +65,4 @@
 |Attended meeting at lab|2 hours|Communication|
 |Attended weekly team meeting|1 hour|Communication|
 |Bugfix specified in [#363](https://github.com/bounswe/bounswe2022group3/issues/363) |4 hours|Coding|
-|Reviewing PR, [#376](https://github.com/bounswe/bounswe2022group3/pull/376)|30 minutes|Review|
+|Reviewing PR, [#345](https://github.com/bounswe/bounswe2022group3/pull/345), [#376](https://github.com/bounswe/bounswe2022group3/pull/376)|30 minutes|Review|
