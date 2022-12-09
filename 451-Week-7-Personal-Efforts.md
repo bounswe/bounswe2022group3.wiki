@@ -52,6 +52,6 @@
 
 ## Hatice Şule Erkul
 |Task|Duration|Type of work|
-|---|---|---|---|
+|---|---|---|
 |Attending a customer meeting|30 minutes|Communication|
 |Attended weekly team meeting|1 hour|Communication|
