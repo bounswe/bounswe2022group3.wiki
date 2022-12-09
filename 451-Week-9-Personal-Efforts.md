@@ -73,7 +73,7 @@
 |Implementing discussion page [#391](https://github.com/bounswe/bounswe2022group3/issues/391)|6 hours|Implementation|
 |Implementing note taking page[#430](https://github.com/bounswe/bounswe2022group3/issues/430)|4 hours|Implementation|
 
-## Nurlan Dadashov
+## Berke Özdemir
 
 |Task|Duration|Type of work|
 |---|---|---|
