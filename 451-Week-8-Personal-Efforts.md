@@ -84,3 +84,13 @@
 |Attended meeting at lab|2 hours|Communication|
 |Attended weekly team meeting|1 hour|Communication|
 |Finalized backend connection for login [#377](https://github.com/bounswe/bounswe2022group3/issues/377) |4 hours|Coding|
+
+## Arif Akbaba
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Attended frontend team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hour|Review|
+|Started the implementating of public profile page and backend connections |2 hours|Coding|
