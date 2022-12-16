@@ -77,3 +77,12 @@
 |---|---|---|---|
 |Attending a customer meeting|30 minutes|Communication|11/15|
 |Attended weekly team meeting|1 hour|Communication|11/20|
+
+## Arif Akbaba
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|30 minutes|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing frontend team code|1 hour|Review|
+|Started the implementating of private profile page|1 hours|Coding|
