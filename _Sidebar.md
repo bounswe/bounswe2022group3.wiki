@@ -115,7 +115,7 @@
 * [Week 10 - 05.12.22 - 11.12.22](451-Week-10-Personal-Efforts)
 * [Week 11 - 12.12.22 - 18.12.22](451-Week-11-Personal-Efforts)
 * [Week 12 - 19.12.22 - 25.12.22](451-Week-12-Personal-Efforts)
-* [Week 13 - 26.12.22 - 1.1.23](451-Week-13-Personal-Efforts)
+* [Week 13 - 26.12.22 - 01.01.23](451-Week-13-Personal-Efforts)
 
 ### 352
 
