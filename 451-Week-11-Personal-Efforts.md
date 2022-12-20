@@ -1,0 +1,6 @@
+## Furkan Akkurt
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a customer meeting|30 minutes|Communication|12/13|
+|Attending a team meeting|15 minutes|Communication|12/18|
