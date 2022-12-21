@@ -46,6 +46,7 @@
   - Handle predefined interests list
     - Users interests list will be populated by joined spaces.
   - Space rating - Gokberk Arslan
+    - We need to have a rate endpoint for spaces, very similar to rate resource endpoint.
 
 
 # Action Items
