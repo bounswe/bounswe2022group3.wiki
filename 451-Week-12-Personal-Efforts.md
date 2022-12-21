@@ -12,4 +12,5 @@
 |Attending the weekly meeting|1 hour | Communication | 18 Dec |
 |Documenting meeting notes |  1 hour  |  Documentation  |  21 Dec | 
 |Organising the wiki page | 1 hour | Documentation |  22 Dec | 
+|Trying [this](https://github.com/bounswe/bounswe2022group3/pull/441) merge request |  30 mins | Code |  22 Dec|
 
