@@ -36,7 +36,7 @@
 - Note sharing will be via sharing a URL and the one with the URL will be able to reach the note. (Will not be able to edit for now)
 - Shared notes will be seen in the notes tab with the other notes the user has. To do this there needs to be an option to save this to my space.
 - 'Poll' requirement will not be implemented.
-- Account deletion is imported and should be implemented.
+- Account deletion is important and should be implemented.
 - There is no admin user right now but it will not be implemented. (Low priority)
 - Achievements will not be implemented. (Low priority)
 - Interests will be important for the recommendation system. They can be selected from a predefined list. 
