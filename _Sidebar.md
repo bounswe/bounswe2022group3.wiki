@@ -51,11 +51,11 @@
 * [Week 2 - 12.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2317-12.10.2022)
 * [Week 2 - 16.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2318-16.10.2022)
 * [Week 3 - 18.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2319-18.10.2022)
-* [Week 4 - 30.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2319-30.10.2022)
-* [Week 6 - 08.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-08.11.2022)
-* [Week 6 - 13.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2321-13.11.2022)
-* [Week 7 - 20.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-20.11.2022)
-* [Week 9 - 04.12.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2321-04.12.2022)
+* [Week 4 - 30.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-30.10.2022)
+* [Week 6 - 08.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2321-08.11.2022)
+* [Week 6 - 13.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2322-13.11.2022)
+* [Week 7 - 20.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2323-20.11.2022)
+* [Week 9 - 04.12.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2324-04.12.2022)
 * [Week 11 - 18.12.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2325-18.12.2022)
 
 **Backend Team Meetings:**
