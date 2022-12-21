@@ -27,6 +27,10 @@
     - Popular spaces: Spaces that have high rating with high rating count, also high resource count.
   - Semantic Search
     - We may use this api `https://www.datamuse.com/api/` to extract related keywords for a search keyword
+      - The API has a rel_trg option which produces 
+        - trg | "Triggers" (words that are statistically associated with the query word in the same piece of text.) | cow → milking
+        - Other options can be used, must be examined
+
     - Then we can acquire search results for both the given keyword and  the related keywords
       - Mongo db has $text search which we can use to query our db with these words
   - Activities
