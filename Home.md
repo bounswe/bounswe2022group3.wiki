@@ -44,6 +44,12 @@ This project aims to create an e-learning platform that is motivated by learning
 - [Individual Reports](https://github.com/bounswe/bounswe2022group3/wiki/Milestone-1---Individual-Reports)
 - [Milestone Group Review](https://github.com/bounswe/bounswe2022group3/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/Group3-M1-Report.md)
 
+#### Milestone 2
+
+- [Individual Reports](https://github.com/bounswe/bounswe2022group3/wiki/Milestone-2-Individual-Reports)
+- [Milestone Group Review](https://github.com/bounswe/bounswe2022group3/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/Group3-Customer_Milestone_2_Group_Review.md)
+
+
 ## Meetings
 
 Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays. 
