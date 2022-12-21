@@ -56,23 +56,28 @@ Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays.
 * [Week 2 - 12.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2317-12.10.2022)
 * [Week 2 - 16.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2318-16.10.2022)
 * [Week 3 - 18.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2319-18.10.2022)
-* [Week 4 - 30.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2319-30.10.2022)
-* [Week 6 - 08.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-08.11.2022)
-* [Week 7 - 20.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-20.11.2022)
+* [Week 4 - 30.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2320-30.10.2022)
+* [Week 6 - 08.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2321-08.11.2022)
+* [Week 6 - 13.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2322-13.11.2022)
+* [Week 7 - 20.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2323-20.11.2022)
+* [Week 9 - 04.12.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2324-04.12.2022)
+* [Week 11 - 18.12.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%2325-18.12.2022)
+
 
 **Backend Team Meetings:**
-
 * [Week 3 - 18.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--BackEnd-Team)
 * [Week 3 - 20.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-BackEnd-Team)
 * [Week 3 - 22.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-BackEnd-Team)
+* [Week 6 - 10.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-BackEnd-Team)
+* [Week 12 - 21.12.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%235-BackEnd-Team)
 
 **Frontend Team Meetings:**
-
 * [Week 3 - 17.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes--%231--Front-End-Team)
 * [Week 4 - 26.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-Front-End-Team)
+* [Week 6 - 09.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-Front-End-Team)
+* [Week 8 - 25.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-Front-End-Team)
 
 **Mobile Team Meetings:**
-
 * [Week 3 - 19.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%231-19.10.2022-Mobile-Team)
 
 ### 352
@@ -83,7 +88,7 @@ Weekly meetings are held at Lab hours on Tuesdays and at 21:00 on Sundays.
 * [Week 3 - 18.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-18.03.2022)
 * [Week 4 - 23.03.2022 - Customer Meeting](https://github.com/bounswe/bounswe2022group3/wiki/Customer-Meeting-Notes-%231-23.03.2022)
 * [Week 4 - 25.03.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%235-25.03.2022)
-* [Week 5 - 30.03.2022 - Customer Meeting](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-30.03.2022---Customer-Meeting)
+* [Week 5 - 30.03.2022 - Customer Meeting](https://github.com/bounswe/bounswe2022group3/wiki/Customer-Meeting-Notes-%232-30.03.2022)
 * [Week 5 - 01.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%236-01.04.2022)
 * [Week 5 - 04.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%237-04.04.2022)
 * [Week 5 - 05.04.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%238-05.04.2022)
