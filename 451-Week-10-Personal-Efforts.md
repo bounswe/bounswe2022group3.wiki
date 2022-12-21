@@ -11,3 +11,10 @@
 |---|---|---|---|
 |Attending a team meeting for presentation|1 hour|Communication|12/5|
 |Attending 4 presentations (including ours)|2 hours|Communication|12/6|
+
+## Kadir Ersoy
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a team meeting for presentation|1 hour|Communication|12/5|
+|Attending 4 presentations (including ours)|2 hours|Communication|12/6|
