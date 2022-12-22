@@ -14,3 +14,8 @@
 |Organising the wiki page | 1 hour | Documentation |  22 Dec | 
 |Trying [this](https://github.com/bounswe/bounswe2022group3/pull/441) merge request |  30 mins | Code |  22 Dec|
 
+## Furkan Akkurt
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a backend meeting|1 hour|Communication|12/21|
