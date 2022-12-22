@@ -70,7 +70,7 @@
 * [Week 4 - 26.10.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%232-Front-End-Team)
 * [Week 6 - 09.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%233-Front-End-Team)
 * [Week 8 - 25.11.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%234-Front-End-Team)
-* [Week 11 - 22.12.2022] https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%235-Front-End-Team
+* [Week 11 - 22.12.2022](https://github.com/bounswe/bounswe2022group3/wiki/Meeting-Notes-%235-Front-End-Team)
 
 
 **Mobile Team Meetings:**
