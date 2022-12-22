@@ -104,3 +104,15 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Reviewing event terminology in the [Requirements](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) [#408](https://github.com/bounswe/bounswe2022group3/pull/408)|3 hours|Review|
 |Implementing the event page [#419](https://github.com/bounswe/bounswe2022group3/issues/419)|5 hours|Implementation|
+
+## Salim Kemal Tirit
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Reviewing mobile team code|1.5 hours|Review|
+|Mobile implementation of add topic feature [#402](https://github.com/bounswe/bounswe2022group3/issues/402)|3 hours|Implementation|
+|Mobile implementation of add resource feature [#403](https://github.com/bounswe/bounswe2022group3/issues/403)|3 hours|Implementation|
+|Mobile implementation of edit resource feature [#426](https://github.com/bounswe/bounswe2022group3/issues/426)|3 hours|Implementation|
+|Mobile implementation of delete resource feature [#425](https://github.com/bounswe/bounswe2022group3/issues/425)|3 hours|Implementation|
