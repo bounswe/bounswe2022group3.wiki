@@ -94,3 +94,12 @@
 |Attended frontend team meeting|1 hour|Communication|
 |Reviewing frontend team code|1 hour|Review|
 |Started the implementating of public profile page and backend connections |2 hours|Coding|
+
+## Hatice Şule Erkul
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
+|Implemented content page [#368](https://github.com/bounswe/bounswe2022group3/issues/368) |4 hours|Coding|
+
