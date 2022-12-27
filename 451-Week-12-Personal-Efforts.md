@@ -6,6 +6,7 @@
 |Reviewing a PR: [#447](https://github.com/bounswe/bounswe2022group3/pull/447)|20 minutes|Review|12/22|
 |Implementing popular spaces endpoint with a PR: [#455](https://github.com/bounswe/bounswe2022group3/pull/455)|30 minutes|Implementation|12/23|
 |Implementing recommended spaces endpoint with a PR: [#456](https://github.com/bounswe/bounswe2022group3/pull/456)|1 hour|Implementation|12/24|
+|Reviewing a PR: [#457](https://github.com/bounswe/bounswe2022group3/pull/457)|1 hour|Review|12/25|
 |Reviewing a PR: [#458](https://github.com/bounswe/bounswe2022group3/pull/458)|30 minutes|Review|12/25|
 |Reviewing a PR: [#462](https://github.com/bounswe/bounswe2022group3/pull/462)|20 minutes|Review|12/25|
 
