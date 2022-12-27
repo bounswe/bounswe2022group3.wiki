@@ -116,3 +116,10 @@
 |Mobile implementation of add resource feature [#403](https://github.com/bounswe/bounswe2022group3/issues/403)|3 hours|Implementation|
 |Mobile implementation of edit resource feature [#426](https://github.com/bounswe/bounswe2022group3/issues/426)|3 hours|Implementation|
 |Mobile implementation of delete resource feature [#425](https://github.com/bounswe/bounswe2022group3/issues/425)|3 hours|Implementation|
+
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attended meeting at lab|2 hours|Communication|
+|Attended weekly team meeting|1 hour|Communication|
