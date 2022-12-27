@@ -21,8 +21,12 @@
 |Trying and giving feedback to [this](https://github.com/bounswe/bounswe2022group3/pull/441) pull request |  45 mins | Code |  22 Dec|
 |Reviewing, trying, fixing and giving feedback to [this](https://github.com/bounswe/bounswe2022group3/pull/433) pull request | 4 hours | Code | 23 Dec |  
 
-## Furkan Akkurt
+## Kadir Ersoy 
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
 |Attending a backend meeting|1 hour|Communication|12/21|
+|Implementing Activity schema and endpoint [#457](https://github.com/bounswe/bounswe2022group3/pull/457)|1 hour|Communication|12/21|
+|Reviewing a PR: [#455](https://github.com/bounswe/bounswe2022group3/pull/455)|30 minutes|Review|12/25|
+|Reviewing a PR: [#456](https://github.com/bounswe/bounswe2022group3/pull/456)|20 minutes|Review|12/25|
+
