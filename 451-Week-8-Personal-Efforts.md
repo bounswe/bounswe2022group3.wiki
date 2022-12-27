@@ -103,3 +103,10 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Implemented content page [#368](https://github.com/bounswe/bounswe2022group3/issues/368) |4 hours|Coding|
 
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|30 minutes|Communication|
+|Attending a back-end meeting|30 minutes|Communication|
+
