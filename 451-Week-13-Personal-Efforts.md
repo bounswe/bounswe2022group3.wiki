@@ -7,4 +7,4 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
-|Attending 4 presentations, 1 ours|1 hour|Communication|12/27|
+|Attending 4 presentations, 1 ours (groups 2, 3, 4 and 8)|1 and a half hour|Communication|12/27|
