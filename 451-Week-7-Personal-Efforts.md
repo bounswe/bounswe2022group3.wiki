@@ -86,3 +86,10 @@
 |Attended weekly team meeting|1 hour|Communication|
 |Reviewing frontend team code|1 hour|Review|
 |Started the implementating of private profile page|1 hours|Coding|
+
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|30 minutes|Communication|
+|Attending a team meeting|1 hour|Communication|
