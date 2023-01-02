@@ -59,8 +59,6 @@
 |Attending a customer meeting|40 minutes|Communication|
 |Attending the weekly meeting|1 hour|Communication|
 |Attending the frontend team meeting|1 hour|Communication|
-|Updating interests and knowledge fields of profile page| 1 hour |Coding|
-|Implementing Note Sharing and Note Filtering |7 hours|Coding|
-|Implementing Follow User and Block User Features |30 mins|Coding|
-
+|Implementing Note Sharing and Note Filtering [#452](https://github.com/bounswe/bounswe2022group3/issues/452)|7 hours|Coding|
+|Implementing Follow User and Block User Features [#451](https://github.com/bounswe/bounswe2022group3/issues/451) |30 mins|Coding|
 
