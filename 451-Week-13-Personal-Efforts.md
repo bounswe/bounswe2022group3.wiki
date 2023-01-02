@@ -49,7 +49,7 @@
 
 |Task|Duration|Type of work|
 |---|---|---|
-|Updating interests and knowledge fields of profile page| 1 hour |Coding|
+|Updating interests and knowledge fields of profile page [#451](https://github.com/bounswe/bounswe2022group3/issues/451)| 1 hour |Coding|
 |Attending a team meeting | 1 hour | Communication |
 |Listening 3 presentations |1 hour|Communication|
 |Writing progress according to requirements for milestone report [#491](https://github.com/bounswe/bounswe2022group3/issues/491)|45 mins|Documentation|
