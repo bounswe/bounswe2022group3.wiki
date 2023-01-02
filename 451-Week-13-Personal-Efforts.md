@@ -44,3 +44,13 @@
 |Writing User Manual| ? hours | Documenration | 
 |Writing individual report for milestone 3| 1 hour | Documentation | 
 | Pull Request for 'Edit Profile' page [#483](https://github.com/bounswe/bounswe2022group3/pull/483)| 30 mins | Implementation |
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Updating interests and knowledge fields of profile page| 1 hour |Coding|
+|Attending a team meeting | 1 hour | Communication |
+|Listening 3 presentations |1 hour|Communication|
+|Writing progress according to requirements for milestone report [#491](https://github.com/bounswe/bounswe2022group3/issues/491)|45 mins|Documentation|
+
