@@ -41,3 +41,13 @@
 |Attending a team meeting for presentation|1 hour|Communication|
 |Attending 4 presentations (including ours)|2 hours|Communication|
 |Documenting changes the team has made or planned since Milestone [#437](https://github.com/bounswe/bounswe2022group3/issues/437) | 2 hours | Documentation |
+
+
+## Hatice Şule Erkul
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team meeting for presentation| 1 hour | Communication |
+|Attending 4 presentations (including ours)| 2 hours | Communication |
+|Linking resources to user interface / user experience part of the milestone report [#438](https://github.com/bounswe/bounswe2022group3/issues/438) | 2 hours | Documentation |
+|Fix on profile pages to make them work dynamically ([commit](https://github.com/bounswe/bounswe2022group3/commit/4f7381bd3f5a7dfaa5b03783ab1fffa40cdefd91))| 15 mins | Implementation |
+
