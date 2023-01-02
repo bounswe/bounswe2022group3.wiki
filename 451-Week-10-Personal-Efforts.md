@@ -69,7 +69,14 @@
 
 ## Bilal Aytekin
 |Task|Duration|Type of work|
-|---|---|---|---|
+|---|---|---|
 |Attending a team meeting for presentation|1 hour|Communication|
 |Attending 4 presentations (including ours)|2 hours|Communication|
 |Documenting the status of the deliverables | 1 hour | Documentation |
+
+## Arif Akbaba
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team meeting for presentation|1 hour|Communication|
+|Attending 4 presentations (including ours)|2 hours|Communication|
+|Documenting user interface / user experience of web app for the milestone report [#439](https://github.com/bounswe/bounswe2022group3/issues/439) | 2 hours | Documentation | 12/8 |
