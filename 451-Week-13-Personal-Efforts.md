@@ -2,6 +2,12 @@
 
 |Task|Duration|Type of work|Date|
 |---|---|---|---|
+|Implementing reaching discussions through the resource page [#454](https://github.com/bounswe/bounswe2022group3/issues/454) | 1 hour | Code | 27 Dec | 
+|Implamenting adding a note to a resource [#471](https://github.com/bounswe/bounswe2022group3/issues/471) | 2 hours |Code |  27 Dec |
+|Attending a team meeting | 1 hour | Communication | 26 Dec |
+|Planning for the milestone presentation with [@nurlandadashov02](https://github.com/nurlandadashov02) | 1 hour | Communication  |  27 Dec |
+|Listening 3 presentations |1 hour|Communication| 27 Dec |
+|Presenting the app | 20 mins | Communication | 27 Dec |  
 
 ## Furkan Akkurt
 
