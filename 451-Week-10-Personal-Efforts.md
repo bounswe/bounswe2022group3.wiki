@@ -58,3 +58,11 @@
 |Attending a team meeting for presentation|1 hour|Communication|
 |Attending 4 presentations (including ours)|2 hours|Communication|
 |Documenting progress according to requriments [#437](https://github.com/bounswe/bounswe2022group3/issues/437) | 2 hours | Documentation |
+
+## Muhammet Şen
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team meeting for presentation|1 hour|Communication|
+|Attending 4 presentations|2 hours|Communication|
+|Describing the improvements we had planned for final milestone [#437](https://github.com/bounswe/bounswe2022group3/issues/437)|1 hour|Documentation|
