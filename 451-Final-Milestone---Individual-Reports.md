@@ -252,3 +252,30 @@ I populated the database by creating new resources, discussions, topics, etc.
 - **Management related significant issues**: [#276](https://github.com/bounswe/bounswe2022group3/issues/276), [#269](https://github.com/bounswe/bounswe2022group3/issues/269), [#420](https://github.com/bounswe/bounswe2022group3/issues/420) , [#494](https://github.com/bounswe/bounswe2022group3/pull/494)
 - Pull requests: [#362](https://github.com/bounswe/bounswe2022group3/pull/362) [#434](https://github.com/bounswe/bounswe2022group3/pull/434) [#399](https://github.com/bounswe/bounswe2022group3/pull/399), [#395](https://github.com/bounswe/bounswe2022group3/pull/395), [#324](https://github.com/bounswe/bounswe2022group3/issues/324), [#336](https://github.com/bounswe/bounswe2022group3/issues/336), [#479](https://github.com/bounswe/bounswe2022group3/issues/479)
 - **Additional information**: I have helped the team with PR reviews.
+
+### Bilal Aytekin
+- **Member:** I am Bilal Aytekin (2018400132). I am in the mobile team of Group 3.
+- **Responsibilities:** I was given the responsibility of handling the event feature and improving the profile with interests.
+- **Main contributions:** I worked on the event feature and implemented its creation and editing. I implemented the interest selection feature. The user can choose from a large predefined set of interests. Using a plugin, I have also presented the user with the option of searching among these features. To do this, I searched for a suitable option in pub.dev. Later, we moved it to the profile and incorporated it into editing the profile. I was also going to implement the account deletion feature, but for time considerations, we canceled this feature. I have attended all of the meetings.
+  - **Code-related significant issues:** 
+[#419](https://github.com/bounswe/bounswe2022group3/issues/419), 
+[#465](https://github.com/bounswe/bounswe2022group3/issues/465), 
+[#466](https://github.com/bounswe/bounswe2022group3/issues/466), 
+[#483](https://github.com/bounswe/bounswe2022group3/issues/483),
+[#486](https://github.com/bounswe/bounswe2022group3/issues/486)
+  - **Management-related significant issues: **
+[#440](https://github.com/bounswe/bounswe2022group3/issues/440),
+[#414](https://github.com/bounswe/bounswe2022group3/issues/414),
+[#491](https://github.com/bounswe/bounswe2022group3/issues/491),
+[#494](https://github.com/bounswe/bounswe2022group3/issues/494)
+- **Pull requests: **
+[#318](https://github.com/bounswe/bounswe2022group3/pull/433),
+[#436](https://github.com/bounswe/bounswe2022group3/pull/486),
+[#470](https://github.com/bounswe/bounswe2022group3/pull/470),
+[#490](https://github.com/bounswe/bounswe2022group3/pull/490),
+[#492](https://github.com/bounswe/bounswe2022group3/pull/492)
+- **Additional information:** I have reviewed the following pull requests: 
+[#317](https://github.com/bounswe/bounswe2022group3/pull/468),
+[#393](https://github.com/bounswe/bounswe2022group3/pull/475),
+[#341](https://github.com/bounswe/bounswe2022group3/pull/483),
+[#387](https://github.com/bounswe/bounswe2022group3/pull/485).
