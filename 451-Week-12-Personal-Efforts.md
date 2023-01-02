@@ -102,3 +102,12 @@
 |Implemented Recommended Spaces [#467](https://github.com/bounswe/bounswe2022group3/issues/467)|2 hours|Implementation|
 |Implemented Popular spaces [#464](https://github.com/bounswe/bounswe2022group3/issues/464)|2 hours|Implementation|
 |Review team member PRs|2,5 hours|Review|
+
+## Berke Özdemir
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|40 minutes|Communication|
+|Attending the weekly meeting|1 hour|Communication|
+|Attending the frontend team meeting|1 hour|Communication|
+|Implemented Activities [#479](https://github.com/bounswe/bounswe2022group3/issues/479)|2 hours|Implementation|
