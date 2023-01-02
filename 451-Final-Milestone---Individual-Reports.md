@@ -261,6 +261,7 @@ I populated the database by creating new resources, discussions, topics, etc.
   - I implemented the interest selection feature. The user can choose from a large predefined set of interests. Using a plugin, I have also presented the user with the option of searching among these features. To do this, I searched for a suitable option in pub.dev. Later, we moved it to the profile and incorporated it into editing the profile.
   - I was also going to implement the account deletion feature, but for time considerations, we canceled this feature.
   - I have attended all of the meetings.
+  - All the while, I have tried to take on the role of an editor for the repository. You can see many an issue I have corrected the typos and grammatical errors (thanks to Grammarly!), added the necessary tags/projects/milestones.
 - **Code-related significant issues:** 
 [#419](https://github.com/bounswe/bounswe2022group3/issues/419), 
 [#465](https://github.com/bounswe/bounswe2022group3/issues/465), 
