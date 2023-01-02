@@ -232,3 +232,23 @@ I populated the database by creating new resources, discussions, topics, etc.
 - `Unit Tests` : [#386](https://github.com/bounswe/bounswe2022group3/pull/386) unit tests for /user
 - `Additional information`: I have helped the team with PR reviews.
   - [#291](https://github.com/bounswe/bounswe2022group3/pull/291) [#292](https://github.com/bounswe/bounswe2022group3/pull/292)  [#293](https://github.com/bounswe/bounswe2022group3/pull/293)  [#294](https://github.com/bounswe/bounswe2022group3/pull/294) [#297](https://github.com/bounswe/bounswe2022group3/pull/297) [#298](https://github.com/bounswe/bounswe2022group3/pull/298) [#308](https://github.com/bounswe/bounswe2022group3/pull/308) [#315](https://github.com/bounswe/bounswe2022group3/pull/315) [#321](https://github.com/bounswe/bounswe2022group3/pull/321) [#328](https://github.com/bounswe/bounswe2022group3/pull/328) [#335](https://github.com/bounswe/bounswe2022group3/pull/335) [#359](https://github.com/bounswe/bounswe2022group3/pull/359) [#374](https://github.com/bounswe/bounswe2022group3/pull/374) [#379](https://github.com/bounswe/bounswe2022group3/pull/379) [#382](https://github.com/bounswe/bounswe2022group3/pull/382) [#405](https://github.com/bounswe/bounswe2022group3/pull/405) [#409](https://github.com/bounswe/bounswe2022group3/pull/409) [#410](https://github.com/bounswe/bounswe2022group3/pull/410) [#413](https://github.com/bounswe/bounswe2022group3/pull/413) [#422](https://github.com/bounswe/bounswe2022group3/pull/422) [#423](https://github.com/bounswe/bounswe2022group3/pull/423) [#455](https://github.com/bounswe/bounswe2022group3/pull/455) [#456](https://github.com/bounswe/bounswe2022group3/pull/456) [#457](https://github.com/bounswe/bounswe2022group3/pull/457)
+
+### Berke Özdemir
+-  **Member**: Berke Özdemir - 2016400246 - Group 3 - Frontend Team
+- **Responsibilities**: I have been assigned to work on web application's GDPR compliance, topic creation, resource creation, resource editing, resource displaying, space page refinement, event, home page, user page and search functionality and notifications for the web application.
+- **Main contributions**: 
+  - I have created the home component and user courses component.
+  - I have implemented the navbar component to use in those pages.
+  - I have implemented a course card component to use in those pages.
+  - I have implemented the resource display page.
+  - I have implemented event display and creation pages. 
+  - I have implemented topic creation popup.
+  - I have implemented resource list display for the resources pages. 
+  - I have improved the UI of the space page.
+  - I have implemented activities flow.
+
+  
+- **Code related significant issues**: [#325](https://github.com/bounswe/bounswe2022group3/issues/325)  , [#326](https://github.com/bounswe/bounswe2022group3/issues/326), [#418](https://github.com/bounswe/bounswe2022group3/issues/418),  [#394](https://github.com/bounswe/bounswe2022group3/issues/394),  [#360](https://github.com/bounswe/bounswe2022group3/issues/360),  [#361](https://github.com/bounswe/bounswe2022group3/issues/361), [#479](https://github.com/bounswe/bounswe2022group3/issues/479)
+- **Management related significant issues**: [#276](https://github.com/bounswe/bounswe2022group3/issues/276), [#269](https://github.com/bounswe/bounswe2022group3/issues/269), [#420](https://github.com/bounswe/bounswe2022group3/issues/420) , [#494](https://github.com/bounswe/bounswe2022group3/pull/494)
+- Pull requests: [#362](https://github.com/bounswe/bounswe2022group3/pull/362) [#434](https://github.com/bounswe/bounswe2022group3/pull/434) [#399](https://github.com/bounswe/bounswe2022group3/pull/399), [#395](https://github.com/bounswe/bounswe2022group3/pull/395), [#324](https://github.com/bounswe/bounswe2022group3/issues/324), [#336](https://github.com/bounswe/bounswe2022group3/issues/336), [#479](https://github.com/bounswe/bounswe2022group3/issues/479)
+- **Additional information**: I have helped the team with PR reviews.
