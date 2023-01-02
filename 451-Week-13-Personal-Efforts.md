@@ -29,3 +29,17 @@
 |Planning for the milestone presentation with Salim | 1 hour | Communication  |
 |Listening 3 presentations |1 hour|Communication|
 |Presenting the app | 20 mins | Communication |
+
+## Hatice Şule Erkul
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending team meeting| 1 hour | Communication |
+|Attending milestone presentations (groups 3,7,8,9)| 1.5 hours | Communication |
+|Implementing profile picture button| 20 mins | Implementation |
+|Implementing 'Edit Profile' page for mobile [#481](https://github.com/bounswe/bounswe2022group3/issues/481), [also here](https://github.com/bounswe/bounswe2022group3/commit/7ea1d02400114bef3e345fccf729fab81be50601)| 3 hours | Implementation |
+|Implementing backend connection and user interface to view other users' profiles ([here](https://github.com/bounswe/bounswe2022group3/commit/d1b0ab8fe76b3af4722beb3cfcce38fe471dd263)) & follow / unfollow ([here](https://github.com/bounswe/bounswe2022group3/commit/522a578d662716b74d46bc9541cbc88e59a92273)) | 3 hours | Implementation | 
+|Minor fixes on 'edit profile' page and profile page ([here](https://github.com/bounswe/bounswe2022group3/commit/c937e4239f66ea077c248d43da81080c0cd7e5d7) and [here](https://github.com/bounswe/bounswe2022group3/commit/13f44cddd2649076fbdf7683a78241d37596ae3a))| 1 hour | Implementation | 
+|Implementing annotation foor markdown widget| 6 hours | Implemetation | 
+|Writing changes made from previous milestones| 30 mins | Documentation | 
+|Writing User Manual| ? hours | Documenration | 
+|Writing individual report for milestone 3| 1 hour | Documentation | 
