@@ -9,6 +9,7 @@
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group3/wiki/Sequence-Diagrams)
 * [RAM](https://github.com/bounswe/bounswe2022group3/wiki/RAM)
 * [Project Plan](https://github.com/bounswe/bounswe2022group3/wiki/Project-Plan)
+* [System Manual](https://github.com/bounswe/bounswe2022group3/wiki/System-Manual)
 * [API specifications](https://github.com/bounswe/bounswe2022group3/wiki/API-Specifications)
 * [BucademyAPI documentation](https://github.com/bounswe/bounswe2022group3/wiki/BucademyAPI-Documentation)
 * [Customer Milestone 1 Feedbacks](https://github.com/bounswe/bounswe2022group3/wiki/Customer-Milestone-1-Feedbacks)
