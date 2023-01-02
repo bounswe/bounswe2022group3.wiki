@@ -113,3 +113,19 @@ I populated the database by creating new resources, discussions, topics, etc.
 [#294](https://github.com/bounswe/bounswe2022group3/pull/294),
 [#423](https://github.com/bounswe/bounswe2022group3/pull/423),
 [#477](https://github.com/bounswe/bounswe2022group3/pull/477)
+
+
+### Hatice Şule Erkul
+- `Member` : Hatice Şule Erkul - 2017400051 - Group 3 - Mobile Team
+- `Responsibilities`: I was responsible for user profiles and annotations on mobile app.
+- `Main contributions`: I worked on user profile page. I implemented tabbed view for the page which shows user's created spaces, joined spaces, and personal information. This pages layout changed multiple times to provide clean looking and intuitive design. I implemented backend connetions of profile related endpoints in Profile Service class. I also implemented a button to view profiles. It allows users to see other users profiles. I implemented follow/unfollow for profiles. I implemented 'edit profile' page except interest selection widget. I worked on annotations for mobile; however, we were not able to merge it with the app because it did not work with Markdown. I reviewed PRs of my teammates. I attented most of the meetings. 
+
+  - `Code related significant issues` : [#327](https://github.com/bounswe/bounswe2022group3/issues/327), [#404](https://github.com/bounswe/bounswe2022group3/issues/404), [#481](https://github.com/bounswe/bounswe2022group3/issues/481), [#482](https://github.com/bounswe/bounswe2022group3/issues/482)
+
+  - `Management related significant issues` : [#363](https://github.com/bounswe/bounswe2022group3/issues/363)
+
+- `Pull requests` : [#483](https://github.com/bounswe/bounswe2022group3/pull/483), [#388](https://github.com/bounswe/bounswe2022group3/pull/388), [#337](https://github.com/bounswe/bounswe2022group3/pull/337), 
+
+- `Additional information`: I reviewed PRs: [#345](https://github.com/bounswe/bounswe2022group3/pull/345), [#376](https://github.com/bounswe/bounswe2022group3/pull/376), [#427](https://github.com/bounswe/bounswe2022group3/pull/427)
+
+My take on mobile annotations: As I mentioned above I was not able to (I will add my comments)
