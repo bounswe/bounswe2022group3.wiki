@@ -58,3 +58,43 @@
 [#432](https://github.com/bounswe/bounswe2022group3/pull/432),
 [#433](https://github.com/bounswe/bounswe2022group3/pull/433),
 [#441](https://github.com/bounswe/bounswe2022group3/pull/441). I populated the database by creating new resources, discussions, topics, and notes.
+
+### Nurlan Dadashov
+- `Member` : Nurlan Dadashov - 2019400300 - Group 3 - Frontend Team
+- `Responsibilities`: I have been coordinating the work of the frontend team. I have been communicating with backend and mobile teams and wrote backend specifications. I have been reviewing the codes of other team members. I presented the web application during customer milestones. 
+- `Main contributions`: I have nitialized the frontend project, BUcademy. I have created an authentication layout for registration and login pages. I have created main layout for learning space which contains resources, events, discussions, notes pages. I have implemented a new design on the home and my spaces pages. I worked on implementing annotations for resources. I also implemented create space functionality. I have implemented profile photo upload functionality. I have implemented a separate page for notes so that they can be shared and saved. I have implemented edit and rating functionality for resources. I made styling corrections to many pages to make them visually more appealing.
+  - `Code related significant issues` : 
+[#287](https://github.com/bounswe/bounswe2022group3/issues/287), 
+[#311](https://github.com/bounswe/bounswe2022group3/issues/311), 
+[#312](https://github.com/bounswe/bounswe2022group3/issues/312),
+[#383](https://github.com/bounswe/bounswe2022group3/issues/383),
+[#401](https://github.com/bounswe/bounswe2022group3/issues/401),
+[#417](https://github.com/bounswe/bounswe2022group3/issues/417),
+[#460](https://github.com/bounswe/bounswe2022group3/issues/460)
+
+  - `Management related significant issues` : 
+[#260](https://github.com/bounswe/bounswe2022group3/issues/260), 
+[#270](https://github.com/bounswe/bounswe2022group3/issues/270),
+[#352](https://github.com/bounswe/bounswe2022group3/issues/352) 
+
+- `Pull requests` : 
+[#277](https://github.com/bounswe/bounswe2022group3/pull/277), 
+[#309](https://github.com/bounswe/bounswe2022group3/pull/309), 
+[#320](https://github.com/bounswe/bounswe2022group3/pull/320),
+[#390](https://github.com/bounswe/bounswe2022group3/pull/390),
+[#407](https://github.com/bounswe/bounswe2022group3/pull/407),  
+[#459](https://github.com/bounswe/bounswe2022group3/pull/459),
+[#473](https://github.com/bounswe/bounswe2022group3/pull/473), 
+[#478](https://github.com/bounswe/bounswe2022group3/pull/478),     
+
+- `Additional information`: I reviewed PRs: 
+[#285](https://github.com/bounswe/bounswe2022group3/pull/285),
+[#286](https://github.com/bounswe/bounswe2022group3/pull/286),
+[#314](https://github.com/bounswe/bounswe2022group3/pull/314),
+[#324](https://github.com/bounswe/bounswe2022group3/pull/324),
+[#336](https://github.com/bounswe/bounswe2022group3/pull/336),
+[#355](https://github.com/bounswe/bounswe2022group3/pull/355),
+[#395](https://github.com/bounswe/bounswe2022group3/pull/395),
+[#399](https://github.com/bounswe/bounswe2022group3/pull/399),
+[#412](https://github.com/bounswe/bounswe2022group3/pull/412). 
+I populated the database by creating new resources, discussions, topics, etc.
