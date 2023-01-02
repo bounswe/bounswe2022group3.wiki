@@ -89,3 +89,11 @@
 |Documenting API and project artifacts for the final milestone [#494](https://github.com/bounswe/bounswe2022group3/issues/494)| 2 hours | Documentation | 1-2 Jan | 
 |Documenting my individual report|30 minutes|Deliverable| 2 Jan |
 
+## Arif Akbaba
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team meeting | 1 hour | Communication |
+|Listening 4 presentations |1 hour|Communication|
+|Frontend user interface user experience document links|45 mins|Documentation|
+
