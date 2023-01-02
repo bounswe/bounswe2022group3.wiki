@@ -168,3 +168,49 @@ My take on mobile annotations: As I mentioned above I was not able to (I will ad
 - `Pull requests` : [#314](https://github.com/bounswe/bounswe2022group3/pull/314), [#412](https://github.com/bounswe/bounswe2022group3/pull/412),[#472](https://github.com/bounswe/bounswe2022group3/pull/472)
 - `Additional information` : I have helped the team with PR reviews. I reviewed PRs:[#480](https://github.com/bounswe/bounswe2022group3/pull/480),[#463](https://github.com/bounswe/bounswe2022group3/pull/463),[#428](https://github.com/bounswe/bounswe2022group3/pull/428),[#309](https://github.com/bounswe/bounswe2022group3/pull/309),[#407](https://github.com/bounswe/bounswe2022group3/pull/407),[#459](https://github.com/bounswe/bounswe2022group3/pull/459),[478](https://github.com/bounswe/bounswe2022group3/pull/478)
 
+### Muhammet Şen
+- `Member` : Muhammet Şen - 2018400192 - Group 3 - Mobile Team
+- `Responsibilities`: I worked on improving the co-learning experience on the mobile application by letting the users share notes with each other and showing each others' activities on a feed page. 
+- `Main contributions`: I implemented deep link mechanism to open the Bucademy app when user clicks a link belongs to the domain of bucademy.tk. The main feature that uses this mechanism is note sharing. A user can open a note's page by just clicking on a url, and duplicate the note to their own enrollment. Moreover, I implemented the feed page that a user can see the activities of the user they are following, like creating a new space or starting a discussion. I also improved the homepage by showing the recommended spaces. 
+  - `Code related significant issues` : 
+[#270](https://github.com/bounswe/bounswe2022group3/issues/270), 
+[#281](https://github.com/bounswe/bounswe2022group3/issues/281), 
+[#295](https://github.com/bounswe/bounswe2022group3/issues/295), 
+[#316](https://github.com/bounswe/bounswe2022group3/issues/316), 
+[#344](https://github.com/bounswe/bounswe2022group3/issues/344),
+[#391](https://github.com/bounswe/bounswe2022group3/issues/391),
+[#400](https://github.com/bounswe/bounswe2022group3/issues/400),
+[#430](https://github.com/bounswe/bounswe2022group3/issues/430),
+[#469](https://github.com/bounswe/bounswe2022group3/issues/469),
+[#474](https://github.com/bounswe/bounswe2022group3/issues/474),
+[#484](https://github.com/bounswe/bounswe2022group3/issues/484)
+
+  - `Management related significant issues` : 
+[#261](https://github.com/bounswe/bounswe2022group3/issues/261),
+[#266](https://github.com/bounswe/bounswe2022group3/issues/266),
+[#276](https://github.com/bounswe/bounswe2022group3/issues/276),
+[#334](https://github.com/bounswe/bounswe2022group3/issues/334),
+
+- `Pull requests` : 
+[#282](https://github.com/bounswe/bounswe2022group3/pull/282),
+[#296](https://github.com/bounswe/bounswe2022group3/pull/296),
+[#317](https://github.com/bounswe/bounswe2022group3/pull/317),
+[#341](https://github.com/bounswe/bounswe2022group3/pull/341),
+[#345](https://github.com/bounswe/bounswe2022group3/pull/345),
+[#376](https://github.com/bounswe/bounswe2022group3/pull/376),
+[#431](https://github.com/bounswe/bounswe2022group3/pull/431),
+[#432](https://github.com/bounswe/bounswe2022group3/pull/432),
+[#468](https://github.com/bounswe/bounswe2022group3/pull/468),
+[#475](https://github.com/bounswe/bounswe2022group3/pull/475),
+[#485](https://github.com/bounswe/bounswe2022group3/pull/485)
+
+- `Additional information`: I reviewed PRs: 
+[#310](https://github.com/bounswe/bounswe2022group3/pull/310),
+[#318](https://github.com/bounswe/bounswe2022group3/pull/318),
+[#337](https://github.com/bounswe/bounswe2022group3/pull/337),
+[#340](https://github.com/bounswe/bounswe2022group3/pull/340),
+[#377](https://github.com/bounswe/bounswe2022group3/pull/377),
+[#388](https://github.com/bounswe/bounswe2022group3/pull/388),
+[#470](https://github.com/bounswe/bounswe2022group3/pull/470), 
+[#483](https://github.com/bounswe/bounswe2022group3/pull/483), 
+[#490](https://github.com/bounswe/bounswe2022group3/pull/490).
