@@ -1,6 +1,6 @@
 # Individual Reports
 
-## Furkan Akkurt
+### Furkan Akkurt
 
 1. Member: My name is Salih Furkan Akkurt. I'm from Group 3. I'm in the subgroup for back-end.
 2. Responsibilities: I was initially given the assignments of reviewing the software requirements, diagrams, user scenarios and mockups of the project. Afterwards, I became a part of the back-end team. In the back-end team, I was given the assignments of creating 2 database schemas (Course and Enrollment), in line with the class diagram, and several functions for these schemas, in line with the API specifications given by the web front-end and mobile teams. Then, I was given the responsibility of creating a database schema and API functions for annotations, compliant with the W3C Recommendation of [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/). Then, I was given the responsibility of implementing 2 API functions related to gathering popular and recommended spaces.
