@@ -262,24 +262,21 @@ I populated the database by creating new resources, discussions, topics, etc.
 [#465](https://github.com/bounswe/bounswe2022group3/issues/465), 
 [#466](https://github.com/bounswe/bounswe2022group3/issues/466), 
 [#483](https://github.com/bounswe/bounswe2022group3/issues/483),
-[#486](https://github.com/bounswe/bounswe2022group3/issues/486)
-  - **Management-related significant issues: **
+[#486](https://github.com/bounswe/bounswe2022group3/issues/486).
+  - **Management-related significant issues:**
 [#440](https://github.com/bounswe/bounswe2022group3/issues/440),
 [#414](https://github.com/bounswe/bounswe2022group3/issues/414),
 [#491](https://github.com/bounswe/bounswe2022group3/issues/491),
-[#494](https://github.com/bounswe/bounswe2022group3/issues/494)
-- **Pull requests: **
-[#318](https://github.com/bounswe/bounswe2022group3/pull/433),
-[#436](https://github.com/bounswe/bounswe2022group3/pull/486),
-[#470](https://github.com/bounswe/bounswe2022group3/pull/470),
-[#490](https://github.com/bounswe/bounswe2022group3/pull/490),
-[#492](https://github.com/bounswe/bounswe2022group3/pull/492)
+[#494](https://github.com/bounswe/bounswe2022group3/issues/494).
+  - **Pull requests:**
+[#433](https://github.com/bounswe/bounswe2022group3/pull/433),
+[#483](https://github.com/bounswe/bounswe2022group3/pull/483),
+[#486](https://github.com/bounswe/bounswe2022group3/pull/486).
 - **Additional information:** I have reviewed the following pull requests: 
 [#317](https://github.com/bounswe/bounswe2022group3/pull/468),
 [#393](https://github.com/bounswe/bounswe2022group3/pull/475),
 [#341](https://github.com/bounswe/bounswe2022group3/pull/483),
 [#387](https://github.com/bounswe/bounswe2022group3/pull/485).
-
 
 ### Burak Yilmaz
 -  `Member`: Burak Yilmaz - 2018400237 - Group 3 - Backend Team
