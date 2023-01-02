@@ -43,7 +43,7 @@
 |Implemented note saving|30 mins|Coding|
 |Fixed annotation after backend changes|30 mins|Coding|
 
-### Hatice Şule Erkul
+## Hatice Şule Erkul
 |Task|Duration|Type of work|
 |---|---|---|
 |Attending a customer meeting|40 minutes|Communication|
@@ -62,7 +62,7 @@
 |Implementing Note Sharing and Note Filtering [#452](https://github.com/bounswe/bounswe2022group3/issues/452)|7 hours|Coding|
 |Implementing Follow User and Block User Features [#451](https://github.com/bounswe/bounswe2022group3/issues/451) |30 mins|Coding|
 
-### Muhammet Şen
+## Muhammet Şen
 |Task|Duration|Type of work|
 |---|---|---|
 |Attending the weekly meeting|1 hour | Communication |
@@ -72,3 +72,14 @@
 |Updating homepage and showing recommanded spaces [#484](https://github.com/bounswe/bounswe2022group3/issues/484)| 4 hours | Implementation |
 |Reviewed mobile team's PRs [#470](https://github.com/bounswe/bounswe2022group3/issues/470) [#483](https://github.com/bounswe/bounswe2022group3/issues/483) [#490](https://github.com/bounswe/bounswe2022group3/issues/490)| 3 hours | Review |
 
+## Bilal Aytekin
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending the weekly meeting|1 hour | Communication |
+|Implemented choosing interests (#466)[https://github.com/bounswe/bounswe2022group3/issues/466]|3 hours|Implementation|
+|Designed account deletion but the feature got canceled (#465)[https://github.com/bounswe/bounswe2022group3/issues/465]|1.5 hour|Design|
+|Completed the event side (#419)[https://github.com/bounswe/bounswe2022group3/issues/419#issuecomment-1338152784]|6 hours|Implementation|
+|Incorporated interests into profile page (#483)[https://github.com/bounswe/bounswe2022group3/pull/483]|2 hours|Implementation|
+|Reviewing note sharing in mobile [#469](https://github.com/bounswe/bounswe2022group3/issues/469)|1 hour|Review|
+|Reviewing activities and feed page in mobile [#474](https://github.com/bounswe/bounswe2022group3/issues/474)|1 hour|Review|
+|Reviewing for homepage updates, including showing recommanded spaces [#484](https://github.com/bounswe/bounswe2022group3/issues/484)|1 hour|Review|
