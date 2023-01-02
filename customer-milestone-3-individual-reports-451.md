@@ -9,3 +9,52 @@
     - Management related significant issues: [#258](https://github.com/bounswe/bounswe2022group3/issues/258), [#304](https://github.com/bounswe/bounswe2022group3/issues/304), [#329](https://github.com/bounswe/bounswe2022group3/issues/329), [#373](https://github.com/bounswe/bounswe2022group3/issues/373), [#491](https://github.com/bounswe/bounswe2022group3/issues/491)
 4. Pull requests: [#297](https://github.com/bounswe/bounswe2022group3/pull/297), [#308](https://github.com/bounswe/bounswe2022group3/pull/308), [#310](https://github.com/bounswe/bounswe2022group3/pull/310), [#315](https://github.com/bounswe/bounswe2022group3/pull/315), [#321](https://github.com/bounswe/bounswe2022group3/pull/321), [#328](https://github.com/bounswe/bounswe2022group3/pull/328), [#335](https://github.com/bounswe/bounswe2022group3/pull/335), [#354](https://github.com/bounswe/bounswe2022group3/pull/354), [#359](https://github.com/bounswe/bounswe2022group3/pull/359) [#372](https://github.com/bounswe/bounswe2022group3/pull/372), [#374](https://github.com/bounswe/bounswe2022group3/pull/374), [#379](https://github.com/bounswe/bounswe2022group3/pull/379), [#382](https://github.com/bounswe/bounswe2022group3/pull/382), [#405](https://github.com/bounswe/bounswe2022group3/pull/405), [#410](https://github.com/bounswe/bounswe2022group3/pull/410), [#413](https://github.com/bounswe/bounswe2022group3/pull/413), [#455](https://github.com/bounswe/bounswe2022group3/pull/455) and [#456](https://github.com/bounswe/bounswe2022group3/pull/456)
 5. Unit Tests: [396c1d6](https://github.com/bounswe/bounswe2022group3/commit/396c1d676f924cc2d13bfb74a9d700b2729a38a3), [a630544](https://github.com/bounswe/bounswe2022group3/commit/a6305449c55d3823ddade8278581cc16ff702f06), [1f704f5](https://github.com/bounswe/bounswe2022group3/commit/1f704f5280697fe10754216928cc697d0a2f9834) and [3ee3d32](https://github.com/bounswe/bounswe2022group3/commit/3ee3d3280aad57f0a46e53c67ec7db4ea520cb9e)
+
+### Salim Kemal Tirit
+- `Member` : Salim Kemal Tirit - 2019400153 - Group 3 - Mobile Team
+- `Responsibilities`: I was given the responsibility of creating learning space, topic and resource pages. I was given the responsibility to present the application. 
+- `Main contributions`: I worked on the learning space page and implemented a tabbed view for it. The tabs are being used for topics, events, notes, and discussions. I implemented the topic page. I implemented create and delete topic functionality. I implemented the resource page. I implemented creating, editing, and deleting resource functionalities. I implemented a nice pop-up type interface showing options when the user clicks and holds onto the topic or resource tiles.  I worked on the navigation to other pages such as the discussion and note pages from the resource page. I worked on the events part and made some changes and fixes in the create event dialogue. I added the show on map button which directs to the map application of the phone. I have attended most of the meetings and took meeting notes in some of them. I have presented our mobile application in all of the milestones. 
+  - `Code related significant issues` : 
+[#283](https://github.com/bounswe/bounswe2022group3/issues/283), 
+[#284](https://github.com/bounswe/bounswe2022group3/issues/284), 
+[#306](https://github.com/bounswe/bounswe2022group3/issues/306), 
+[#319](https://github.com/bounswe/bounswe2022group3/issues/319),
+[#368](https://github.com/bounswe/bounswe2022group3/issues/368),
+[#402](https://github.com/bounswe/bounswe2022group3/issues/402),
+[#403](https://github.com/bounswe/bounswe2022group3/issues/403),
+[#425](https://github.com/bounswe/bounswe2022group3/issues/425),
+[#426](https://github.com/bounswe/bounswe2022group3/issues/426),
+[#454](https://github.com/bounswe/bounswe2022group3/issues/454),
+[#471](https://github.com/bounswe/bounswe2022group3/issues/471)
+
+  - `Management related significant issues` : 
+[#269](https://github.com/bounswe/bounswe2022group3/issues/271),
+[#347](https://github.com/bounswe/bounswe2022group3/issues/347),
+[#348](https://github.com/bounswe/bounswe2022group3/issues/348),
+[#350](https://github.com/bounswe/bounswe2022group3/issues/350),
+[#438](https://github.com/bounswe/bounswe2022group3/issues/438),
+[#442](https://github.com/bounswe/bounswe2022group3/issues/442),
+[#443](https://github.com/bounswe/bounswe2022group3/issues/443),
+[#444](https://github.com/bounswe/bounswe2022group3/issues/444),
+[#445](https://github.com/bounswe/bounswe2022group3/issues/445),
+[#446](https://github.com/bounswe/bounswe2022group3/issues/446),
+[#493](https://github.com/bounswe/bounswe2022group3/issues/493),
+[#495](https://github.com/bounswe/bounswe2022group3/issues/495)
+
+- `Pull requests` : 
+[#318](https://github.com/bounswe/bounswe2022group3/pull/318),
+[#340](https://github.com/bounswe/bounswe2022group3/pull/340),
+[#427](https://github.com/bounswe/bounswe2022group3/pull/427),
+[#436](https://github.com/bounswe/bounswe2022group3/pull/436),
+[#470](https://github.com/bounswe/bounswe2022group3/pull/470),
+[#490](https://github.com/bounswe/bounswe2022group3/pull/490),
+[#492](https://github.com/bounswe/bounswe2022group3/pull/492)
+
+- `Additional information`: I reviewed PRs: 
+[#317](https://github.com/bounswe/bounswe2022group3/pull/317),
+[#341](https://github.com/bounswe/bounswe2022group3/pull/341),
+[#387](https://github.com/bounswe/bounswe2022group3/pull/387),
+[#393](https://github.com/bounswe/bounswe2022group3/pull/393),
+[#432](https://github.com/bounswe/bounswe2022group3/pull/432),
+[#433](https://github.com/bounswe/bounswe2022group3/pull/433),
+[#441](https://github.com/bounswe/bounswe2022group3/pull/441). I populated the database by creating new resources, discussions, topics, and notes.
