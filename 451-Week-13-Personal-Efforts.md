@@ -71,5 +71,14 @@
 |Documenting individual report|30 minutes|Deliverable|
 |Updating Project Status|15 minutes|Documentation|
 
+## Berke Özdemir
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Impelementing activities [#479](https://github.com/bounswe/bounswe2022group3/issues/479)| 2 hour |Coding|
+|Attending a team meeting | 1 hour | Communication |
+|Listening 4 presentations |1 hour|Communication|
+|Writing reflections related to your Final Milestone Demo including lessons learned [#437](https://github.com/bounswe/bounswe2022group3/issues/437)|45 mins|Documentation|
+
 
 
