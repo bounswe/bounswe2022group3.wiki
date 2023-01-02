@@ -124,11 +124,13 @@ I populated the database by creating new resources, discussions, topics, etc.
 
   - `Management related significant issues` : [#363](https://github.com/bounswe/bounswe2022group3/issues/363)
 
-- `Pull requests` : [#483](https://github.com/bounswe/bounswe2022group3/pull/483), [#388](https://github.com/bounswe/bounswe2022group3/pull/388), [#337](https://github.com/bounswe/bounswe2022group3/pull/337), 
-
-- `Additional information`: I reviewed PRs: [#345](https://github.com/bounswe/bounswe2022group3/pull/345), [#376](https://github.com/bounswe/bounswe2022group3/pull/376), [#427](https://github.com/bounswe/bounswe2022group3/pull/427)
-
-My take on mobile annotations: As I mentioned above I was not able to (I will add my comments)
+- `Pull requests` : [#483](https://github.com/bounswe/bounswe2022group3/pull/483), [#388](https://github.com/bounswe/bounswe2022group3/pull/388), [#337](https://github.com/bounswe/bounswe2022group3/pull/337),
+- `Additional information`: I reviewed PRs: [#345](https://github.com/bounswe/bounswe2022group3/pull/345), [#376](https://github.com/bounswe/bounswe2022group3/pull/376), [#427](https://github.com/bounswe/bounswe2022group3/pull/427). My take on mobile annotations: As I mentioned in `Main Contributions` part, I was not able to finish implementing annotations on mobile app. I implemented annotation_service.dart for existing endpoints. I also implemented annotation.dart for data model. At first I tried to use [JsonSerializable](https://pub.dev/packages/json_serializable) for that but it wasn't compatible with request structure mentioned in [W3C Standarts](https://www.w3.org/TR/annotation-model/). So, I implemented toJson and fromJson functions myself. I also implemented custom toolbar and selection delegate because flutter has limited functionality for customizing selection toolbars. I created a text widget for annotations (annotated_text.dart) which uses SelectableText widget of flutter and paints the annotations. As it uses SelectableText, it works fine with normally formatted text. I also implemented a popup which shows the comment related to an annotation. When it came to combining this widget and flutter's markdown widget, it got complicated. Flutter is not able to process HTML, so in its Markdown package, it traverses the input string and creates a widget for each tag. The text inside markdown widget can configured to be selectable however there is no way to get the widgets of the selected area. This causes problem in getting exact text that is annotated and highlighting it. Here are some issues from Flutter repo which mentions the problem I experienced :
+    - [Selection is only available in the same paragraph](https://github.com/flutter/flutter/issues/99819)
+    - [Highlighting with additional tag](https://github.com/dart-lang/markdown/issues/365)
+    - [Accessing children widgets](https://github.com/flutter/flutter/issues/109292)
+    
+    A solution proposed to highlight text was creating another tag inside the markdown text for annotated part and configuring a style for it. This method requires to alter the markdown text coming from the database. It also doesn’t work all the time. When the new highlight tag is inside another tag, it messes up the parent tag’s formatting. Another solution was to create my own markdown parser, which I started bu could not complete in time. You can see what I’ve coded in [mobile/annotation](https://github.com/bounswe/bounswe2022group3/tree/mobile/annotation) branch. Overall, I worked really hard to implement annotations; however, I could not complete it in given time.
 
 
 
