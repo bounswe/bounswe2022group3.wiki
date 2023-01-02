@@ -80,5 +80,12 @@
 |Listening 4 presentations |1 hour|Communication|
 |Writing reflections related to your Final Milestone Demo including lessons learned [#437](https://github.com/bounswe/bounswe2022group3/issues/437)|45 mins|Documentation|
 
+## Kadir Ersoy
 
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a team meeting | 1 hour | Communication | 26 Dec |
+|Listening 3 presentations |1 hour|Communication| 27 Dec |
+|Documenting API and project artifacts for the final milestone [#494](https://github.com/bounswe/bounswe2022group3/issues/494)| 2 hours | Documentation | 1-2 Jan | 
+|Documenting my individual report|30 minutes|Deliverable| 2 Jan |
 
