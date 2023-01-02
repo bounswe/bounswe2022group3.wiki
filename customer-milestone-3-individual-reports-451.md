@@ -129,3 +129,33 @@ I populated the database by creating new resources, discussions, topics, etc.
 - `Additional information`: I reviewed PRs: [#345](https://github.com/bounswe/bounswe2022group3/pull/345), [#376](https://github.com/bounswe/bounswe2022group3/pull/376), [#427](https://github.com/bounswe/bounswe2022group3/pull/427)
 
 My take on mobile annotations: As I mentioned above I was not able to (I will add my comments)
+
+
+
+
+### Mertcan Özkan
+- `Member` : Mertcan Özkan- 2019400081- Group 3 - Frontend Team
+- `Responsibilities`: I was in the frontend team. I wrote several pages and also updated some of the code written by other team members.
+- `Main contributions`: I created the course summary page. I created/updated the discussions page to its tabular form. Also added sorting feature to discussions. I added create note, edit note and create discussion pop-ups. I updated the profile page and added follow/unfollow features and knowledge/interest tags of the user. I modified the notes page ,gave it the latest form and moved notes to its own component. Also added note filtering feature based on topic and resource. I also connected all these components/pages to backend. I also communicated with the backend team to update some of the endpoints based on projects needs.
+
+  - `Code related significant issues` : 
+[#289](https://github.com/bounswe/bounswe2022group3/issues/289), 
+[#356](https://github.com/bounswe/bounswe2022group3/issues/356), 
+[#415](https://github.com/bounswe/bounswe2022group3/issues/415),
+[#416](https://github.com/bounswe/bounswe2022group3/issues/416),
+[#451](https://github.com/bounswe/bounswe2022group3/issues/451),
+[#452](https://github.com/bounswe/bounswe2022group3/issues/452),
+[#453](https://github.com/bounswe/bounswe2022group3/issues/453)
+
+  - `Management related significant issues` : 
+[#272](https://github.com/bounswe/bounswe2022group3/issues/272), 
+[#258](https://github.com/bounswe/bounswe2022group3/issues/258), 
+[#259](https://github.com/bounswe/bounswe2022group3/issues/259), 
+[#269](https://github.com/bounswe/bounswe2022group3/issues/269), 
+- `Pull requests` : 
+[#277](https://github.com/bounswe/bounswe2022group3/pull/488), 
+[#309](https://github.com/bounswe/bounswe2022group3/pull/286), 
+[#320](https://github.com/bounswe/bounswe2022group3/pull/355),
+[#390](https://github.com/bounswe/bounswe2022group3/pull/428),
+[#407](https://github.com/bounswe/bounswe2022group3/pull/461),  [#473](https://github.com/bounswe/bounswe2022group3/pull/463)
+
