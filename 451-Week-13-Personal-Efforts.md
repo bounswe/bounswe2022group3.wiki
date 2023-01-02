@@ -9,6 +9,8 @@
 |Listening 3 presentations |1 hour|Communication| 27 Dec |
 |Presenting the app | 20 mins | Communication | 27 Dec |  
 |Creating PR [#492](https://github.com/bounswe/bounswe2022group3/pull/492) | 1 hour |  Code | 31 Dec |
+|Documenting user interface/user experience for the final milestone [#495](https://github.com/bounswe/bounswe2022group3/issues/495)| 2 hours | Documentation | 1 Jan | 
+
 ## Furkan Akkurt
 
 |Task|Duration|Type of work|Date|
