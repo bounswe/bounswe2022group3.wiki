@@ -18,3 +18,14 @@
 |---|---|---|---|
 |Attending 4 presentations, 1 ours (groups 2, 3, 4 and 8)|1 and a half hour|Communication|12/27|
 |Documenting my individual report|30 minutes|Deliverable|12/31|
+
+## Nurlan Dadashov
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Implemented resource rating|1 hour|Coding|
+|Implemented resource editting|3 hours|Coding|
+|Attending a team meeting | 1 hour | Communication |
+|Planning for the milestone presentation with Salim | 1 hour | Communication  |
+|Listening 3 presentations |1 hour|Communication|
+|Presenting the app | 20 mins | Communication |
