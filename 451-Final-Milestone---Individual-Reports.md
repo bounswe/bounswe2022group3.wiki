@@ -256,14 +256,18 @@ I populated the database by creating new resources, discussions, topics, etc.
 ### Bilal Aytekin
 - **Member:** I am Bilal Aytekin (2018400132). I am in the mobile team of Group 3.
 - **Responsibilities:** I was given the responsibility of handling the event feature and improving the profile with interests.
-- **Main contributions:** I worked on the event feature and implemented its creation and editing. I implemented the interest selection feature. The user can choose from a large predefined set of interests. Using a plugin, I have also presented the user with the option of searching among these features. To do this, I searched for a suitable option in pub.dev. Later, we moved it to the profile and incorporated it into editing the profile. I was also going to implement the account deletion feature, but for time considerations, we canceled this feature. I have attended all of the meetings.
-  - **Code-related significant issues:** 
+- **Main contributions:**
+  - I worked on the event feature and implemented its creation and editing.
+  - I implemented the interest selection feature. The user can choose from a large predefined set of interests. Using a plugin, I have also presented the user with the option of searching among these features. To do this, I searched for a suitable option in pub.dev. Later, we moved it to the profile and incorporated it into editing the profile.
+  - I was also going to implement the account deletion feature, but for time considerations, we canceled this feature.
+  - I have attended all of the meetings.
+- **Code-related significant issues:** 
 [#419](https://github.com/bounswe/bounswe2022group3/issues/419), 
 [#465](https://github.com/bounswe/bounswe2022group3/issues/465), 
 [#466](https://github.com/bounswe/bounswe2022group3/issues/466), 
 [#483](https://github.com/bounswe/bounswe2022group3/issues/483),
 [#486](https://github.com/bounswe/bounswe2022group3/issues/486).
-  - **Management-related significant issues:**
+- **Management-related significant issues:**
 [#440](https://github.com/bounswe/bounswe2022group3/issues/440),
 [#414](https://github.com/bounswe/bounswe2022group3/issues/414),
 [#491](https://github.com/bounswe/bounswe2022group3/issues/491),
