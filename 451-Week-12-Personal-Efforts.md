@@ -31,6 +31,14 @@
 |Reviewing a PR: [#455](https://github.com/bounswe/bounswe2022group3/pull/455)|30 minutes|Review|12/25|
 |Reviewing a PR: [#456](https://github.com/bounswe/bounswe2022group3/pull/456)|20 minutes|Review|12/25|
 
+## Burak Yilmaz 
+
+|Task|Duration|Type of work|Date|
+|---|---|---|---|
+|Attending a backend meeting|1 hour|Communication|12/21|
+|Implement semantic search and host both on backend and external server[#458](https://github.com/bounswe/bounswe2022group3/pull/458)|15 hours|Code|12/(24-25)|
+
+
 ## Nurlan Dadashov
 
 |Task|Duration|Type of work|
