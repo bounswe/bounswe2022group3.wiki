@@ -42,5 +42,3 @@
 |Implemented separate page for notes|2 hours|Coding|
 |Implemented note saving|30 mins|Coding|
 |Fixed annotation after backend changes|30 mins|Coding|
-|Implemented resource rating|1 hour|Coding|
-|Implemented resource editting|3 hours|Coding|
