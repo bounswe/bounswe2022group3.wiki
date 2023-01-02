@@ -50,3 +50,17 @@
 |Attending the weekly meeting|1 hour | Communication |
 |Fixing annotation class after backend changes [here](https://github.com/bounswe/bounswe2022group3/commit/944849d39ccc0d708ca9d7cdac17e41fcbcd3e44) | 1 hour | Implementation |
 |Implementing mobile annotations| 6 hours | Implementation | 
+
+
+## Mertcan Özkan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|40 minutes|Communication|
+|Attending the weekly meeting|1 hour|Communication|
+|Attending the frontend team meeting|1 hour|Communication|
+|Updating interests and knowledge fields of profile page| 1 hour |Coding|
+|Implementing Note Sharing and Note Filtering |7 hours|Coding|
+|Implementing Follow User and Block User Features |30 mins|Coding|
+
+
