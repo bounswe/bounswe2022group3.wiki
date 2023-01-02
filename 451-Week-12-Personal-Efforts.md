@@ -20,11 +20,8 @@
 |Organising the wiki page | 1 hour | Documentation |  22 Dec | 
 |Trying and giving feedback to [this](https://github.com/bounswe/bounswe2022group3/pull/441) pull request |  45 mins | Code |  22 Dec|
 |Reviewing, trying, fixing, and giving feedback to [this](https://github.com/bounswe/bounswe2022group3/pull/433) pull request | 5 hours | Code | 23-24-25 Dec |  
-|Implementing reaching discussions through the resource page [#454](https://github.com/bounswe/bounswe2022group3/issues/454) | 3 hours | Code | 25-26-27 Dec | 
-|Implamenting adding a note to a resource [#471](https://github.com/bounswe/bounswe2022group3/issues/471) | 2 hours |Code |  27 Dec |
-|Attending a team meeting | 1 hour | Communication | 26 Dec |
-|Planning for the milestone presentation with [@nurlandadashov02](https://github.com/nurlandadashov02) | 1 hour | Communication  |  27 Dec |
- 
+|Implementing reaching discussions through the resource page [#454](https://github.com/bounswe/bounswe2022group3/issues/454) | 2 hours | Code | 25-26 Dec | 
+
 ## Kadir Ersoy 
 
 |Task|Duration|Type of work|Date|
