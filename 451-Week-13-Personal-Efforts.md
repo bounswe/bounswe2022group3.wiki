@@ -43,3 +43,4 @@
 |Writing changes made from previous milestones| 30 mins | Documentation | 
 |Writing User Manual| ? hours | Documenration | 
 |Writing individual report for milestone 3| 1 hour | Documentation | 
+| Pull Request for 'Edit Profile' page [#483](https://github.com/bounswe/bounswe2022group3/pull/483)| 30 mins | Implementation |
