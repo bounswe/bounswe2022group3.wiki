@@ -8,7 +8,7 @@
 |Planning for the milestone presentation with [@nurlandadashov02](https://github.com/nurlandadashov02) | 1 hour | Communication  |  27 Dec |
 |Listening 3 presentations |1 hour|Communication| 27 Dec |
 |Presenting the app | 20 mins | Communication | 27 Dec |  
-
+|Creating PR [#492](https://github.com/bounswe/bounswe2022group3/pull/492) | 1 hour |  Code | 31 Dec |
 ## Furkan Akkurt
 
 |Task|Duration|Type of work|Date|
