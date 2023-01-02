@@ -293,7 +293,7 @@ I populated the database by creating new resources, discussions, topics, etc.
   - I have implemented the relevant endpoints in the PRs below.
   - I have done frontend optimizations so the machines could work with that load. Also configured external semantic search server for the demo day.
 
-- `Code related significant issues`: [#274](https://github.com/bounswe/bounswe2022group3/issues/274), [#385](https://github.com/bounswe/bounswe2022group3/issues/385), [#422](https://github.com/bounswe/bounswe2022group3/issues/422)
+- `Code related significant issues`: [#274](https://github.com/bounswe/bounswe2022group3/issues/274), [#385](https://github.com/bounswe/bounswe2022group3/issues/385), [#422](https://github.com/bounswe/bounswe2022group3/issues/422), [#458](https://github.com/bounswe/bounswe2022group3/issues/458), [#487](https://github.com/bounswe/bounswe2022group3/issues/487)
 
 - `Management related significant issues`: [#270](https://github.com/bounswe/bounswe2022group3/issues/270), [#424](https://github.com/bounswe/bounswe2022group3/issues/424)
 
