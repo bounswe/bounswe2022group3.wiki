@@ -62,3 +62,13 @@
 |Implementing Note Sharing and Note Filtering [#452](https://github.com/bounswe/bounswe2022group3/issues/452)|7 hours|Coding|
 |Implementing Follow User and Block User Features [#451](https://github.com/bounswe/bounswe2022group3/issues/451) |30 mins|Coding|
 
+### Muhammet Şen
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending the weekly meeting|1 hour | Communication |
+|Implementing note sharing in mobile [#469](https://github.com/bounswe/bounswe2022group3/issues/469)| 4 hours | Implementation |
+|Implementing activities and feed page in mobile [#474](https://github.com/bounswe/bounswe2022group3/issues/474)| 7 hours | Implementation |
+|Adding back arrow to homepage's search bar [#441](https://github.com/bounswe/bounswe2022group3/issues/441)| 30 mins | Implementation |
+|Updating homepage and showing recommanded spaces [#484](https://github.com/bounswe/bounswe2022group3/issues/484)| 4 hours | Implementation |
+|Reviewed mobile team's PRs [#470](https://github.com/bounswe/bounswe2022group3/issues/470) [#483](https://github.com/bounswe/bounswe2022group3/issues/483) [#490](https://github.com/bounswe/bounswe2022group3/issues/490)| 3 hours | Review |
+
