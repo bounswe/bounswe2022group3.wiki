@@ -31,3 +31,14 @@
 |Reviewing a PR: [#455](https://github.com/bounswe/bounswe2022group3/pull/455)|30 minutes|Review|12/25|
 |Reviewing a PR: [#456](https://github.com/bounswe/bounswe2022group3/pull/456)|20 minutes|Review|12/25|
 
+## SNurlan Dadashov
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|40 minutes|Communication|
+|Attending the weekly meeting|1 hour|Communication|
+|Attending the frontend team meeting|1 hour|Communication|
+|Implemented Profile photo upload|2 hours|Coding|
+|Fixed annotation after backend changes|30 mins|Coding|
+|Implemented resource rating|1 hour|Coding|
+|Implemented resource editting|3 hours|Coding|
