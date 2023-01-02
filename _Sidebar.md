@@ -138,6 +138,7 @@
 ## Individual Reports
 * [Milestone 1](https://github.com/bounswe/bounswe2022group3/wiki/Milestone-1---Individual-Reports)
 * [Milestone 2](https://github.com/bounswe/bounswe2022group3/wiki/Milestone-2-Individual-Reports)
+* [Milestone 3](https://github.com/bounswe/bounswe2022group3/wiki/451-Final-Milestone---Individual-Reports)
 
 ## Practice App
 
