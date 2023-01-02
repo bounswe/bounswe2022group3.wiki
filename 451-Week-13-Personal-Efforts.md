@@ -64,5 +64,13 @@
 |Describing what we could have differently at the start of the project [#494](https://github.com/bounswe/bounswe2022group3/issues/494)|1 hour|Documentation|
 
 
+## Burak Yilmaz
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending 4 presentations|1.5 hour|Communication|
+|Documenting individual report|30 minutes|Deliverable|
+|Updating Project Status|15 minutes|Documentation|
+
 
 
