@@ -31,7 +31,7 @@
 |Reviewing a PR: [#455](https://github.com/bounswe/bounswe2022group3/pull/455)|30 minutes|Review|12/25|
 |Reviewing a PR: [#456](https://github.com/bounswe/bounswe2022group3/pull/456)|20 minutes|Review|12/25|
 
-## SNurlan Dadashov
+## Nurlan Dadashov
 
 |Task|Duration|Type of work|
 |---|---|---|
