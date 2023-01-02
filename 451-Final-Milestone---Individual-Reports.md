@@ -268,7 +268,7 @@ I populated the database by creating new resources, discussions, topics, etc.
 [#414](https://github.com/bounswe/bounswe2022group3/issues/414),
 [#491](https://github.com/bounswe/bounswe2022group3/issues/491),
 [#494](https://github.com/bounswe/bounswe2022group3/issues/494).
-  - **Pull requests:**
+- **Pull requests:**
 [#433](https://github.com/bounswe/bounswe2022group3/pull/433),
 [#483](https://github.com/bounswe/bounswe2022group3/pull/483),
 [#486](https://github.com/bounswe/bounswe2022group3/pull/486).
