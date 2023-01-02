@@ -54,3 +54,15 @@
 |Listening 3 presentations |1 hour|Communication|
 |Writing progress according to requirements for milestone report [#491](https://github.com/bounswe/bounswe2022group3/issues/491)|45 mins|Documentation|
 
+## Muhammet Şen
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending 4 presentations|1.5 hour|Communication|
+|Documenting individual report|30 minutes|Deliverable|
+|Updating [System Manual](https://github.com/bounswe/bounswe2022group3/wiki/System-Manual)|1 hour|Documentation|
+|Describing what we could have differently at the start of the project [#494](https://github.com/bounswe/bounswe2022group3/issues/494)|1 hour|Documentation|
+
+
+
+
