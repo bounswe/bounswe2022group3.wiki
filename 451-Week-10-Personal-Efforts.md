@@ -25,7 +25,7 @@
 |Preparing user scenario and planning for the presentation with [@nurlandadashov02](https://github.com/bounswe/bounswe2022group3/wiki/Nurlan-Dadashov) | 1 hour| Communication | 12/6 |
 |Attending a team meeting for presentation|1 hour|Communication|12/5|
 |Attending 4 presentations (including ours)|2 hours|Communication|12/6|
-|Documentşng user interface / user experience for the milestone report [#438](https://github.com/bounswe/bounswe2022group3/issues/438) | 2 hours | Documentation | 12/8 |
+|Documenting user interface / user experience for the milestone report [#438](https://github.com/bounswe/bounswe2022group3/issues/438) | 2 hours | Documentation | 12/8 |
 
 ## Nurlan Dadashov
 |Task|Duration|Type of work|
