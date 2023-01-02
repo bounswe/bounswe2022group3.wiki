@@ -42,3 +42,11 @@
 |Implemented separate page for notes|2 hours|Coding|
 |Implemented note saving|30 mins|Coding|
 |Fixed annotation after backend changes|30 mins|Coding|
+
+### Hatice Şule Erkul
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|40 minutes|Communication|
+|Attending the weekly meeting|1 hour | Communication |
+|Fixing annotation class after backend changes [here](https://github.com/bounswe/bounswe2022group3/commit/944849d39ccc0d708ca9d7cdac17e41fcbcd3e44) | 1 hour | Implementation |
+|Implementing mobile annotations| 6 hours | Implementation | 
