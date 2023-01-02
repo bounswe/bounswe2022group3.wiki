@@ -279,3 +279,22 @@ I populated the database by creating new resources, discussions, topics, etc.
 [#393](https://github.com/bounswe/bounswe2022group3/pull/475),
 [#341](https://github.com/bounswe/bounswe2022group3/pull/483),
 [#387](https://github.com/bounswe/bounswe2022group3/pull/485).
+
+
+### Burak Yilmaz
+-  `Member`: Burak Yilmaz - 2018400237 - Group 3 - Backend Team
+- `Responsibilities`: I initially created the server structure for the whole team. After that, I was given some specific schemas and their corresponding APIs for CRUD operations. They can be found in the below PRs. I also did some optimizations for both backend and frontend servers so that they would be more stable. I also implemented and dockerized the semantic search engine and the relevant server. 
+- `Main contributions`: 
+  - I have reviewed a part of the requirements/designs and updated them. 
+  - I have created the initial backend server structure.
+  - I have implemented semantic search engine and its server.
+  - I have implemented the relevant endpoints in the PRs below.
+  - I have done frontend optimizations so the machines could work with that load. Also configured external semantic search server for the demo day.
+
+  - `Code related significant issues`: [#274](https://github.com/bounswe/bounswe2022group3/issues/274), [#385](https://github.com/bounswe/bounswe2022group3/issues/385), [#422](https://github.com/bounswe/bounswe2022group3/issues/422)
+
+  - `Management related significant issues`: [#270](https://github.com/bounswe/bounswe2022group3/issues/270), [#424](https://github.com/bounswe/bounswe2022group3/issues/424)
+
+
+- `Pull requests`: [#291](https://github.com/bounswe/bounswe2022group3/pull/291), [#292](https://github.com/bounswe/bounswe2022group3/pull/292), [#385](https://github.com/bounswe/bounswe2022group3/issues/385), [#422](https://github.com/bounswe/bounswe2022group3/issues/422)
+- `Additional information`: I have helped the team with PR reviews. Also made sure that both frontend and backend deployments worked reliably by optimizing dependencies and monitoring load. Also, total number of issues seem low, however they mostly included dependent schemas and/or endpoints in them, so they could be splitted to multiple PRs. And since we mostly worked with meetings, most of my work doesn't have standalone issues; they have the finalized PRs as the issues.
