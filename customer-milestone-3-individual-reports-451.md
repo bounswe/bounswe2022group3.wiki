@@ -82,8 +82,7 @@
 [#309](https://github.com/bounswe/bounswe2022group3/pull/309), 
 [#320](https://github.com/bounswe/bounswe2022group3/pull/320),
 [#390](https://github.com/bounswe/bounswe2022group3/pull/390),
-[#407](https://github.com/bounswe/bounswe2022group3/pull/407),  
-[#459](https://github.com/bounswe/bounswe2022group3/pull/459),
+[#407](https://github.com/bounswe/bounswe2022group3/pull/407),  [#459](https://github.com/bounswe/bounswe2022group3/pull/459),
 [#473](https://github.com/bounswe/bounswe2022group3/pull/473), 
 [#478](https://github.com/bounswe/bounswe2022group3/pull/478),     
 
