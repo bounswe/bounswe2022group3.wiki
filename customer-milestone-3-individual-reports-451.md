@@ -97,3 +97,19 @@
 [#399](https://github.com/bounswe/bounswe2022group3/pull/399),
 [#412](https://github.com/bounswe/bounswe2022group3/pull/412). 
 I populated the database by creating new resources, discussions, topics, etc.
+
+### Mehmet Gökberk Arslan
+- `Member` : Mehmet Gökberk Arslan - 2018400240 - Group 3 - Backend Team
+- `Responsibilities`: I was given the responsibility of creating profile page endpoints and adjusting ratings learning spaces. I was also given the responsibility to document standards. 
+- `Main contributions`: I worked on profile page and created a schema for users' personal information. We have decided to keep user schema and user profile (personal info) schemas seperate since this way would be more modular and since getting user ids from the database is a very common operation, we did not want to create a big and inclusive schema for users. I also worked on fixing a bug related to space ratings and later I have implemented the corresponding endpoints that enable users to rate and view the ratings of learning spaces.
+  - `Code related significant issues` : 
+[#421](https://github.com/bounswe/bounswe2022group3/issues/421), 
+[#476](https://github.com/bounswe/bounswe2022group3/issues/476)
+
+  - `Management related significant issues` : 
+[#330](https://github.com/bounswe/bounswe2022group3/issues/330)
+
+- `Pull requests` : 
+[#294](https://github.com/bounswe/bounswe2022group3/pull/294),
+[#423](https://github.com/bounswe/bounswe2022group3/pull/423),
+[#477](https://github.com/bounswe/bounswe2022group3/pull/477)
