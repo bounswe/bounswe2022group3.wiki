@@ -84,7 +84,7 @@
 [#390](https://github.com/bounswe/bounswe2022group3/pull/390),
 [#407](https://github.com/bounswe/bounswe2022group3/pull/407),  [#459](https://github.com/bounswe/bounswe2022group3/pull/459),
 [#473](https://github.com/bounswe/bounswe2022group3/pull/473), 
-[#478](https://github.com/bounswe/bounswe2022group3/pull/478),     
+[#478](https://github.com/bounswe/bounswe2022group3/pull/478)
 
 - `Additional information`: I reviewed PRs: 
 [#285](https://github.com/bounswe/bounswe2022group3/pull/285),
