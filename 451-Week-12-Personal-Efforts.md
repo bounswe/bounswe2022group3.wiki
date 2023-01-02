@@ -91,3 +91,14 @@
 |Reviewing note sharing in mobile [#469](https://github.com/bounswe/bounswe2022group3/issues/469)|1 hour|Review|
 |Reviewing activities and feed page in mobile [#474](https://github.com/bounswe/bounswe2022group3/issues/474)|1 hour|Review|
 |Reviewing for homepage updates, including showing recommanded spaces [#484](https://github.com/bounswe/bounswe2022group3/issues/484)|1 hour|Review|
+
+## Arif Akbaba
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|40 minutes|Communication|
+|Attending the weekly meeting|1 hour|Communication|
+|Attending the frontend team meeting|1 hour|Communication|
+|Implemented Recommended Spaces [#467](https://github.com/bounswe/bounswe2022group3/issues/467)|2 hours|Implementation|
+|Implemented Popular spaces [#464](https://github.com/bounswe/bounswe2022group3/issues/464)|2 hours|Implementation|
+|Review team member PRs|2,5 hours|Review|
