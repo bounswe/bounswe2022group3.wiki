@@ -41,7 +41,6 @@
 |Minor fixes on 'edit profile' page and profile page ([here](https://github.com/bounswe/bounswe2022group3/commit/c937e4239f66ea077c248d43da81080c0cd7e5d7) and [here](https://github.com/bounswe/bounswe2022group3/commit/13f44cddd2649076fbdf7683a78241d37596ae3a))| 1 hour | Implementation | 
 |Implementing annotation foor markdown widget| 6 hours | Implemetation | 
 |Writing changes made from previous milestones| 30 mins | Documentation | 
-|Writing User Manual| ? hours | Documenration | 
 |Writing individual report for milestone 3| 1 hour | Documentation | 
 | Pull Request for 'Edit Profile' page [#483](https://github.com/bounswe/bounswe2022group3/pull/483)| 30 mins | Implementation |
 
