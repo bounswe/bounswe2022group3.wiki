@@ -81,3 +81,11 @@
 |Attending a team meeting for presentation|1 hour|Communication|
 |Attending 4 presentations (including ours)|2 hours|Communication|
 |Documenting user interface / user experience of web app for the milestone report [#439](https://github.com/bounswe/bounswe2022group3/issues/439) | 2 hours | Documentation | 12/8 |
+
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a team meeting for presentation|1 hour|Communication|
+|Attending 4 presentations (of groups 4, 1, 7 and including ours)|2 hours|Communication|
+|Implemented a fix for learning space ratings| 30 mins | Implementation|
