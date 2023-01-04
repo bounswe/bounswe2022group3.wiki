@@ -104,3 +104,12 @@
 |Attending 4 presentations|1.5 hour|Communication|
 |Documenting individual report|30 minutes|Documentation|
 |Listing the status of deliverables|30 minutes|Documentation|
+
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending 4 presentations, 1 ours (groups 2, 3, 4 and 8)|1.5 hours|Communication|
+|Documenting my individual report|30 minutes|Deliverable|
+|Documenting standards part for the group milestone report|30 minutes|Deliverable|
+|Implementing learning space ratings [#477](https://github.com/bounswe/bounswe2022group3/pull/477)|3 hours|Code|
