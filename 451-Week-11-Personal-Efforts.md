@@ -74,3 +74,10 @@
 |---|---|---|---|
 |Attending a customer meeting|30 minutes|Communication|12/13|
 |Attending a team meeting|15 minutes|Communication|12/18|
+
+## Mehmet Gökberk Arslan
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending a customer meeting|30 minutes|Communication|
+|Attending a team meeting|15 minutes|Communication|
