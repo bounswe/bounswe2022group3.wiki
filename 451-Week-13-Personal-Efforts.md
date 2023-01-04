@@ -97,3 +97,10 @@
 |Listening 4 presentations |1 hour|Communication|
 |Frontend user interface user experience document links|45 mins|Documentation|
 
+## Bilal Aytekin
+
+|Task|Duration|Type of work|
+|---|---|---|
+|Attending 4 presentations|1.5 hour|Communication|
+|Documenting individual report|30 minutes|Documentation|
+|Listing the status of deliverables|30 minutes|Documentation|
