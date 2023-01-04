@@ -88,4 +88,4 @@
 |---|---|---|
 |Attending a team meeting for presentation|1 hour|Communication|
 |Attending 4 presentations (of groups 4, 1, 7 and including ours)|2 hours|Communication|
-|Implemented a fix for learning space ratings| 30 mins | Implementation|
+|Implemented a fix for learning space ratings [#423](https://github.com/bounswe/bounswe2022group3/pull/423)|30 mins|Code|
