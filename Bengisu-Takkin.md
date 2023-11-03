@@ -19,6 +19,7 @@ Hi. My name is Bengisu. I am a senior Computer Engineering student at Boğaziçi
 * Japan
 * Orienteering
 * Watercolor
+* Ice skating
 * Sculpture
 * Exploring
-* Cute things
+* Cats
